@@ -1,0 +1,613 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: snbk-gtk 0.1.0\n"
+"Language: ur\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: src/window.rs:214
+msgid "About Checkpoints Cloner"
+msgstr "چیک پوائنٹس کلونر کے بارے میں"
+
+#: src/model.rs:258
+msgid "Access denied. Check the permissions."
+msgstr "رسائی مسترد۔ اجازتیں چیک کریں۔"
+
+#: src/window.rs:773
+msgid "Actions"
+msgstr "کارروائیاں"
+
+#: src/window.rs:93
+msgid "All"
+msgstr "سب"
+
+#: src/window.rs:212
+msgid "Appearance"
+msgstr "ظاہری شکل"
+
+#: src/client.rs:63
+msgid "Authentication cancelled"
+msgstr "توثیق منسوخ کر دی گئی"
+
+#: src/editor.rs:170 src/panels.rs:14 src/window.rs:656
+msgid "Automatic backups"
+msgstr "خودکار بیک اپ"
+
+#: src/window.rs:396
+msgid "Automatic backups do not run: the snbk timer is off"
+msgstr "خودکار بیک اپ نہیں چل رہے: snbk کا ٹائمر بند ہے"
+
+#: src/window.rs:429
+msgid "Automatic only"
+msgstr "صرف خودکار"
+
+#: src/model.rs:74
+msgid "Back up now"
+msgstr "ابھی بیک اپ لیں"
+
+#: src/window.rs:819
+msgid "Backups marked for deletion no longer exist at the source. Deleting them is permanent."
+msgstr "حذف کے لیے نشان زد بیک اپ اب ماخذ میں موجود نہیں۔ حذف کرنا ناقابلِ واپسی ہے۔"
+
+#: src/panels.rs:217
+msgid "Backups of Snapper snapshots with snbk"
+msgstr "snbk کے ذریعے Snapper اسنیپ شاٹس کے بیک اپ"
+
+#: src/model.rs:285
+msgid "Backups up to date"
+msgstr "بیک اپ تازہ ترین ہیں"
+
+#: src/editor.rs:27 src/editor.rs:93 src/panels.rs:192 src/window.rs:826 src/window.rs:947
+msgid "Cancel"
+msgstr "منسوخ کریں"
+
+#: src/window.rs:628
+msgid "Cannot read the destination"
+msgstr "منزل نہیں پڑھی جا سکتی"
+
+#: src/model.rs:296
+msgid "Cannot transfer"
+msgstr "منتقل نہیں ہو سکتا"
+
+#: src/model.rs:281
+msgid "Check the incomplete backups"
+msgstr "نامکمل بیک اپ چیک کریں"
+
+#: src/main.rs:15
+msgid "Checkpoints Cloner"
+msgstr "چیک پوائنٹس کلونر"
+
+#: src/model.rs:235
+msgid "Choose a destination other than the one already in use."
+msgstr "پہلے سے استعمال شدہ منزل کے علاوہ کوئی اور منزل چنیں۔"
+
+#: src/model.rs:240
+msgid "Choose a destination other than the source and its .snapshots."
+msgstr "ماخذ اور اس کے ‎.snapshots کے علاوہ کوئی اور منزل چنیں۔"
+
+#: src/editor.rs:199
+msgid "Choose a source."
+msgstr "ماخذ چنیں۔"
+
+#: src/model.rs:75
+msgid "Clean destination"
+msgstr "منزل صاف کریں"
+
+#: src/panels.rs:205 src/panels.rs:27 src/window.rs:307 src/window.rs:926
+msgid "Close"
+msgstr "بند کریں"
+
+#: src/panels.rs:95 src/window.rs:679
+msgid "Completed"
+msgstr "مکمل"
+
+#: src/window.rs:851
+msgid "Copy to the destination"
+msgstr "منزل پر کاپی کریں"
+
+#: src/window.rs:903
+msgid "Copying"
+msgstr "کاپی ہو رہا ہے"
+
+#: src/client.rs:65
+msgid "Could not authorize the session."
+msgstr "سیشن کی اجازت نہیں مل سکی۔"
+
+#: src/panels.rs:78
+msgid "Could not read the journal"
+msgstr "جرنل نہیں پڑھا جا سکا"
+
+#: src/model.rs:254
+msgid "Could not resolve the server name."
+msgstr "سرور کا نام حل نہیں ہو سکا۔"
+
+#: src/appearance.rs:39
+msgid "Could not save appearance"
+msgstr "ظاہری شکل محفوظ نہیں ہو سکی"
+
+#: src/i18n.rs:312
+msgid "Could not save language: {error}"
+msgstr "زبان محفوظ نہیں ہو سکی: {error}"
+
+#: src/appearance.rs:18
+msgid "Dark"
+msgstr "تاریک"
+
+#: src/model.rs:116
+msgid "Delete backup"
+msgstr "بیک اپ حذف کریں"
+
+#: src/window.rs:851
+msgid "Delete from the destination"
+msgstr "منزل سے حذف کریں"
+
+#: src/window.rs:903
+msgid "Deleting"
+msgstr "حذف ہو رہا ہے"
+
+#: src/window.rs:605
+msgid "Deselect"
+msgstr "انتخاب ختم کریں"
+
+#: src/window.rs:767
+msgid "Duplicate"
+msgstr "نقل بنائیں"
+
+#: src/editor.rs:86
+msgid "Duplicate backup configuration"
+msgstr "بیک اپ پوائنٹ کی نقل بنائیں"
+
+#: src/window.rs:765
+msgid "Edit"
+msgstr "ترمیم"
+
+#: src/editor.rs:85
+msgid "Edit backup configuration"
+msgstr "بیک اپ پوائنٹ میں ترمیم"
+
+#: src/model.rs:239
+msgid "Enter a valid absolute path."
+msgstr "درست مطلق راستہ درج کریں۔"
+
+#: src/window.rs:636
+msgid "Error details"
+msgstr "خرابی کی تفصیلات"
+
+#: src/editor.rs:26
+msgid "Existing backups will be kept."
+msgstr "موجودہ بیک اپ محفوظ رہیں گے۔"
+
+#: src/panels.rs:95 src/window.rs:679
+msgid "Failed"
+msgstr "ناکام"
+
+#: src/window.rs:881
+msgid "Finishing the current operation…"
+msgstr "موجودہ عمل مکمل ہو رہا ہے…"
+
+#: src/editor.rs:146 src/editor.rs:147
+msgid "Folder"
+msgstr "فولڈر"
+
+#: src/appearance.rs:16
+msgid "Follow system"
+msgstr "سسٹم کے مطابق"
+
+#: src/window.rs:567
+msgid "Free space unknown"
+msgstr "خالی جگہ نامعلوم"
+
+#: src/window.rs:943
+msgid "If it is not the latest backup, synchronize the snapshot numbers afterwards from the main menu."
+msgstr "اگر یہ تازہ ترین بیک اپ نہیں تو بعد میں مرکزی مینو سے اسنیپ شاٹ نمبر ہم آہنگ کریں۔"
+
+#: src/window.rs:245
+msgid "Install the permissions helper with ./preview.sh --install-permissions."
+msgstr "‎./preview.sh --install-permissions سے اجازتوں کا مددگار انسٹال کریں۔"
+
+#: src/model.rs:236
+msgid "Invalid SSH server."
+msgstr "غلط SSH سرور۔"
+
+#: src/model.rs:238
+msgid "Invalid SSH user."
+msgstr "غلط SSH صارف۔"
+
+#: src/model.rs:300
+msgid "Invalid backup"
+msgstr "نامکمل بیک اپ"
+
+#: src/editor.rs:212
+msgid "Invalid port."
+msgstr "غلط پورٹ۔"
+
+#: src/window.rs:213
+msgid "Language"
+msgstr "زبان"
+
+#: src/i18n.rs:309
+msgid "Language saved. Restart the application to apply it."
+msgstr "زبان محفوظ ہو گئی۔ لاگو کرنے کے لیے ایپلیکیشن دوبارہ شروع کریں۔"
+
+#: src/window.rs:681
+msgid "Last backup this session"
+msgstr "اس سیشن کا آخری بیک اپ"
+
+#: src/panels.rs:52
+msgid "Latest 200 available messages. Some backups may be missing."
+msgstr "دستیاب آخری 200 پیغامات۔ ہو سکتا ہے کچھ بیک اپ یہاں نہ ہوں۔"
+
+#: src/appearance.rs:17
+msgid "Light"
+msgstr "روشن"
+
+#: src/editor.rs:141 src/window.rs:93
+msgid "Local"
+msgstr "مقامی"
+
+#: src/window.rs:230
+msgid "Main menu"
+msgstr "مرکزی مینو"
+
+#: src/window.rs:251
+msgid "Manage local and remote backups of your Snapper snapshots."
+msgstr "اپنے Snapper اسنیپ شاٹس کے مقامی اور ریموٹ بیک اپ کا انتظام کریں۔"
+
+#: src/model.rs:301
+msgid "Metadata pending"
+msgstr "میٹا ڈیٹا زیرِ التوا"
+
+#: src/editor.rs:122
+msgid "Mount point"
+msgstr "ماؤنٹ پوائنٹ"
+
+#: src/editor.rs:116
+msgid "Name"
+msgstr "نام"
+
+#: src/editor.rs:87 src/window.rs:380
+msgid "New backup configuration"
+msgstr "نیا بیک اپ پوائنٹ"
+
+#: src/window.rs:408
+msgid "No backup configurations"
+msgstr "کوئی بیک اپ پوائنٹ نہیں"
+
+#: src/window.rs:508
+msgid "No matches"
+msgstr "کوئی مماثلت نہیں"
+
+#: src/panels.rs:108
+msgid "No operations this session"
+msgstr "اس سیشن میں کوئی عمل نہیں"
+
+#: src/model.rs:250
+msgid "No route to the server. Check the network and the destination address."
+msgstr "سرور تک کوئی راستہ نہیں۔ نیٹ ورک اور منزل کا پتہ چیک کریں۔"
+
+#: src/model.rs:277
+msgid "No snapshots"
+msgstr "کوئی اسنیپ شاٹ نہیں"
+
+#: src/model.rs:283
+msgid "No snapshots to back up"
+msgstr "بیک اپ کے لیے کوئی اسنیپ شاٹ نہیں"
+
+#: src/panels.rs:45
+msgid "No snbk entries"
+msgstr "snbk کے کوئی اندراجات نہیں"
+
+#: src/client.rs:64
+msgid "Not authorized"
+msgstr "مجاز نہیں"
+
+#: src/panels.rs:157
+msgid "Not installed."
+msgstr "انسٹال نہیں۔"
+
+#: src/window.rs:813
+msgid "Nothing to do."
+msgstr "کرنے کو کچھ نہیں۔"
+
+#: src/window.rs:938
+msgid "Only the backup at the destination will be deleted."
+msgstr "صرف منزل والا بیک اپ حذف ہوگا۔"
+
+#: src/window.rs:966
+msgid "Operation completed"
+msgstr "عمل مکمل ہو گیا"
+
+#: src/window.rs:306
+msgid "Operation failed"
+msgstr "Operation failed"
+
+#: src/panels.rs:88 src/window.rs:207
+msgid "Operation history"
+msgstr "عمل کی تاریخ"
+
+#: src/window.rs:897
+msgid "Operations completed: {done} of {total}"
+msgstr "مکمل شدہ عمل: {total} میں سے {done}"
+
+#: src/model.rs:302
+msgid "Pending"
+msgstr "زیرِ التوا"
+
+#: src/editor.rs:150
+msgid "Port"
+msgstr "پورٹ"
+
+#: src/editor.rs:168
+msgid "Preferences"
+msgstr "ترجیحات"
+
+#: src/window.rs:409
+msgid "Press + to create your first backup configuration."
+msgstr "پہلا بیک اپ پوائنٹ بنانے کے لیے + دبائیں۔"
+
+#: src/model.rs:308
+msgid "Read-only"
+msgstr "صرف پڑھنے کے لیے"
+
+#: src/window.rs:574
+msgid "Reading snapshots…"
+msgstr "اسنیپ شاٹس پڑھے جا رہے ہیں…"
+
+#: src/window.rs:382
+msgid "Refresh"
+msgstr "تازہ کریں"
+
+#: src/window.rs:282
+msgid "Refreshing…"
+msgstr "تازہ ہو رہا ہے…"
+
+#: src/editor.rs:148
+msgid "Remote folder"
+msgstr "ریموٹ فولڈر"
+
+#: src/editor.rs:28
+msgid "Remove"
+msgstr "ہٹائیں"
+
+#: src/window.rs:769
+msgid "Remove backup configuration"
+msgstr "بیک اپ پوائنٹ ہٹائیں"
+
+#: src/editor.rs:25
+msgid "Remove the backup configuration?"
+msgstr "بیک اپ پوائنٹ ہٹائیں؟"
+
+#: src/editor.rs:171
+msgid "Requires an active snbk timer. It also deletes obsolete backups."
+msgstr "snbk کا فعال ٹائمر ضروری ہے۔ یہ پرانے بیک اپ بھی حذف کرتا ہے۔"
+
+#: src/model.rs:115
+msgid "Restore"
+msgstr "بحال کریں"
+
+#: src/window.rs:638
+msgid "Retry"
+msgstr "دوبارہ کوشش کریں"
+
+#: src/editor.rs:153 src/editor.rs:154
+msgid "SSH key path"
+msgstr "SSH کلید کا راستہ"
+
+#: src/editor.rs:99
+msgid "Save"
+msgstr "محفوظ کریں"
+
+#: src/model.rs:260
+msgid "See the details for the error message."
+msgstr "خرابی کا پیغام دیکھنے کے لیے تفصیلات دیکھیں۔"
+
+#: src/window.rs:603
+msgid "Select all"
+msgstr "سب منتخب کریں"
+
+#: src/window.rs:528
+msgid "Select {name}"
+msgstr "{name} منتخب کریں"
+
+#: src/editor.rs:175
+msgid "Send compressed data"
+msgstr "کمپریس شدہ ڈیٹا بھیجیں"
+
+#: src/window.rs:660
+msgid "Send compressed data when supported by both systems"
+msgstr "اگر دونوں سسٹم اجازت دیں تو کمپریس شدہ ڈیٹا بھیجیں"
+
+#: src/editor.rs:149
+msgid "Server"
+msgstr "سرور"
+
+#: src/panels.rs:143 src/window.rs:209
+msgid "Services"
+msgstr "سروسز"
+
+#: src/client.rs:48 src/client.rs:62
+msgid "Session closed. Unlock again."
+msgstr "سیشن بند ہو گیا۔ دوبارہ ان لاک کریں۔"
+
+#: src/editor.rs:120
+msgid "Snapper configuration"
+msgstr "Snapper کنفیگریشن"
+
+#: src/window.rs:925
+msgid "Snapshot #{number} failed"
+msgstr "اسنیپ شاٹ ‎#{number} ناکام"
+
+#: src/panels.rs:204
+msgid "Snapshot numbers synchronized"
+msgstr "اسنیپ شاٹ نمبر ہم آہنگ ہو گئے"
+
+#: src/window.rs:691
+msgid "Snapshots"
+msgstr "اسنیپ شاٹس"
+
+#: src/editor.rs:110 src/window.rs:552
+msgid "Source"
+msgstr "ماخذ"
+
+#: src/model.rs:310
+msgid "Source missing"
+msgstr "ماخذ موجود نہیں"
+
+#: src/window.rs:873
+msgid "Stop after this operation"
+msgstr "اس عمل کے بعد رک جائیں"
+
+#: src/model.rs:76 src/panels.rs:193
+msgid "Synchronize"
+msgstr "ہم آہنگ کریں"
+
+#: src/panels.rs:16
+msgid "Synchronize numbers at boot"
+msgstr "بوٹ پر نمبر ہم آہنگ کریں"
+
+#: src/panels.rs:190
+msgid "Synchronize snapshot numbers?"
+msgstr "اسنیپ شاٹ نمبر ہم آہنگ کریں؟"
+
+#: src/window.rs:208
+msgid "Synchronize snapshot numbers…"
+msgstr "اسنیپ شاٹ نمبر ہم آہنگ کریں…"
+
+#: src/panels.rs:120
+msgid "System journal"
+msgstr "سسٹم جرنل"
+
+#: src/i18n.rs:322
+msgid "System language"
+msgstr "سسٹم کی زبان"
+
+#: src/editor.rs:140 src/window.rs:552
+msgid "Target"
+msgstr "منزل"
+
+#: src/model.rs:293
+msgid "Target only"
+msgstr "صرف منزل پر"
+
+#: src/window.rs:673
+msgid "Target only: {count}"
+msgstr "صرف منزل پر: {count}"
+
+#: src/model.rs:234
+msgid "That name already exists."
+msgstr "یہ نام پہلے سے موجود ہے۔"
+
+#: src/model.rs:237
+msgid "The port must be between 1 and 65535."
+msgstr "پورٹ 1 اور 65535 کے درمیان ہونا چاہیے۔"
+
+#: src/model.rs:256
+msgid "The server did not respond in time."
+msgstr "سرور نے بروقت جواب نہیں دیا۔"
+
+#: src/model.rs:252
+msgid "The server refused the connection. Check the SSH port."
+msgstr "سرور نے کنکشن مسترد کر دیا۔ SSH پورٹ چیک کریں۔"
+
+#: src/panels.rs:46
+msgid "The system has no retained messages from snbk or its service."
+msgstr "سسٹم میں snbk یا اس کی سروس کے کوئی پیغامات محفوظ نہیں۔"
+
+#: src/editor.rs:79
+msgid "There are no Snapper configurations on Btrfs."
+msgstr "Btrfs پر Snapper کی کوئی کنفیگریشن نہیں۔"
+
+#: src/panels.rs:119
+msgid "This session"
+msgstr "یہ سیشن"
+
+#: src/model.rs:114
+msgid "Transfer"
+msgstr "منتقل کریں"
+
+#: src/window.rs:397
+msgid "Turn on"
+msgstr "آن کریں"
+
+#: src/editor.rs:141
+msgid "Type"
+msgstr "قسم"
+
+#: src/window.rs:247
+msgid "Unlock"
+msgstr "قفل کھولیں"
+
+#: src/panels.rs:73 src/window.rs:806
+msgid "Update the permissions helper and restart the application."
+msgstr "اجازتوں کا مددگار اپ ڈیٹ کریں اور ایپلیکیشن دوبارہ شروع کریں۔"
+
+#: src/model.rs:233
+msgid "Use letters, numbers, hyphens or dots in the name."
+msgstr "نام میں حروف، اعداد، ہائفن یا نقطے استعمال کریں۔"
+
+#: src/editor.rs:152
+msgid "User"
+msgstr "صارف"
+
+#: src/model.rs:299
+msgid "Valid backup"
+msgstr "درست بیک اپ"
+
+#: src/panels.rs:181 src/window.rs:166 src/window.rs:269
+msgid "Wait for the current operation to finish."
+msgstr "موجودہ عمل ختم ہونے کا انتظار کریں۔"
+
+#: src/editor.rs:176
+msgid "When supported by both systems"
+msgstr "اگر دونوں سسٹم اجازت دیں"
+
+#: src/model.rs:309
+msgid "Writable"
+msgstr "قابلِ تحریر"
+
+#: src/window.rs:941
+msgid "You may need to restart snapperd to see the snapshot."
+msgstr "اسنیپ شاٹ دیکھنے کے لیے snapperd دوبارہ شروع کرنا پڑ سکتا ہے۔"
+
+#: src/panels.rs:15
+msgid "snapper-backup.timer runs the backups of the configurations marked as automatic."
+msgstr "snapper-backup.timer خودکار نشان زد پوائنٹس کے بیک اپ چلاتا ہے۔"
+
+#: src/panels.rs:191
+msgid "snapper-sync creates in each source an empty folder with the highest number its backups have, so snapper does not reuse numbers already backed up after a restore."
+msgstr "snapper-sync ہر ماخذ میں اس کے بیک اپس کے سب سے بڑے نمبر والا خالی فولڈر بناتا ہے، تاکہ بحالی کے بعد snapper پہلے سے بیک اپ شدہ نمبر دوبارہ استعمال نہ کرے۔"
+
+#: src/panels.rs:17
+msgid "snapper-sync.service runs snapper-sync at system start, before snapper creates snapshots. Requires snapper 0.13.1 or later."
+msgstr "snapper-sync.service سسٹم شروع ہوتے وقت، snapper کے اسنیپ شاٹ بنانے سے پہلے، snapper-sync چلاتا ہے۔ snapper 0.13.1 یا نیا درکار ہے۔"
+
+#: src/window.rs:243
+msgid "snbk is missing. Real backups require snapper-backup, available on Fedora 44 and later."
+msgstr "snbk موجود نہیں۔ اصل بیک اپ کے لیے snapper-backup درکار ہے، جو Fedora 44 اور بعد میں دستیاب ہے۔"
+
+#: src/panels.rs:148
+msgid "systemd units shipped with snapper-backup. They apply to the whole system."
+msgstr "snapper-backup کے ساتھ آنے والے systemd یونٹس۔ یہ پورے سسٹم پر لاگو ہوتے ہیں۔"
+
+#: src/model.rs:279
+msgid "{count} backup pending"
+msgid_plural "{count} backups pending"
+msgstr[0] "{count} بیک اپ زیرِ التوا"
+msgstr[1] "{count} بیک اپ زیرِ التوا"
+
+#: src/window.rs:600
+msgid "{count} selected"
+msgid_plural "{count} selected"
+msgstr[0] "{count} منتخب"
+msgstr[1] "{count} منتخب"
+
+#: src/window.rs:564
+msgid "{free} free of {total}"
+msgstr "{total} میں سے {free} خالی"
+
+#: src/i18n.rs:329
+msgctxt "language autonym"
+msgid "English"
+msgstr "اردو"

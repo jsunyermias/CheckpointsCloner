@@ -1,0 +1,613 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: snbk-gtk 0.1.0\n"
+"Language: fa\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+
+#: src/window.rs:214
+msgid "About Checkpoints Cloner"
+msgstr "دربارهٔ کلون‌ساز نقاط وارسی"
+
+#: src/model.rs:258
+msgid "Access denied. Check the permissions."
+msgstr "دسترسی رد شد. مجوزها را بررسی کنید."
+
+#: src/window.rs:773
+msgid "Actions"
+msgstr "کنش‌ها"
+
+#: src/window.rs:93
+msgid "All"
+msgstr "همه"
+
+#: src/window.rs:212
+msgid "Appearance"
+msgstr "ظاهر"
+
+#: src/client.rs:63
+msgid "Authentication cancelled"
+msgstr "تأیید هویت لغو شد"
+
+#: src/editor.rs:170 src/panels.rs:14 src/window.rs:656
+msgid "Automatic backups"
+msgstr "پشتیبان‌های خودکار"
+
+#: src/window.rs:396
+msgid "Automatic backups do not run: the snbk timer is off"
+msgstr "پشتیبان‌های خودکار اجرا نمی‌شوند: زمان‌سنج snbk خاموش است"
+
+#: src/window.rs:429
+msgid "Automatic only"
+msgstr "فقط خودکار"
+
+#: src/model.rs:74
+msgid "Back up now"
+msgstr "اکنون پشتیبان بگیر"
+
+#: src/window.rs:819
+msgid "Backups marked for deletion no longer exist at the source. Deleting them is permanent."
+msgstr "پشتیبان‌هایی که برای حذف علامت خورده‌اند دیگر در مبدأ وجود ندارند. حذف برگشت‌ناپذیر است."
+
+#: src/panels.rs:217
+msgid "Backups of Snapper snapshots with snbk"
+msgstr "پشتیبان‌گیری از تصاویر لحظه‌ای Snapper با snbk"
+
+#: src/model.rs:285
+msgid "Backups up to date"
+msgstr "پشتیبان‌ها به‌روزند"
+
+#: src/editor.rs:27 src/editor.rs:93 src/panels.rs:192 src/window.rs:826 src/window.rs:947
+msgid "Cancel"
+msgstr "لغو"
+
+#: src/window.rs:628
+msgid "Cannot read the destination"
+msgstr "خواندن مقصد ممکن نیست"
+
+#: src/model.rs:296
+msgid "Cannot transfer"
+msgstr "انتقال ممکن نیست"
+
+#: src/model.rs:281
+msgid "Check the incomplete backups"
+msgstr "پشتیبان‌های ناقص را بررسی کنید"
+
+#: src/main.rs:15
+msgid "Checkpoints Cloner"
+msgstr "کلون‌ساز نقاط وارسی"
+
+#: src/model.rs:235
+msgid "Choose a destination other than the one already in use."
+msgstr "مقصدی غیر از مقصد در حال استفاده انتخاب کنید."
+
+#: src/model.rs:240
+msgid "Choose a destination other than the source and its .snapshots."
+msgstr "مقصدی غیر از مبدأ و ‎.snapshots آن انتخاب کنید."
+
+#: src/editor.rs:199
+msgid "Choose a source."
+msgstr "مبدأ را انتخاب کنید."
+
+#: src/model.rs:75
+msgid "Clean destination"
+msgstr "پاک‌سازی مقصد"
+
+#: src/panels.rs:205 src/panels.rs:27 src/window.rs:307 src/window.rs:926
+msgid "Close"
+msgstr "بستن"
+
+#: src/panels.rs:95 src/window.rs:679
+msgid "Completed"
+msgstr "کامل شد"
+
+#: src/window.rs:851
+msgid "Copy to the destination"
+msgstr "رونوشت در مقصد"
+
+#: src/window.rs:903
+msgid "Copying"
+msgstr "در حال رونوشت"
+
+#: src/client.rs:65
+msgid "Could not authorize the session."
+msgstr "مجوزدهی نشست ممکن نشد."
+
+#: src/panels.rs:78
+msgid "Could not read the journal"
+msgstr "خواندن ژورنال ممکن نشد"
+
+#: src/model.rs:254
+msgid "Could not resolve the server name."
+msgstr "نام کارساز تشخیص داده نشد."
+
+#: src/appearance.rs:39
+msgid "Could not save appearance"
+msgstr "ذخیرهٔ ظاهر ممکن نشد"
+
+#: src/i18n.rs:312
+msgid "Could not save language: {error}"
+msgstr "ذخیرهٔ زبان ممکن نشد: {error}"
+
+#: src/appearance.rs:18
+msgid "Dark"
+msgstr "تیره"
+
+#: src/model.rs:116
+msgid "Delete backup"
+msgstr "حذف پشتیبان"
+
+#: src/window.rs:851
+msgid "Delete from the destination"
+msgstr "حذف از مقصد"
+
+#: src/window.rs:903
+msgid "Deleting"
+msgstr "در حال حذف"
+
+#: src/window.rs:605
+msgid "Deselect"
+msgstr "لغو گزینش"
+
+#: src/window.rs:767
+msgid "Duplicate"
+msgstr "تکثیر"
+
+#: src/editor.rs:86
+msgid "Duplicate backup configuration"
+msgstr "تکثیر نقطهٔ پشتیبان‌گیری"
+
+#: src/window.rs:765
+msgid "Edit"
+msgstr "ویرایش"
+
+#: src/editor.rs:85
+msgid "Edit backup configuration"
+msgstr "ویرایش نقطهٔ پشتیبان‌گیری"
+
+#: src/model.rs:239
+msgid "Enter a valid absolute path."
+msgstr "یک مسیر مطلق معتبر وارد کنید."
+
+#: src/window.rs:636
+msgid "Error details"
+msgstr "جزئیات خطا"
+
+#: src/editor.rs:26
+msgid "Existing backups will be kept."
+msgstr "پشتیبان‌های موجود نگه داشته می‌شوند."
+
+#: src/panels.rs:95 src/window.rs:679
+msgid "Failed"
+msgstr "ناموفق"
+
+#: src/window.rs:881
+msgid "Finishing the current operation…"
+msgstr "در حال پایان دادن به عملیات فعلی…"
+
+#: src/editor.rs:146 src/editor.rs:147
+msgid "Folder"
+msgstr "شاخه‌"
+
+#: src/appearance.rs:16
+msgid "Follow system"
+msgstr "پیروی از سیستم"
+
+#: src/window.rs:567
+msgid "Free space unknown"
+msgstr "فضای آزاد نامعلوم"
+
+#: src/window.rs:943
+msgid "If it is not the latest backup, synchronize the snapshot numbers afterwards from the main menu."
+msgstr "اگر این تازه‌ترین پشتیبان نیست، سپس شماره‌های تصاویر لحظه‌ای را از منوی اصلی همگام کنید."
+
+#: src/window.rs:245
+msgid "Install the permissions helper with ./preview.sh --install-permissions."
+msgstr "دستیار مجوزها را با ‎./preview.sh --install-permissions نصب کنید."
+
+#: src/model.rs:236
+msgid "Invalid SSH server."
+msgstr "کارساز SSH نامعتبر."
+
+#: src/model.rs:238
+msgid "Invalid SSH user."
+msgstr "کاربر SSH نامعتبر."
+
+#: src/model.rs:300
+msgid "Invalid backup"
+msgstr "پشتیبان ناقص"
+
+#: src/editor.rs:212
+msgid "Invalid port."
+msgstr "درگاه نامعتبر."
+
+#: src/window.rs:213
+msgid "Language"
+msgstr "زبان"
+
+#: src/i18n.rs:309
+msgid "Language saved. Restart the application to apply it."
+msgstr "زبان ذخیره شد. برای اعمال آن برنامه را دوباره باز کنید."
+
+#: src/window.rs:681
+msgid "Last backup this session"
+msgstr "آخرین پشتیبان این نشست"
+
+#: src/panels.rs:52
+msgid "Latest 200 available messages. Some backups may be missing."
+msgstr "۲۰۰ پیام آخرِ موجود. ممکن است برخی پشتیبان‌ها نیامده باشند."
+
+#: src/appearance.rs:17
+msgid "Light"
+msgstr "روشن"
+
+#: src/editor.rs:141 src/window.rs:93
+msgid "Local"
+msgstr "محلی"
+
+#: src/window.rs:230
+msgid "Main menu"
+msgstr "منوی اصلی"
+
+#: src/window.rs:251
+msgid "Manage local and remote backups of your Snapper snapshots."
+msgstr "پشتیبان‌های محلی و دوردست تصاویر لحظه‌ای Snapper خود را مدیریت کنید."
+
+#: src/model.rs:301
+msgid "Metadata pending"
+msgstr "فراداده در انتظار"
+
+#: src/editor.rs:122
+msgid "Mount point"
+msgstr "نقطهٔ سوار شدن"
+
+#: src/editor.rs:116
+msgid "Name"
+msgstr "نام"
+
+#: src/editor.rs:87 src/window.rs:380
+msgid "New backup configuration"
+msgstr "نقطهٔ پشتیبان‌گیری جدید"
+
+#: src/window.rs:408
+msgid "No backup configurations"
+msgstr "نقطهٔ پشتیبان‌گیری‌ای نیست"
+
+#: src/window.rs:508
+msgid "No matches"
+msgstr "موردی یافت نشد"
+
+#: src/panels.rs:108
+msgid "No operations this session"
+msgstr "عملیاتی در این نشست نیست"
+
+#: src/model.rs:250
+msgid "No route to the server. Check the network and the destination address."
+msgstr "مسیری به کارساز نیست. شبکه و نشانی مقصد را بررسی کنید."
+
+#: src/model.rs:277
+msgid "No snapshots"
+msgstr "بدون تصویر لحظه‌ای"
+
+#: src/model.rs:283
+msgid "No snapshots to back up"
+msgstr "تصویر لحظه‌ای برای پشتیبان‌گیری نیست"
+
+#: src/panels.rs:45
+msgid "No snbk entries"
+msgstr "ورودی‌ای از snbk نیست"
+
+#: src/client.rs:64
+msgid "Not authorized"
+msgstr "مجاز نیست"
+
+#: src/panels.rs:157
+msgid "Not installed."
+msgstr "نصب نیست."
+
+#: src/window.rs:813
+msgid "Nothing to do."
+msgstr "کاری برای انجام نیست."
+
+#: src/window.rs:938
+msgid "Only the backup at the destination will be deleted."
+msgstr "فقط پشتیبانِ مقصد حذف می‌شود."
+
+#: src/window.rs:966
+msgid "Operation completed"
+msgstr "عملیات کامل شد"
+
+#: src/window.rs:306
+msgid "Operation failed"
+msgstr "Operation failed"
+
+#: src/panels.rs:88 src/window.rs:207
+msgid "Operation history"
+msgstr "تاریخچهٔ عملیات"
+
+#: src/window.rs:897
+msgid "Operations completed: {done} of {total}"
+msgstr "عملیات کامل‌شده: {done} از {total}"
+
+#: src/model.rs:302
+msgid "Pending"
+msgstr "در انتظار"
+
+#: src/editor.rs:150
+msgid "Port"
+msgstr "درگاه"
+
+#: src/editor.rs:168
+msgid "Preferences"
+msgstr "ترجیحات"
+
+#: src/window.rs:409
+msgid "Press + to create your first backup configuration."
+msgstr "برای ساختن نخستین نقطهٔ پشتیبان‌گیری، + را بزنید."
+
+#: src/model.rs:308
+msgid "Read-only"
+msgstr "فقط خواندنی"
+
+#: src/window.rs:574
+msgid "Reading snapshots…"
+msgstr "در حال خواندن تصاویر لحظه‌ای…"
+
+#: src/window.rs:382
+msgid "Refresh"
+msgstr "نوسازی"
+
+#: src/window.rs:282
+msgid "Refreshing…"
+msgstr "در حال تازه‌سازی…"
+
+#: src/editor.rs:148
+msgid "Remote folder"
+msgstr "پوشهٔ دوردست"
+
+#: src/editor.rs:28
+msgid "Remove"
+msgstr "برداشتن"
+
+#: src/window.rs:769
+msgid "Remove backup configuration"
+msgstr "برداشتن نقطهٔ پشتیبان‌گیری"
+
+#: src/editor.rs:25
+msgid "Remove the backup configuration?"
+msgstr "نقطهٔ پشتیبان‌گیری برداشته شود؟"
+
+#: src/editor.rs:171
+msgid "Requires an active snbk timer. It also deletes obsolete backups."
+msgstr "به زمان‌سنج فعال snbk نیاز دارد. پشتیبان‌های منسوخ را نیز حذف می‌کند."
+
+#: src/model.rs:115
+msgid "Restore"
+msgstr "بازگردانی"
+
+#: src/window.rs:638
+msgid "Retry"
+msgstr "تلاش دوباره"
+
+#: src/editor.rs:153 src/editor.rs:154
+msgid "SSH key path"
+msgstr "مسیر کلید SSH"
+
+#: src/editor.rs:99
+msgid "Save"
+msgstr "ذخیره"
+
+#: src/model.rs:260
+msgid "See the details for the error message."
+msgstr "برای دیدن پیام خطا، جزئیات را ببینید."
+
+#: src/window.rs:603
+msgid "Select all"
+msgstr "گزینش همه"
+
+#: src/window.rs:528
+msgid "Select {name}"
+msgstr "انتخاب {name}"
+
+#: src/editor.rs:175
+msgid "Send compressed data"
+msgstr "ارسال دادهٔ فشرده"
+
+#: src/window.rs:660
+msgid "Send compressed data when supported by both systems"
+msgstr "ارسال دادهٔ فشرده اگر هر دو سامانه پشتیبانی کنند"
+
+#: src/editor.rs:149
+msgid "Server"
+msgstr "کارساز"
+
+#: src/panels.rs:143 src/window.rs:209
+msgid "Services"
+msgstr "خدمت‌ها"
+
+#: src/client.rs:48 src/client.rs:62
+msgid "Session closed. Unlock again."
+msgstr "نشست بسته شد. دوباره قفل را باز کنید."
+
+#: src/editor.rs:120
+msgid "Snapper configuration"
+msgstr "پیکربندی Snapper"
+
+#: src/window.rs:925
+msgid "Snapshot #{number} failed"
+msgstr "تصویر لحظه‌ای ‎#{number} ناموفق بود"
+
+#: src/panels.rs:204
+msgid "Snapshot numbers synchronized"
+msgstr "شماره‌های تصاویر لحظه‌ای همگام شد"
+
+#: src/window.rs:691
+msgid "Snapshots"
+msgstr "تصاویر لحظه‌ای"
+
+#: src/editor.rs:110 src/window.rs:552
+msgid "Source"
+msgstr "مبدأ"
+
+#: src/model.rs:310
+msgid "Source missing"
+msgstr "مبدأ موجود نیست"
+
+#: src/window.rs:873
+msgid "Stop after this operation"
+msgstr "توقف پس از این عملیات"
+
+#: src/model.rs:76 src/panels.rs:193
+msgid "Synchronize"
+msgstr "همگام‌سازی"
+
+#: src/panels.rs:16
+msgid "Synchronize numbers at boot"
+msgstr "همگام‌سازی شماره‌ها هنگام راه‌اندازی"
+
+#: src/panels.rs:190
+msgid "Synchronize snapshot numbers?"
+msgstr "شماره‌های تصاویر لحظه‌ای همگام شوند؟"
+
+#: src/window.rs:208
+msgid "Synchronize snapshot numbers…"
+msgstr "همگام‌سازی شماره‌های تصاویر لحظه‌ای…"
+
+#: src/panels.rs:120
+msgid "System journal"
+msgstr "ژورنال سامانه"
+
+#: src/i18n.rs:322
+msgid "System language"
+msgstr "زبان سیستم"
+
+#: src/editor.rs:140 src/window.rs:552
+msgid "Target"
+msgstr "مقصد"
+
+#: src/model.rs:293
+msgid "Target only"
+msgstr "فقط در مقصد"
+
+#: src/window.rs:673
+msgid "Target only: {count}"
+msgstr "فقط در مقصد: {count}"
+
+#: src/model.rs:234
+msgid "That name already exists."
+msgstr "این نام از قبل وجود دارد."
+
+#: src/model.rs:237
+msgid "The port must be between 1 and 65535."
+msgstr "درگاه باید بین ۱ و ۶۵۵۳۵ باشد."
+
+#: src/model.rs:256
+msgid "The server did not respond in time."
+msgstr "کارساز به‌موقع پاسخ نداد."
+
+#: src/model.rs:252
+msgid "The server refused the connection. Check the SSH port."
+msgstr "کارساز اتصال را رد کرد. درگاه SSH را بررسی کنید."
+
+#: src/panels.rs:46
+msgid "The system has no retained messages from snbk or its service."
+msgstr "سامانه پیامی از snbk یا خدمت آن نگه نداشته است."
+
+#: src/editor.rs:79
+msgid "There are no Snapper configurations on Btrfs."
+msgstr "هیچ پیکربندی Snapper روی Btrfs نیست."
+
+#: src/panels.rs:119
+msgid "This session"
+msgstr "این نشست"
+
+#: src/model.rs:114
+msgid "Transfer"
+msgstr "انتقال"
+
+#: src/window.rs:397
+msgid "Turn on"
+msgstr "روشن کردن"
+
+#: src/editor.rs:141
+msgid "Type"
+msgstr "گونه"
+
+#: src/window.rs:247
+msgid "Unlock"
+msgstr "گشودن قفل"
+
+#: src/panels.rs:73 src/window.rs:806
+msgid "Update the permissions helper and restart the application."
+msgstr "دستیار مجوزها را به‌روز و برنامه را دوباره راه‌اندازی کنید."
+
+#: src/model.rs:233
+msgid "Use letters, numbers, hyphens or dots in the name."
+msgstr "در نام از حروف، اعداد، خط تیره یا نقطه استفاده کنید."
+
+#: src/editor.rs:152
+msgid "User"
+msgstr "کاربر"
+
+#: src/model.rs:299
+msgid "Valid backup"
+msgstr "پشتیبان معتبر"
+
+#: src/panels.rs:181 src/window.rs:166 src/window.rs:269
+msgid "Wait for the current operation to finish."
+msgstr "صبر کنید تا عملیات فعلی تمام شود."
+
+#: src/editor.rs:176
+msgid "When supported by both systems"
+msgstr "اگر هر دو سامانه پشتیبانی کنند"
+
+#: src/model.rs:309
+msgid "Writable"
+msgstr "قابل نوشتن"
+
+#: src/window.rs:941
+msgid "You may need to restart snapperd to see the snapshot."
+msgstr "شاید برای دیدن تصویر لحظه‌ای لازم باشد snapperd را دوباره راه‌اندازی کنید."
+
+#: src/panels.rs:15
+msgid "snapper-backup.timer runs the backups of the configurations marked as automatic."
+msgstr "snapper-backup.timer پشتیبان‌گیری نقطه‌هایی را که خودکار علامت خورده‌اند اجرا می‌کند."
+
+#: src/panels.rs:191
+msgid "snapper-sync creates in each source an empty folder with the highest number its backups have, so snapper does not reuse numbers already backed up after a restore."
+msgstr "snapper-sync در هر مبدأ پوشه‌ای خالی با بزرگ‌ترین شمارهٔ پشتیبان‌هایش می‌سازد تا snapper پس از بازگردانی، شماره‌های پشتیبان‌گرفته‌شده را دوباره به کار نبرد."
+
+#: src/panels.rs:17
+msgid "snapper-sync.service runs snapper-sync at system start, before snapper creates snapshots. Requires snapper 0.13.1 or later."
+msgstr "snapper-sync.service هنگام آغاز سامانه، پیش از آنکه snapper تصویر لحظه‌ای بسازد، snapper-sync را اجرا می‌کند. به snapper 0.13.1 یا جدیدتر نیاز دارد."
+
+#: src/window.rs:243
+msgid "snbk is missing. Real backups require snapper-backup, available on Fedora 44 and later."
+msgstr "snbk موجود نیست. پشتیبان‌گیری واقعی به snapper-backup نیاز دارد که از Fedora 44 به بعد در دسترس است."
+
+#: src/panels.rs:148
+msgid "systemd units shipped with snapper-backup. They apply to the whole system."
+msgstr "واحدهای systemd همراه snapper-backup. برای کل سامانه اعمال می‌شوند."
+
+#: src/model.rs:279
+msgid "{count} backup pending"
+msgid_plural "{count} backups pending"
+msgstr[0] "{count} پشتیبان در انتظار"
+msgstr[1] "{count} پشتیبان در انتظار"
+
+#: src/window.rs:600
+msgid "{count} selected"
+msgid_plural "{count} selected"
+msgstr[0] "{count} انتخاب‌شده"
+msgstr[1] "{count} انتخاب‌شده"
+
+#: src/window.rs:564
+msgid "{free} free of {total}"
+msgstr "{free} آزاد از {total}"
+
+#: src/i18n.rs:329
+msgctxt "language autonym"
+msgid "English"
+msgstr "فارسی"

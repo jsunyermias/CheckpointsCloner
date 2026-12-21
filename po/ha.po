@@ -1,0 +1,613 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: snbk-gtk 0.1.0\n"
+"Language: ha\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: src/window.rs:214
+msgid "About Checkpoints Cloner"
+msgstr "Game da Mai kwafin Wuraren dubawa"
+
+#: src/model.rs:258
+msgid "Access denied. Check the permissions."
+msgstr "An hana shiga. Duba izini."
+
+#: src/window.rs:773
+msgid "Actions"
+msgstr "Ayyuka"
+
+#: src/window.rs:93
+msgid "All"
+msgstr "Duka"
+
+#: src/window.rs:212
+msgid "Appearance"
+msgstr "Kamanni"
+
+#: src/client.rs:63
+msgid "Authentication cancelled"
+msgstr "An soke tantancewa"
+
+#: src/editor.rs:170 src/panels.rs:14 src/window.rs:656
+msgid "Automatic backups"
+msgstr "Ajiyar atomatik"
+
+#: src/window.rs:396
+msgid "Automatic backups do not run: the snbk timer is off"
+msgstr "Ajiyar atomatik ba ta gudana: an kashe mai ƙidayar lokaci na snbk"
+
+#: src/window.rs:429
+msgid "Automatic only"
+msgstr "Na atomatik kaɗai"
+
+#: src/model.rs:74
+msgid "Back up now"
+msgstr "Yi ajiya yanzu"
+
+#: src/window.rs:819
+msgid "Backups marked for deletion no longer exist at the source. Deleting them is permanent."
+msgstr "Ajiyoyin da aka yi wa alamar sharewa ba sa cikin tushe kuma. Sharewa ta dindindin ce."
+
+#: src/panels.rs:217
+msgid "Backups of Snapper snapshots with snbk"
+msgstr "Ajiyar Kwafin lokaci na Snapper da snbk"
+
+#: src/model.rs:285
+msgid "Backups up to date"
+msgstr "Ajiyoyi sun zamo na zamani"
+
+#: src/editor.rs:27 src/editor.rs:93 src/panels.rs:192 src/window.rs:826 src/window.rs:947
+msgid "Cancel"
+msgstr "Soke"
+
+#: src/window.rs:628
+msgid "Cannot read the destination"
+msgstr "Ba za a iya karanta inda ake nufi ba"
+
+#: src/model.rs:296
+msgid "Cannot transfer"
+msgstr "Ba za a iya canjawa ba"
+
+#: src/model.rs:281
+msgid "Check the incomplete backups"
+msgstr "Duba ajiyoyin da ba su cika ba"
+
+#: src/main.rs:15
+msgid "Checkpoints Cloner"
+msgstr "Mai kwafin Wuraren dubawa"
+
+#: src/model.rs:235
+msgid "Choose a destination other than the one already in use."
+msgstr "Zaɓi wurin da ake nufi daban da wanda ake amfani da shi."
+
+#: src/model.rs:240
+msgid "Choose a destination other than the source and its .snapshots."
+msgstr "Zaɓi wurin da ake nufi daban da tushe da .snapshots ɗinsa."
+
+#: src/editor.rs:199
+msgid "Choose a source."
+msgstr "Zaɓi tushe."
+
+#: src/model.rs:75
+msgid "Clean destination"
+msgstr "Tsaftace inda ake nufi"
+
+#: src/panels.rs:205 src/panels.rs:27 src/window.rs:307 src/window.rs:926
+msgid "Close"
+msgstr "Rufe"
+
+#: src/panels.rs:95 src/window.rs:679
+msgid "Completed"
+msgstr "An gama"
+
+#: src/window.rs:851
+msgid "Copy to the destination"
+msgstr "Kwafa zuwa inda ake nufi"
+
+#: src/window.rs:903
+msgid "Copying"
+msgstr "Ana kwafa"
+
+#: src/client.rs:65
+msgid "Could not authorize the session."
+msgstr "Ba a iya ba zaman izini ba."
+
+#: src/panels.rs:78
+msgid "Could not read the journal"
+msgstr "Ba a iya karanta jarida ba"
+
+#: src/model.rs:254
+msgid "Could not resolve the server name."
+msgstr "Ba a iya warware sunan sabar ba."
+
+#: src/appearance.rs:39
+msgid "Could not save appearance"
+msgstr "Ba a iya ajiye kamanni ba"
+
+#: src/i18n.rs:312
+msgid "Could not save language: {error}"
+msgstr "Ba a iya ajiye harshe ba: {error}"
+
+#: src/appearance.rs:18
+msgid "Dark"
+msgstr "Duhu"
+
+#: src/model.rs:116
+msgid "Delete backup"
+msgstr "Share ajiya"
+
+#: src/window.rs:851
+msgid "Delete from the destination"
+msgstr "Share daga inda ake nufi"
+
+#: src/window.rs:903
+msgid "Deleting"
+msgstr "Ana sharewa"
+
+#: src/window.rs:605
+msgid "Deselect"
+msgstr "Cire zaɓi"
+
+#: src/window.rs:767
+msgid "Duplicate"
+msgstr "Kwafe"
+
+#: src/editor.rs:86
+msgid "Duplicate backup configuration"
+msgstr "Kwafe wurin ajiya"
+
+#: src/window.rs:765
+msgid "Edit"
+msgstr "Gyara"
+
+#: src/editor.rs:85
+msgid "Edit backup configuration"
+msgstr "Gyara wurin ajiya"
+
+#: src/model.rs:239
+msgid "Enter a valid absolute path."
+msgstr "Shigar da cikakken hanya mai inganci."
+
+#: src/window.rs:636
+msgid "Error details"
+msgstr "Bayanan kuskure"
+
+#: src/editor.rs:26
+msgid "Existing backups will be kept."
+msgstr "Za a ajiye ajiyoyin da ke akwai."
+
+#: src/panels.rs:95 src/window.rs:679
+msgid "Failed"
+msgstr "Ya gaza"
+
+#: src/window.rs:881
+msgid "Finishing the current operation…"
+msgstr "Ana kammala aikin da ke gudana…"
+
+#: src/editor.rs:146 src/editor.rs:147
+msgid "Folder"
+msgstr "Babban fayil"
+
+#: src/appearance.rs:16
+msgid "Follow system"
+msgstr "Bi tsarin na’ura"
+
+#: src/window.rs:567
+msgid "Free space unknown"
+msgstr "Ba a san sarari mara komai ba"
+
+#: src/window.rs:943
+msgid "If it is not the latest backup, synchronize the snapshot numbers afterwards from the main menu."
+msgstr "Idan ba ita ce sabuwar ajiya ba, daga baya ka daidaita lambobin Kwafin lokaci daga babban menu."
+
+#: src/window.rs:245
+msgid "Install the permissions helper with ./preview.sh --install-permissions."
+msgstr "Girka mataimakin izini da ./preview.sh --install-permissions."
+
+#: src/model.rs:236
+msgid "Invalid SSH server."
+msgstr "Sabar SSH mara inganci."
+
+#: src/model.rs:238
+msgid "Invalid SSH user."
+msgstr "Mai amfani SSH mara inganci."
+
+#: src/model.rs:300
+msgid "Invalid backup"
+msgstr "Ajiya da ba ta cika ba"
+
+#: src/editor.rs:212
+msgid "Invalid port."
+msgstr "Tashar jiragen ruwa mara inganci."
+
+#: src/window.rs:213
+msgid "Language"
+msgstr "Harshe"
+
+#: src/i18n.rs:309
+msgid "Language saved. Restart the application to apply it."
+msgstr "An ajiye harshe. Sake kunna manhajar don a yi amfani da shi."
+
+#: src/window.rs:681
+msgid "Last backup this session"
+msgstr "Ajiya ta ƙarshe a wannan zaman"
+
+#: src/panels.rs:52
+msgid "Latest 200 available messages. Some backups may be missing."
+msgstr "Saƙonni 200 na ƙarshe da ke akwai. Wasu ajiyoyi ƙila ba sa nan."
+
+#: src/appearance.rs:17
+msgid "Light"
+msgstr "Haske"
+
+#: src/editor.rs:141 src/window.rs:93
+msgid "Local"
+msgstr "Na gida"
+
+#: src/window.rs:230
+msgid "Main menu"
+msgstr "Babban menu"
+
+#: src/window.rs:251
+msgid "Manage local and remote backups of your Snapper snapshots."
+msgstr "Sarrafa ajiyoyin gida da na nesa na Kwafin lokaci na Snapper ɗinka."
+
+#: src/model.rs:301
+msgid "Metadata pending"
+msgstr "Bayanan metadata na jira"
+
+#: src/editor.rs:122
+msgid "Mount point"
+msgstr "Wurin hawa"
+
+#: src/editor.rs:116
+msgid "Name"
+msgstr "Suna"
+
+#: src/editor.rs:87 src/window.rs:380
+msgid "New backup configuration"
+msgstr "Sabon wurin ajiya"
+
+#: src/window.rs:408
+msgid "No backup configurations"
+msgstr "Babu wuraren ajiya"
+
+#: src/window.rs:508
+msgid "No matches"
+msgstr "Babu masu dacewa"
+
+#: src/panels.rs:108
+msgid "No operations this session"
+msgstr "Babu ayyuka a wannan zaman"
+
+#: src/model.rs:250
+msgid "No route to the server. Check the network and the destination address."
+msgstr "Babu hanya zuwa sabar. Duba hanyar sadarwa da adireshin inda ake nufi."
+
+#: src/model.rs:277
+msgid "No snapshots"
+msgstr "Babu hotunan lokaci"
+
+#: src/model.rs:283
+msgid "No snapshots to back up"
+msgstr "Babu Kwafin lokaci da za a ajiye"
+
+#: src/panels.rs:45
+msgid "No snbk entries"
+msgstr "Babu shigarwar snbk"
+
+#: src/client.rs:64
+msgid "Not authorized"
+msgstr "Ba a ba da izini ba"
+
+#: src/panels.rs:157
+msgid "Not installed."
+msgstr "Ba a girka ba."
+
+#: src/window.rs:813
+msgid "Nothing to do."
+msgstr "Babu abin yi."
+
+#: src/window.rs:938
+msgid "Only the backup at the destination will be deleted."
+msgstr "Ajiyar da ke inda ake nufi kaɗai za a share."
+
+#: src/window.rs:966
+msgid "Operation completed"
+msgstr "An kammala aiki"
+
+#: src/window.rs:306
+msgid "Operation failed"
+msgstr "Operation failed"
+
+#: src/panels.rs:88 src/window.rs:207
+msgid "Operation history"
+msgstr "Tarihin ayyuka"
+
+#: src/window.rs:897
+msgid "Operations completed: {done} of {total}"
+msgstr "Ayyukan da aka kammala: {done} cikin {total}"
+
+#: src/model.rs:302
+msgid "Pending"
+msgstr "Na jira"
+
+#: src/editor.rs:150
+msgid "Port"
+msgstr "Tashar jiragen ruwa"
+
+#: src/editor.rs:168
+msgid "Preferences"
+msgstr "Zaɓuɓɓuka"
+
+#: src/window.rs:409
+msgid "Press + to create your first backup configuration."
+msgstr "Danna + don ƙirƙirar wurin ajiyarka na farko."
+
+#: src/model.rs:308
+msgid "Read-only"
+msgstr "Karantawa kawai"
+
+#: src/window.rs:574
+msgid "Reading snapshots…"
+msgstr "Ana karanta Kwafin lokaci…"
+
+#: src/window.rs:382
+msgid "Refresh"
+msgstr "Sabunta"
+
+#: src/window.rs:282
+msgid "Refreshing…"
+msgstr "Ana sabuntawa…"
+
+#: src/editor.rs:148
+msgid "Remote folder"
+msgstr "Babban fayil na nesa"
+
+#: src/editor.rs:28
+msgid "Remove"
+msgstr "Cire"
+
+#: src/window.rs:769
+msgid "Remove backup configuration"
+msgstr "Cire wurin ajiya"
+
+#: src/editor.rs:25
+msgid "Remove the backup configuration?"
+msgstr "A cire wurin ajiya?"
+
+#: src/editor.rs:171
+msgid "Requires an active snbk timer. It also deletes obsolete backups."
+msgstr "Yana buƙatar mai ƙidayar lokaci na snbk mai aiki. Yana kuma share tsofaffin ajiyoyi."
+
+#: src/model.rs:115
+msgid "Restore"
+msgstr "Maido"
+
+#: src/window.rs:638
+msgid "Retry"
+msgstr "Sake gwadawa"
+
+#: src/editor.rs:153 src/editor.rs:154
+msgid "SSH key path"
+msgstr "Hanyar maɓallin SSH"
+
+#: src/editor.rs:99
+msgid "Save"
+msgstr "Ajiye"
+
+#: src/model.rs:260
+msgid "See the details for the error message."
+msgstr "Duba bayanai don saƙon kuskure."
+
+#: src/window.rs:603
+msgid "Select all"
+msgstr "Zaɓi duka"
+
+#: src/window.rs:528
+msgid "Select {name}"
+msgstr "Zaɓi {name}"
+
+#: src/editor.rs:175
+msgid "Send compressed data"
+msgstr "Aika bayanan da aka matse"
+
+#: src/window.rs:660
+msgid "Send compressed data when supported by both systems"
+msgstr "Aika bayanan da aka matse idan tsarukan biyu sun goyi baya"
+
+#: src/editor.rs:149
+msgid "Server"
+msgstr "Sabar"
+
+#: src/panels.rs:143 src/window.rs:209
+msgid "Services"
+msgstr "Ayyukan sabis"
+
+#: src/client.rs:48 src/client.rs:62
+msgid "Session closed. Unlock again."
+msgstr "An rufe zaman. Sake buɗewa."
+
+#: src/editor.rs:120
+msgid "Snapper configuration"
+msgstr "Tsarin Snapper"
+
+#: src/window.rs:925
+msgid "Snapshot #{number} failed"
+msgstr "Kwafin lokaci #{number} ya gaza"
+
+#: src/panels.rs:204
+msgid "Snapshot numbers synchronized"
+msgstr "An daidaita lambobin Kwafin lokaci"
+
+#: src/window.rs:691
+msgid "Snapshots"
+msgstr "Kwafin lokaci"
+
+#: src/editor.rs:110 src/window.rs:552
+msgid "Source"
+msgstr "Tushe"
+
+#: src/model.rs:310
+msgid "Source missing"
+msgstr "Babu tushe"
+
+#: src/window.rs:873
+msgid "Stop after this operation"
+msgstr "Tsaya bayan wannan aikin"
+
+#: src/model.rs:76 src/panels.rs:193
+msgid "Synchronize"
+msgstr "Daidaita"
+
+#: src/panels.rs:16
+msgid "Synchronize numbers at boot"
+msgstr "Daidaita lambobi lokacin kunnawa"
+
+#: src/panels.rs:190
+msgid "Synchronize snapshot numbers?"
+msgstr "A daidaita lambobin Kwafin lokaci?"
+
+#: src/window.rs:208
+msgid "Synchronize snapshot numbers…"
+msgstr "Daidaita lambobin Kwafin lokaci…"
+
+#: src/panels.rs:120
+msgid "System journal"
+msgstr "Jaridar tsari"
+
+#: src/i18n.rs:322
+msgid "System language"
+msgstr "Harshen na’ura"
+
+#: src/editor.rs:140 src/window.rs:552
+msgid "Target"
+msgstr "Inda ake nufi"
+
+#: src/model.rs:293
+msgid "Target only"
+msgstr "A inda ake nufi kaɗai"
+
+#: src/window.rs:673
+msgid "Target only: {count}"
+msgstr "A inda ake nufi kaɗai: {count}"
+
+#: src/model.rs:234
+msgid "That name already exists."
+msgstr "Wannan sunan ya riga ya wanzu."
+
+#: src/model.rs:237
+msgid "The port must be between 1 and 65535."
+msgstr "Tashar jiragen ruwa dole ta kasance tsakanin 1 da 65535."
+
+#: src/model.rs:256
+msgid "The server did not respond in time."
+msgstr "Sabar ba ta amsa a kan lokaci ba."
+
+#: src/model.rs:252
+msgid "The server refused the connection. Check the SSH port."
+msgstr "Sabar ta ƙi haɗin. Duba tashar SSH."
+
+#: src/panels.rs:46
+msgid "The system has no retained messages from snbk or its service."
+msgstr "Tsarin ba shi da saƙonnin snbk ko na sabis ɗinsa."
+
+#: src/editor.rs:79
+msgid "There are no Snapper configurations on Btrfs."
+msgstr "Babu tsarin Snapper a kan Btrfs."
+
+#: src/panels.rs:119
+msgid "This session"
+msgstr "Wannan zaman"
+
+#: src/model.rs:114
+msgid "Transfer"
+msgstr "Canja wuri"
+
+#: src/window.rs:397
+msgid "Turn on"
+msgstr "Kunna"
+
+#: src/editor.rs:141
+msgid "Type"
+msgstr "Nau'i"
+
+#: src/window.rs:247
+msgid "Unlock"
+msgstr "Buɗe kulle"
+
+#: src/panels.rs:73 src/window.rs:806
+msgid "Update the permissions helper and restart the application."
+msgstr "Sabunta mataimakin izini kuma ka sake fara manhajar."
+
+#: src/model.rs:233
+msgid "Use letters, numbers, hyphens or dots in the name."
+msgstr "Yi amfani da haruffa, lambobi, saƙaƙƙun layi ko ɗigo a cikin suna."
+
+#: src/editor.rs:152
+msgid "User"
+msgstr "Mai amfani"
+
+#: src/model.rs:299
+msgid "Valid backup"
+msgstr "Ajiya mai inganci"
+
+#: src/panels.rs:181 src/window.rs:166 src/window.rs:269
+msgid "Wait for the current operation to finish."
+msgstr "Jira aikin da ke gudana ya ƙare."
+
+#: src/editor.rs:176
+msgid "When supported by both systems"
+msgstr "Idan tsarukan biyu sun goyi baya"
+
+#: src/model.rs:309
+msgid "Writable"
+msgstr "Ana iya rubutawa"
+
+#: src/window.rs:941
+msgid "You may need to restart snapperd to see the snapshot."
+msgstr "Ƙila ka buƙaci sake fara snapperd don ganin Kwafin lokacin."
+
+#: src/panels.rs:15
+msgid "snapper-backup.timer runs the backups of the configurations marked as automatic."
+msgstr "snapper-backup.timer yana gudanar da ajiyoyin wuraren da aka yi wa alamar atomatik."
+
+#: src/panels.rs:191
+msgid "snapper-sync creates in each source an empty folder with the highest number its backups have, so snapper does not reuse numbers already backed up after a restore."
+msgstr "snapper-sync yana ƙirƙira a kowane tushe babban fayil mara komai mai lamba mafi girma ta ajiyoyinsa, domin bayan maidowa snapper kada ya sake amfani da lambobin da aka riga aka ajiye."
+
+#: src/panels.rs:17
+msgid "snapper-sync.service runs snapper-sync at system start, before snapper creates snapshots. Requires snapper 0.13.1 or later."
+msgstr "snapper-sync.service yana gudanar da snapper-sync lokacin da tsarin ya fara, kafin snapper ya ƙirƙiri Kwafin lokaci. Yana buƙatar snapper 0.13.1 ko sabo."
+
+#: src/window.rs:243
+msgid "snbk is missing. Real backups require snapper-backup, available on Fedora 44 and later."
+msgstr "Babu snbk. Ajiya ta gaske tana buƙatar snapper-backup, wanda ke akwai daga Fedora 44."
+
+#: src/panels.rs:148
+msgid "systemd units shipped with snapper-backup. They apply to the whole system."
+msgstr "Rukunan systemd da ke zuwa tare da snapper-backup. Suna shafar dukan tsarin."
+
+#: src/model.rs:279
+msgid "{count} backup pending"
+msgid_plural "{count} backups pending"
+msgstr[0] "Ajiya {count} na jira"
+msgstr[1] "Ajiyoyi {count} na jira"
+
+#: src/window.rs:600
+msgid "{count} selected"
+msgid_plural "{count} selected"
+msgstr[0] "An zaɓi {count}"
+msgstr[1] "An zaɓi {count}"
+
+#: src/window.rs:564
+msgid "{free} free of {total}"
+msgstr "{free} mara komai cikin {total}"
+
+#: src/i18n.rs:329
+msgctxt "language autonym"
+msgid "English"
+msgstr "Hausa"

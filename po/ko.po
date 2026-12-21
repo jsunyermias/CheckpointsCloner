@@ -1,0 +1,611 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: snbk-gtk 0.1.0\n"
+"Language: ko\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+#: src/window.rs:214
+msgid "About Checkpoints Cloner"
+msgstr "체크포인트 복제기 정보"
+
+#: src/model.rs:258
+msgid "Access denied. Check the permissions."
+msgstr "접근이 거부되었습니다. 권한을 확인하세요."
+
+#: src/window.rs:773
+msgid "Actions"
+msgstr "작업"
+
+#: src/window.rs:93
+msgid "All"
+msgstr "전체"
+
+#: src/window.rs:212
+msgid "Appearance"
+msgstr "모양"
+
+#: src/client.rs:63
+msgid "Authentication cancelled"
+msgstr "인증이 취소되었습니다"
+
+#: src/editor.rs:170 src/panels.rs:14 src/window.rs:656
+msgid "Automatic backups"
+msgstr "자동 백업"
+
+#: src/window.rs:396
+msgid "Automatic backups do not run: the snbk timer is off"
+msgstr "자동 백업이 실행되지 않습니다: snbk 타이머가 꺼져 있습니다"
+
+#: src/window.rs:429
+msgid "Automatic only"
+msgstr "자동만"
+
+#: src/model.rs:74
+msgid "Back up now"
+msgstr "지금 백업"
+
+#: src/window.rs:819
+msgid "Backups marked for deletion no longer exist at the source. Deleting them is permanent."
+msgstr "삭제하도록 표시된 백업은 원본에 더 이상 없습니다. 삭제는 되돌릴 수 없습니다."
+
+#: src/panels.rs:217
+msgid "Backups of Snapper snapshots with snbk"
+msgstr "snbk를 이용한 Snapper 스냅샷 백업"
+
+#: src/model.rs:285
+msgid "Backups up to date"
+msgstr "백업이 최신 상태입니다"
+
+#: src/editor.rs:27 src/editor.rs:93 src/panels.rs:192 src/window.rs:826 src/window.rs:947
+msgid "Cancel"
+msgstr "취소"
+
+#: src/window.rs:628
+msgid "Cannot read the destination"
+msgstr "대상을 읽을 수 없습니다"
+
+#: src/model.rs:296
+msgid "Cannot transfer"
+msgstr "전송할 수 없습니다"
+
+#: src/model.rs:281
+msgid "Check the incomplete backups"
+msgstr "불완전한 백업을 확인하세요"
+
+#: src/main.rs:15
+msgid "Checkpoints Cloner"
+msgstr "체크포인트 복제기"
+
+#: src/model.rs:235
+msgid "Choose a destination other than the one already in use."
+msgstr "이미 사용 중인 대상이 아닌 다른 대상을 선택하세요."
+
+#: src/model.rs:240
+msgid "Choose a destination other than the source and its .snapshots."
+msgstr "원본과 그 .snapshots가 아닌 다른 대상을 선택하세요."
+
+#: src/editor.rs:199
+msgid "Choose a source."
+msgstr "원본을 선택하세요."
+
+#: src/model.rs:75
+msgid "Clean destination"
+msgstr "대상 정리"
+
+#: src/panels.rs:205 src/panels.rs:27 src/window.rs:307 src/window.rs:926
+msgid "Close"
+msgstr "닫기"
+
+#: src/panels.rs:95 src/window.rs:679
+msgid "Completed"
+msgstr "완료됨"
+
+#: src/window.rs:851
+msgid "Copy to the destination"
+msgstr "대상으로 복사"
+
+#: src/window.rs:903
+msgid "Copying"
+msgstr "복사 중"
+
+#: src/client.rs:65
+msgid "Could not authorize the session."
+msgstr "세션을 인증하지 못했습니다."
+
+#: src/panels.rs:78
+msgid "Could not read the journal"
+msgstr "저널을 읽지 못했습니다"
+
+#: src/model.rs:254
+msgid "Could not resolve the server name."
+msgstr "서버 이름을 확인하지 못했습니다."
+
+#: src/appearance.rs:39
+msgid "Could not save appearance"
+msgstr "모양을 저장할 수 없습니다"
+
+#: src/i18n.rs:312
+msgid "Could not save language: {error}"
+msgstr "언어를 저장할 수 없습니다: {error}"
+
+#: src/appearance.rs:18
+msgid "Dark"
+msgstr "어둡게"
+
+#: src/model.rs:116
+msgid "Delete backup"
+msgstr "백업 삭제"
+
+#: src/window.rs:851
+msgid "Delete from the destination"
+msgstr "대상에서 삭제"
+
+#: src/window.rs:903
+msgid "Deleting"
+msgstr "삭제 중"
+
+#: src/window.rs:605
+msgid "Deselect"
+msgstr "선택 해제"
+
+#: src/window.rs:767
+msgid "Duplicate"
+msgstr "복제"
+
+#: src/editor.rs:86
+msgid "Duplicate backup configuration"
+msgstr "백업 지점 복제"
+
+#: src/window.rs:765
+msgid "Edit"
+msgstr "편집"
+
+#: src/editor.rs:85
+msgid "Edit backup configuration"
+msgstr "백업 지점 편집"
+
+#: src/model.rs:239
+msgid "Enter a valid absolute path."
+msgstr "올바른 절대 경로를 입력하세요."
+
+#: src/window.rs:636
+msgid "Error details"
+msgstr "오류 세부 정보"
+
+#: src/editor.rs:26
+msgid "Existing backups will be kept."
+msgstr "기존 백업은 유지됩니다."
+
+#: src/panels.rs:95 src/window.rs:679
+msgid "Failed"
+msgstr "실패"
+
+#: src/window.rs:881
+msgid "Finishing the current operation…"
+msgstr "현재 작업을 마무리하는 중…"
+
+#: src/editor.rs:146 src/editor.rs:147
+msgid "Folder"
+msgstr "폴더"
+
+#: src/appearance.rs:16
+msgid "Follow system"
+msgstr "시스템 설정 따르기"
+
+#: src/window.rs:567
+msgid "Free space unknown"
+msgstr "남은 공간을 알 수 없음"
+
+#: src/window.rs:943
+msgid "If it is not the latest backup, synchronize the snapshot numbers afterwards from the main menu."
+msgstr "가장 최근 백업이 아니라면 나중에 주 메뉴에서 스냅샷 번호를 동기화하세요."
+
+#: src/window.rs:245
+msgid "Install the permissions helper with ./preview.sh --install-permissions."
+msgstr "./preview.sh --install-permissions로 권한 도우미를 설치하세요."
+
+#: src/model.rs:236
+msgid "Invalid SSH server."
+msgstr "잘못된 SSH 서버입니다."
+
+#: src/model.rs:238
+msgid "Invalid SSH user."
+msgstr "잘못된 SSH 사용자입니다."
+
+#: src/model.rs:300
+msgid "Invalid backup"
+msgstr "불완전한 백업"
+
+#: src/editor.rs:212
+msgid "Invalid port."
+msgstr "잘못된 포트입니다."
+
+#: src/window.rs:213
+msgid "Language"
+msgstr "언어"
+
+#: src/i18n.rs:309
+msgid "Language saved. Restart the application to apply it."
+msgstr "언어를 저장했습니다. 적용하려면 앱을 다시 시작하십시오."
+
+#: src/window.rs:681
+msgid "Last backup this session"
+msgstr "이번 세션의 마지막 백업"
+
+#: src/panels.rs:52
+msgid "Latest 200 available messages. Some backups may be missing."
+msgstr "사용 가능한 최근 메시지 200개입니다. 일부 백업이 빠져 있을 수 있습니다."
+
+#: src/appearance.rs:17
+msgid "Light"
+msgstr "밝게"
+
+#: src/editor.rs:141 src/window.rs:93
+msgid "Local"
+msgstr "로컬"
+
+#: src/window.rs:230
+msgid "Main menu"
+msgstr "주 메뉴"
+
+#: src/window.rs:251
+msgid "Manage local and remote backups of your Snapper snapshots."
+msgstr "Snapper 스냅샷의 로컬 및 원격 백업을 관리합니다."
+
+#: src/model.rs:301
+msgid "Metadata pending"
+msgstr "메타데이터 대기 중"
+
+#: src/editor.rs:122
+msgid "Mount point"
+msgstr "마운트 지점"
+
+#: src/editor.rs:116
+msgid "Name"
+msgstr "이름"
+
+#: src/editor.rs:87 src/window.rs:380
+msgid "New backup configuration"
+msgstr "새 백업 지점"
+
+#: src/window.rs:408
+msgid "No backup configurations"
+msgstr "백업 지점 없음"
+
+#: src/window.rs:508
+msgid "No matches"
+msgstr "일치하는 항목 없음"
+
+#: src/panels.rs:108
+msgid "No operations this session"
+msgstr "이번 세션의 작업 없음"
+
+#: src/model.rs:250
+msgid "No route to the server. Check the network and the destination address."
+msgstr "서버로 가는 경로가 없습니다. 네트워크와 대상 주소를 확인하세요."
+
+#: src/model.rs:277
+msgid "No snapshots"
+msgstr "스냅샷 없음"
+
+#: src/model.rs:283
+msgid "No snapshots to back up"
+msgstr "백업할 스냅샷 없음"
+
+#: src/panels.rs:45
+msgid "No snbk entries"
+msgstr "snbk 기록 없음"
+
+#: src/client.rs:64
+msgid "Not authorized"
+msgstr "권한이 없습니다"
+
+#: src/panels.rs:157
+msgid "Not installed."
+msgstr "설치되어 있지 않습니다."
+
+#: src/window.rs:813
+msgid "Nothing to do."
+msgstr "할 일이 없습니다."
+
+#: src/window.rs:938
+msgid "Only the backup at the destination will be deleted."
+msgstr "대상에 있는 백업만 삭제됩니다."
+
+#: src/window.rs:966
+msgid "Operation completed"
+msgstr "작업 완료"
+
+#: src/window.rs:306
+msgid "Operation failed"
+msgstr "Operation failed"
+
+#: src/panels.rs:88 src/window.rs:207
+msgid "Operation history"
+msgstr "작업 기록"
+
+#: src/window.rs:897
+msgid "Operations completed: {done} of {total}"
+msgstr "완료된 작업: {total}개 중 {done}개"
+
+#: src/model.rs:302
+msgid "Pending"
+msgstr "대기 중"
+
+#: src/editor.rs:150
+msgid "Port"
+msgstr "포트"
+
+#: src/editor.rs:168
+msgid "Preferences"
+msgstr "환경 설정"
+
+#: src/window.rs:409
+msgid "Press + to create your first backup configuration."
+msgstr "+를 눌러 첫 번째 백업 지점을 만드세요."
+
+#: src/model.rs:308
+msgid "Read-only"
+msgstr "읽기 전용"
+
+#: src/window.rs:574
+msgid "Reading snapshots…"
+msgstr "스냅샷을 읽는 중…"
+
+#: src/window.rs:382
+msgid "Refresh"
+msgstr "새로 고침"
+
+#: src/window.rs:282
+msgid "Refreshing…"
+msgstr "새로 고치는 중…"
+
+#: src/editor.rs:148
+msgid "Remote folder"
+msgstr "원격 폴더"
+
+#: src/editor.rs:28
+msgid "Remove"
+msgstr "제거"
+
+#: src/window.rs:769
+msgid "Remove backup configuration"
+msgstr "백업 지점 제거"
+
+#: src/editor.rs:25
+msgid "Remove the backup configuration?"
+msgstr "백업 지점을 제거할까요?"
+
+#: src/editor.rs:171
+msgid "Requires an active snbk timer. It also deletes obsolete backups."
+msgstr "snbk 타이머가 켜져 있어야 합니다. 오래된 백업도 삭제합니다."
+
+#: src/model.rs:115
+msgid "Restore"
+msgstr "복원"
+
+#: src/window.rs:638
+msgid "Retry"
+msgstr "다시 시도"
+
+#: src/editor.rs:153 src/editor.rs:154
+msgid "SSH key path"
+msgstr "SSH 키 경로"
+
+#: src/editor.rs:99
+msgid "Save"
+msgstr "저장"
+
+#: src/model.rs:260
+msgid "See the details for the error message."
+msgstr "오류 메시지는 세부 정보를 확인하세요."
+
+#: src/window.rs:603
+msgid "Select all"
+msgstr "모두 선택"
+
+#: src/window.rs:528
+msgid "Select {name}"
+msgstr "{name} 선택"
+
+#: src/editor.rs:175
+msgid "Send compressed data"
+msgstr "압축된 데이터 보내기"
+
+#: src/window.rs:660
+msgid "Send compressed data when supported by both systems"
+msgstr "두 시스템이 모두 지원하면 압축된 데이터 보내기"
+
+#: src/editor.rs:149
+msgid "Server"
+msgstr "서버"
+
+#: src/panels.rs:143 src/window.rs:209
+msgid "Services"
+msgstr "서비스"
+
+#: src/client.rs:48 src/client.rs:62
+msgid "Session closed. Unlock again."
+msgstr "세션이 닫혔습니다. 다시 잠금 해제하세요."
+
+#: src/editor.rs:120
+msgid "Snapper configuration"
+msgstr "Snapper 설정"
+
+#: src/window.rs:925
+msgid "Snapshot #{number} failed"
+msgstr "스냅샷 #{number} 실패"
+
+#: src/panels.rs:204
+msgid "Snapshot numbers synchronized"
+msgstr "스냅샷 번호를 동기화했습니다"
+
+#: src/window.rs:691
+msgid "Snapshots"
+msgstr "스냅샷"
+
+#: src/editor.rs:110 src/window.rs:552
+msgid "Source"
+msgstr "원본"
+
+#: src/model.rs:310
+msgid "Source missing"
+msgstr "원본 없음"
+
+#: src/window.rs:873
+msgid "Stop after this operation"
+msgstr "이 작업 후 중지"
+
+#: src/model.rs:76 src/panels.rs:193
+msgid "Synchronize"
+msgstr "동기화"
+
+#: src/panels.rs:16
+msgid "Synchronize numbers at boot"
+msgstr "부팅 시 번호 동기화"
+
+#: src/panels.rs:190
+msgid "Synchronize snapshot numbers?"
+msgstr "스냅샷 번호를 동기화할까요?"
+
+#: src/window.rs:208
+msgid "Synchronize snapshot numbers…"
+msgstr "스냅샷 번호 동기화…"
+
+#: src/panels.rs:120
+msgid "System journal"
+msgstr "시스템 저널"
+
+#: src/i18n.rs:322
+msgid "System language"
+msgstr "시스템 언어"
+
+#: src/editor.rs:140 src/window.rs:552
+msgid "Target"
+msgstr "대상"
+
+#: src/model.rs:293
+msgid "Target only"
+msgstr "대상에만 있음"
+
+#: src/window.rs:673
+msgid "Target only: {count}"
+msgstr "대상에만 있음: {count}"
+
+#: src/model.rs:234
+msgid "That name already exists."
+msgstr "이미 있는 이름입니다."
+
+#: src/model.rs:237
+msgid "The port must be between 1 and 65535."
+msgstr "포트는 1에서 65535 사이여야 합니다."
+
+#: src/model.rs:256
+msgid "The server did not respond in time."
+msgstr "서버가 제시간에 응답하지 않았습니다."
+
+#: src/model.rs:252
+msgid "The server refused the connection. Check the SSH port."
+msgstr "서버가 연결을 거부했습니다. SSH 포트를 확인하세요."
+
+#: src/panels.rs:46
+msgid "The system has no retained messages from snbk or its service."
+msgstr "시스템에 snbk나 그 서비스의 메시지가 남아 있지 않습니다."
+
+#: src/editor.rs:79
+msgid "There are no Snapper configurations on Btrfs."
+msgstr "Btrfs에 Snapper 설정이 없습니다."
+
+#: src/panels.rs:119
+msgid "This session"
+msgstr "이번 세션"
+
+#: src/model.rs:114
+msgid "Transfer"
+msgstr "전송"
+
+#: src/window.rs:397
+msgid "Turn on"
+msgstr "켜기"
+
+#: src/editor.rs:141
+msgid "Type"
+msgstr "형식"
+
+#: src/window.rs:247
+msgid "Unlock"
+msgstr "잠금 해제"
+
+#: src/panels.rs:73 src/window.rs:806
+msgid "Update the permissions helper and restart the application."
+msgstr "권한 도우미를 업데이트하고 애플리케이션을 다시 시작하세요."
+
+#: src/model.rs:233
+msgid "Use letters, numbers, hyphens or dots in the name."
+msgstr "이름에는 문자, 숫자, 하이픈 또는 점을 사용하세요."
+
+#: src/editor.rs:152
+msgid "User"
+msgstr "사용자"
+
+#: src/model.rs:299
+msgid "Valid backup"
+msgstr "올바른 백업"
+
+#: src/panels.rs:181 src/window.rs:166 src/window.rs:269
+msgid "Wait for the current operation to finish."
+msgstr "현재 작업이 끝날 때까지 기다리세요."
+
+#: src/editor.rs:176
+msgid "When supported by both systems"
+msgstr "두 시스템이 모두 지원하는 경우"
+
+#: src/model.rs:309
+msgid "Writable"
+msgstr "쓰기 가능"
+
+#: src/window.rs:941
+msgid "You may need to restart snapperd to see the snapshot."
+msgstr "스냅샷을 보려면 snapperd를 다시 시작해야 할 수 있습니다."
+
+#: src/panels.rs:15
+msgid "snapper-backup.timer runs the backups of the configurations marked as automatic."
+msgstr "snapper-backup.timer는 자동으로 표시된 지점의 백업을 실행합니다."
+
+#: src/panels.rs:191
+msgid "snapper-sync creates in each source an empty folder with the highest number its backups have, so snapper does not reuse numbers already backed up after a restore."
+msgstr "snapper-sync는 각 원본에 그 백업의 가장 큰 번호를 가진 빈 폴더를 만들어, 복원 후 snapper가 이미 백업한 번호를 다시 쓰지 않게 합니다."
+
+#: src/panels.rs:17
+msgid "snapper-sync.service runs snapper-sync at system start, before snapper creates snapshots. Requires snapper 0.13.1 or later."
+msgstr "snapper-sync.service는 시스템 시작 시 snapper가 스냅샷을 만들기 전에 snapper-sync를 실행합니다. snapper 0.13.1 이상이 필요합니다."
+
+#: src/window.rs:243
+msgid "snbk is missing. Real backups require snapper-backup, available on Fedora 44 and later."
+msgstr "snbk가 없습니다. 실제 백업에는 snapper-backup이 필요하며 Fedora 44부터 제공됩니다."
+
+#: src/panels.rs:148
+msgid "systemd units shipped with snapper-backup. They apply to the whole system."
+msgstr "snapper-backup에 포함된 systemd 유닛입니다. 시스템 전체에 적용됩니다."
+
+#: src/model.rs:279
+msgid "{count} backup pending"
+msgid_plural "{count} backups pending"
+msgstr[0] "대기 중인 백업 {count}개"
+
+#: src/window.rs:600
+msgid "{count} selected"
+msgid_plural "{count} selected"
+msgstr[0] "{count}개 선택됨"
+
+#: src/window.rs:564
+msgid "{free} free of {total}"
+msgstr "{total} 중 {free} 남음"
+
+#: src/i18n.rs:329
+msgctxt "language autonym"
+msgid "English"
+msgstr "한국어"

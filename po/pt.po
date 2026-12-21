@@ -1,0 +1,613 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: snbk-gtk 0.1.0\n"
+"Language: pt\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+
+#: src/window.rs:214
+msgid "About Checkpoints Cloner"
+msgstr "Acerca de Clonador de pontos de controlo"
+
+#: src/model.rs:258
+msgid "Access denied. Check the permissions."
+msgstr "Acesso negado. Verifique as permissões."
+
+#: src/window.rs:773
+msgid "Actions"
+msgstr "Ações"
+
+#: src/window.rs:93
+msgid "All"
+msgstr "Todos"
+
+#: src/window.rs:212
+msgid "Appearance"
+msgstr "Aparência"
+
+#: src/client.rs:63
+msgid "Authentication cancelled"
+msgstr "Autenticação cancelada"
+
+#: src/editor.rs:170 src/panels.rs:14 src/window.rs:656
+msgid "Automatic backups"
+msgstr "Cópias automáticas"
+
+#: src/window.rs:396
+msgid "Automatic backups do not run: the snbk timer is off"
+msgstr "As cópias automáticas não são executadas: o temporizador do snbk está desativado"
+
+#: src/window.rs:429
+msgid "Automatic only"
+msgstr "Só automáticos"
+
+#: src/model.rs:74
+msgid "Back up now"
+msgstr "Copiar agora"
+
+#: src/window.rs:819
+msgid "Backups marked for deletion no longer exist at the source. Deleting them is permanent."
+msgstr "As cópias marcadas para eliminar já não existem na origem. A eliminação é irreversível."
+
+#: src/panels.rs:217
+msgid "Backups of Snapper snapshots with snbk"
+msgstr "Cópias dos instantâneos do Snapper com o snbk"
+
+#: src/model.rs:285
+msgid "Backups up to date"
+msgstr "Cópias em dia"
+
+#: src/editor.rs:27 src/editor.rs:93 src/panels.rs:192 src/window.rs:826 src/window.rs:947
+msgid "Cancel"
+msgstr "Cancelar"
+
+#: src/window.rs:628
+msgid "Cannot read the destination"
+msgstr "Não é possível ler o destino"
+
+#: src/model.rs:296
+msgid "Cannot transfer"
+msgstr "Não é possível transferir"
+
+#: src/model.rs:281
+msgid "Check the incomplete backups"
+msgstr "Reveja as cópias incompletas"
+
+#: src/main.rs:15
+msgid "Checkpoints Cloner"
+msgstr "Clonador de pontos de controlo"
+
+#: src/model.rs:235
+msgid "Choose a destination other than the one already in use."
+msgstr "Escolha um destino diferente do que já está em uso."
+
+#: src/model.rs:240
+msgid "Choose a destination other than the source and its .snapshots."
+msgstr "Escolha um destino diferente da origem e do seu .snapshots."
+
+#: src/editor.rs:199
+msgid "Choose a source."
+msgstr "Escolha a origem."
+
+#: src/model.rs:75
+msgid "Clean destination"
+msgstr "Limpar destino"
+
+#: src/panels.rs:205 src/panels.rs:27 src/window.rs:307 src/window.rs:926
+msgid "Close"
+msgstr "Fechar"
+
+#: src/panels.rs:95 src/window.rs:679
+msgid "Completed"
+msgstr "Concluído"
+
+#: src/window.rs:851
+msgid "Copy to the destination"
+msgstr "Copiar para o destino"
+
+#: src/window.rs:903
+msgid "Copying"
+msgstr "A copiar"
+
+#: src/client.rs:65
+msgid "Could not authorize the session."
+msgstr "Não foi possível autorizar a sessão."
+
+#: src/panels.rs:78
+msgid "Could not read the journal"
+msgstr "Não foi possível ler o diário"
+
+#: src/model.rs:254
+msgid "Could not resolve the server name."
+msgstr "Não foi possível resolver o nome do servidor."
+
+#: src/appearance.rs:39
+msgid "Could not save appearance"
+msgstr "Não foi possível guardar a aparência"
+
+#: src/i18n.rs:312
+msgid "Could not save language: {error}"
+msgstr "Não foi possível guardar o idioma: {error}"
+
+#: src/appearance.rs:18
+msgid "Dark"
+msgstr "Escuro"
+
+#: src/model.rs:116
+msgid "Delete backup"
+msgstr "Eliminar cópia"
+
+#: src/window.rs:851
+msgid "Delete from the destination"
+msgstr "Eliminar do destino"
+
+#: src/window.rs:903
+msgid "Deleting"
+msgstr "A eliminar"
+
+#: src/window.rs:605
+msgid "Deselect"
+msgstr "Desselecionar"
+
+#: src/window.rs:767
+msgid "Duplicate"
+msgstr "Duplicar"
+
+#: src/editor.rs:86
+msgid "Duplicate backup configuration"
+msgstr "Duplicar ponto de cópia"
+
+#: src/window.rs:765
+msgid "Edit"
+msgstr "Editar"
+
+#: src/editor.rs:85
+msgid "Edit backup configuration"
+msgstr "Editar ponto de cópia"
+
+#: src/model.rs:239
+msgid "Enter a valid absolute path."
+msgstr "Indique um caminho absoluto válido."
+
+#: src/window.rs:636
+msgid "Error details"
+msgstr "Detalhes do erro"
+
+#: src/editor.rs:26
+msgid "Existing backups will be kept."
+msgstr "As cópias existentes serão mantidas."
+
+#: src/panels.rs:95 src/window.rs:679
+msgid "Failed"
+msgstr "Falhou"
+
+#: src/window.rs:881
+msgid "Finishing the current operation…"
+msgstr "A terminar a operação em curso…"
+
+#: src/editor.rs:146 src/editor.rs:147
+msgid "Folder"
+msgstr "Pasta"
+
+#: src/appearance.rs:16
+msgid "Follow system"
+msgstr "Seguir o sistema"
+
+#: src/window.rs:567
+msgid "Free space unknown"
+msgstr "Espaço livre desconhecido"
+
+#: src/window.rs:943
+msgid "If it is not the latest backup, synchronize the snapshot numbers afterwards from the main menu."
+msgstr "Se não for a cópia mais recente, sincronize depois os números dos instantâneos no menu principal."
+
+#: src/window.rs:245
+msgid "Install the permissions helper with ./preview.sh --install-permissions."
+msgstr "Instale o assistente de permissões com ./preview.sh --install-permissions."
+
+#: src/model.rs:236
+msgid "Invalid SSH server."
+msgstr "Servidor SSH inválido."
+
+#: src/model.rs:238
+msgid "Invalid SSH user."
+msgstr "Utilizador SSH inválido."
+
+#: src/model.rs:300
+msgid "Invalid backup"
+msgstr "Cópia incompleta"
+
+#: src/editor.rs:212
+msgid "Invalid port."
+msgstr "Porta inválida."
+
+#: src/window.rs:213
+msgid "Language"
+msgstr "Idioma"
+
+#: src/i18n.rs:309
+msgid "Language saved. Restart the application to apply it."
+msgstr "Idioma guardado. Reinicie a aplicação para o aplicar."
+
+#: src/window.rs:681
+msgid "Last backup this session"
+msgstr "Última cópia da sessão"
+
+#: src/panels.rs:52
+msgid "Latest 200 available messages. Some backups may be missing."
+msgstr "Últimas 200 mensagens disponíveis. Algumas cópias podem não aparecer."
+
+#: src/appearance.rs:17
+msgid "Light"
+msgstr "Claro"
+
+#: src/editor.rs:141 src/window.rs:93
+msgid "Local"
+msgstr "Local"
+
+#: src/window.rs:230
+msgid "Main menu"
+msgstr "Menu principal"
+
+#: src/window.rs:251
+msgid "Manage local and remote backups of your Snapper snapshots."
+msgstr "Gira as cópias locais e remotas dos seus instantâneos do Snapper."
+
+#: src/model.rs:301
+msgid "Metadata pending"
+msgstr "Metadados pendentes"
+
+#: src/editor.rs:122
+msgid "Mount point"
+msgstr "Ponto de montagem"
+
+#: src/editor.rs:116
+msgid "Name"
+msgstr "Nome"
+
+#: src/editor.rs:87 src/window.rs:380
+msgid "New backup configuration"
+msgstr "Novo ponto de cópia"
+
+#: src/window.rs:408
+msgid "No backup configurations"
+msgstr "Sem pontos de cópia"
+
+#: src/window.rs:508
+msgid "No matches"
+msgstr "Sem resultados"
+
+#: src/panels.rs:108
+msgid "No operations this session"
+msgstr "Sem operações nesta sessão"
+
+#: src/model.rs:250
+msgid "No route to the server. Check the network and the destination address."
+msgstr "Sem rota para o servidor. Verifique a rede e o endereço do destino."
+
+#: src/model.rs:277
+msgid "No snapshots"
+msgstr "Sem instantâneos"
+
+#: src/model.rs:283
+msgid "No snapshots to back up"
+msgstr "Não há instantâneos para copiar"
+
+#: src/panels.rs:45
+msgid "No snbk entries"
+msgstr "Sem registos do snbk"
+
+#: src/client.rs:64
+msgid "Not authorized"
+msgstr "Não autorizado"
+
+#: src/panels.rs:157
+msgid "Not installed."
+msgstr "Não está instalado."
+
+#: src/window.rs:813
+msgid "Nothing to do."
+msgstr "Nada a fazer."
+
+#: src/window.rs:938
+msgid "Only the backup at the destination will be deleted."
+msgstr "Só será eliminada a cópia no destino."
+
+#: src/window.rs:966
+msgid "Operation completed"
+msgstr "Operação concluída"
+
+#: src/window.rs:306
+msgid "Operation failed"
+msgstr "Operation failed"
+
+#: src/panels.rs:88 src/window.rs:207
+msgid "Operation history"
+msgstr "Histórico de operações"
+
+#: src/window.rs:897
+msgid "Operations completed: {done} of {total}"
+msgstr "Operações concluídas: {done} de {total}"
+
+#: src/model.rs:302
+msgid "Pending"
+msgstr "Pendente"
+
+#: src/editor.rs:150
+msgid "Port"
+msgstr "Porta"
+
+#: src/editor.rs:168
+msgid "Preferences"
+msgstr "Preferências"
+
+#: src/window.rs:409
+msgid "Press + to create your first backup configuration."
+msgstr "Prima + para criar o primeiro ponto de cópia."
+
+#: src/model.rs:308
+msgid "Read-only"
+msgstr "Só de leitura"
+
+#: src/window.rs:574
+msgid "Reading snapshots…"
+msgstr "A ler os instantâneos…"
+
+#: src/window.rs:382
+msgid "Refresh"
+msgstr "Atualizar"
+
+#: src/window.rs:282
+msgid "Refreshing…"
+msgstr "A atualizar…"
+
+#: src/editor.rs:148
+msgid "Remote folder"
+msgstr "Pasta remota"
+
+#: src/editor.rs:28
+msgid "Remove"
+msgstr "Remover"
+
+#: src/window.rs:769
+msgid "Remove backup configuration"
+msgstr "Remover ponto de cópia"
+
+#: src/editor.rs:25
+msgid "Remove the backup configuration?"
+msgstr "Remover o ponto de cópia?"
+
+#: src/editor.rs:171
+msgid "Requires an active snbk timer. It also deletes obsolete backups."
+msgstr "Requer o temporizador do snbk ativo. Também elimina as cópias obsoletas."
+
+#: src/model.rs:115
+msgid "Restore"
+msgstr "Restaurar"
+
+#: src/window.rs:638
+msgid "Retry"
+msgstr "Tentar novamente"
+
+#: src/editor.rs:153 src/editor.rs:154
+msgid "SSH key path"
+msgstr "Caminho da chave SSH"
+
+#: src/editor.rs:99
+msgid "Save"
+msgstr "Guardar"
+
+#: src/model.rs:260
+msgid "See the details for the error message."
+msgstr "Consulte os detalhes para ver a mensagem de erro."
+
+#: src/window.rs:603
+msgid "Select all"
+msgstr "Selecionar tudo"
+
+#: src/window.rs:528
+msgid "Select {name}"
+msgstr "Selecionar {name}"
+
+#: src/editor.rs:175
+msgid "Send compressed data"
+msgstr "Enviar dados comprimidos"
+
+#: src/window.rs:660
+msgid "Send compressed data when supported by both systems"
+msgstr "Enviar dados comprimidos se ambos os sistemas o permitirem"
+
+#: src/editor.rs:149
+msgid "Server"
+msgstr "Servidor"
+
+#: src/panels.rs:143 src/window.rs:209
+msgid "Services"
+msgstr "Serviços"
+
+#: src/client.rs:48 src/client.rs:62
+msgid "Session closed. Unlock again."
+msgstr "Sessão fechada. Desbloqueie de novo."
+
+#: src/editor.rs:120
+msgid "Snapper configuration"
+msgstr "Configuração do Snapper"
+
+#: src/window.rs:925
+msgid "Snapshot #{number} failed"
+msgstr "Falha no instantâneo n.º {number}"
+
+#: src/panels.rs:204
+msgid "Snapshot numbers synchronized"
+msgstr "Números dos instantâneos sincronizados"
+
+#: src/window.rs:691
+msgid "Snapshots"
+msgstr "Instantâneos"
+
+#: src/editor.rs:110 src/window.rs:552
+msgid "Source"
+msgstr "Origem"
+
+#: src/model.rs:310
+msgid "Source missing"
+msgstr "Sem origem"
+
+#: src/window.rs:873
+msgid "Stop after this operation"
+msgstr "Parar após esta operação"
+
+#: src/model.rs:76 src/panels.rs:193
+msgid "Synchronize"
+msgstr "Sincronizar"
+
+#: src/panels.rs:16
+msgid "Synchronize numbers at boot"
+msgstr "Sincronizar números no arranque"
+
+#: src/panels.rs:190
+msgid "Synchronize snapshot numbers?"
+msgstr "Sincronizar os números dos instantâneos?"
+
+#: src/window.rs:208
+msgid "Synchronize snapshot numbers…"
+msgstr "Sincronizar números dos instantâneos…"
+
+#: src/panels.rs:120
+msgid "System journal"
+msgstr "Diário do sistema"
+
+#: src/i18n.rs:322
+msgid "System language"
+msgstr "Idioma do sistema"
+
+#: src/editor.rs:140 src/window.rs:552
+msgid "Target"
+msgstr "Destino"
+
+#: src/model.rs:293
+msgid "Target only"
+msgstr "Só no destino"
+
+#: src/window.rs:673
+msgid "Target only: {count}"
+msgstr "Só no destino: {count}"
+
+#: src/model.rs:234
+msgid "That name already exists."
+msgstr "Esse nome já existe."
+
+#: src/model.rs:237
+msgid "The port must be between 1 and 65535."
+msgstr "A porta tem de estar entre 1 e 65535."
+
+#: src/model.rs:256
+msgid "The server did not respond in time."
+msgstr "O servidor não respondeu a tempo."
+
+#: src/model.rs:252
+msgid "The server refused the connection. Check the SSH port."
+msgstr "O servidor recusou a ligação. Verifique a porta SSH."
+
+#: src/panels.rs:46
+msgid "The system has no retained messages from snbk or its service."
+msgstr "O sistema não guarda mensagens do snbk nem do seu serviço."
+
+#: src/editor.rs:79
+msgid "There are no Snapper configurations on Btrfs."
+msgstr "Não há configurações do Snapper em Btrfs."
+
+#: src/panels.rs:119
+msgid "This session"
+msgstr "Esta sessão"
+
+#: src/model.rs:114
+msgid "Transfer"
+msgstr "Transferir"
+
+#: src/window.rs:397
+msgid "Turn on"
+msgstr "Ativar"
+
+#: src/editor.rs:141
+msgid "Type"
+msgstr "Tipo"
+
+#: src/window.rs:247
+msgid "Unlock"
+msgstr "Desbloquear"
+
+#: src/panels.rs:73 src/window.rs:806
+msgid "Update the permissions helper and restart the application."
+msgstr "Atualize o assistente de permissões e reinicie a aplicação."
+
+#: src/model.rs:233
+msgid "Use letters, numbers, hyphens or dots in the name."
+msgstr "Use letras, números, hífenes ou pontos no nome."
+
+#: src/editor.rs:152
+msgid "User"
+msgstr "Utilizador"
+
+#: src/model.rs:299
+msgid "Valid backup"
+msgstr "Cópia válida"
+
+#: src/panels.rs:181 src/window.rs:166 src/window.rs:269
+msgid "Wait for the current operation to finish."
+msgstr "Aguarde que termine a operação em curso."
+
+#: src/editor.rs:176
+msgid "When supported by both systems"
+msgstr "Se ambos os sistemas o permitirem"
+
+#: src/model.rs:309
+msgid "Writable"
+msgstr "Leitura e escrita"
+
+#: src/window.rs:941
+msgid "You may need to restart snapperd to see the snapshot."
+msgstr "Pode ser necessário reiniciar o snapperd para ver o instantâneo."
+
+#: src/panels.rs:15
+msgid "snapper-backup.timer runs the backups of the configurations marked as automatic."
+msgstr "snapper-backup.timer executa as cópias dos pontos marcados como automáticos."
+
+#: src/panels.rs:191
+msgid "snapper-sync creates in each source an empty folder with the highest number its backups have, so snapper does not reuse numbers already backed up after a restore."
+msgstr "snapper-sync cria em cada origem uma pasta vazia com o número mais alto das suas cópias, para que o snapper não volte a usar números já copiados após um restauro."
+
+#: src/panels.rs:17
+msgid "snapper-sync.service runs snapper-sync at system start, before snapper creates snapshots. Requires snapper 0.13.1 or later."
+msgstr "snapper-sync.service executa o snapper-sync no arranque do sistema, antes de o snapper criar instantâneos. Requer snapper 0.13.1 ou posterior."
+
+#: src/window.rs:243
+msgid "snbk is missing. Real backups require snapper-backup, available on Fedora 44 and later."
+msgstr "Falta o snbk. As cópias reais requerem snapper-backup, disponível a partir do Fedora 44."
+
+#: src/panels.rs:148
+msgid "systemd units shipped with snapper-backup. They apply to the whole system."
+msgstr "Unidades do systemd incluídas no snapper-backup. Aplicam-se a todo o sistema."
+
+#: src/model.rs:279
+msgid "{count} backup pending"
+msgid_plural "{count} backups pending"
+msgstr[0] "{count} cópia pendente"
+msgstr[1] "{count} cópias pendentes"
+
+#: src/window.rs:600
+msgid "{count} selected"
+msgid_plural "{count} selected"
+msgstr[0] "{count} selecionado"
+msgstr[1] "{count} selecionados"
+
+#: src/window.rs:564
+msgid "{free} free of {total}"
+msgstr "{free} livres de {total}"
+
+#: src/i18n.rs:329
+msgctxt "language autonym"
+msgid "English"
+msgstr "Português"

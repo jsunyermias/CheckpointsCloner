@@ -1,0 +1,613 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: snbk-gtk 0.1.0\n"
+"Language: tl\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+
+#: src/window.rs:214
+msgid "About Checkpoints Cloner"
+msgstr "Tungkol sa Cloner ng mga Checkpoint"
+
+#: src/model.rs:258
+msgid "Access denied. Check the permissions."
+msgstr "Tinanggihan ang access. Suriin ang mga pahintulot."
+
+#: src/window.rs:773
+msgid "Actions"
+msgstr "Mga aksyon"
+
+#: src/window.rs:93
+msgid "All"
+msgstr "Lahat"
+
+#: src/window.rs:212
+msgid "Appearance"
+msgstr "Hitsura"
+
+#: src/client.rs:63
+msgid "Authentication cancelled"
+msgstr "Kinansela ang pagpapatunay"
+
+#: src/editor.rs:170 src/panels.rs:14 src/window.rs:656
+msgid "Automatic backups"
+msgstr "Mga awtomatikong backup"
+
+#: src/window.rs:396
+msgid "Automatic backups do not run: the snbk timer is off"
+msgstr "Hindi tumatakbo ang mga awtomatikong backup: naka-off ang timer ng snbk"
+
+#: src/window.rs:429
+msgid "Automatic only"
+msgstr "Awtomatiko lang"
+
+#: src/model.rs:74
+msgid "Back up now"
+msgstr "Mag-backup ngayon"
+
+#: src/window.rs:819
+msgid "Backups marked for deletion no longer exist at the source. Deleting them is permanent."
+msgstr "Wala na sa pinagmulan ang mga backup na minarkahang buburahin. Permanente ang pagbura."
+
+#: src/panels.rs:217
+msgid "Backups of Snapper snapshots with snbk"
+msgstr "Mga backup ng mga snapshot ng Snapper gamit ang snbk"
+
+#: src/model.rs:285
+msgid "Backups up to date"
+msgstr "Napapanahon ang mga backup"
+
+#: src/editor.rs:27 src/editor.rs:93 src/panels.rs:192 src/window.rs:826 src/window.rs:947
+msgid "Cancel"
+msgstr "Kanselahin"
+
+#: src/window.rs:628
+msgid "Cannot read the destination"
+msgstr "Hindi mabasa ang destinasyon"
+
+#: src/model.rs:296
+msgid "Cannot transfer"
+msgstr "Hindi mailipat"
+
+#: src/model.rs:281
+msgid "Check the incomplete backups"
+msgstr "Suriin ang mga hindi kumpletong backup"
+
+#: src/main.rs:15
+msgid "Checkpoints Cloner"
+msgstr "Cloner ng mga Checkpoint"
+
+#: src/model.rs:235
+msgid "Choose a destination other than the one already in use."
+msgstr "Pumili ng destinasyong iba sa ginagamit na."
+
+#: src/model.rs:240
+msgid "Choose a destination other than the source and its .snapshots."
+msgstr "Pumili ng destinasyong iba sa pinagmulan at sa .snapshots nito."
+
+#: src/editor.rs:199
+msgid "Choose a source."
+msgstr "Pumili ng pinagmulan."
+
+#: src/model.rs:75
+msgid "Clean destination"
+msgstr "Linisin ang destinasyon"
+
+#: src/panels.rs:205 src/panels.rs:27 src/window.rs:307 src/window.rs:926
+msgid "Close"
+msgstr "Isara"
+
+#: src/panels.rs:95 src/window.rs:679
+msgid "Completed"
+msgstr "Tapos na"
+
+#: src/window.rs:851
+msgid "Copy to the destination"
+msgstr "Kopyahin sa destinasyon"
+
+#: src/window.rs:903
+msgid "Copying"
+msgstr "Kinokopya"
+
+#: src/client.rs:65
+msgid "Could not authorize the session."
+msgstr "Hindi ma-awtorisa ang session."
+
+#: src/panels.rs:78
+msgid "Could not read the journal"
+msgstr "Hindi mabasa ang journal"
+
+#: src/model.rs:254
+msgid "Could not resolve the server name."
+msgstr "Hindi ma-resolve ang pangalan ng server."
+
+#: src/appearance.rs:39
+msgid "Could not save appearance"
+msgstr "Hindi ma-save ang hitsura"
+
+#: src/i18n.rs:312
+msgid "Could not save language: {error}"
+msgstr "Hindi ma-save ang wika: {error}"
+
+#: src/appearance.rs:18
+msgid "Dark"
+msgstr "Madilim"
+
+#: src/model.rs:116
+msgid "Delete backup"
+msgstr "Burahin ang backup"
+
+#: src/window.rs:851
+msgid "Delete from the destination"
+msgstr "Burahin mula sa destinasyon"
+
+#: src/window.rs:903
+msgid "Deleting"
+msgstr "Binubura"
+
+#: src/window.rs:605
+msgid "Deselect"
+msgstr "Alisin sa pagkakapili"
+
+#: src/window.rs:767
+msgid "Duplicate"
+msgstr "I-duplicate"
+
+#: src/editor.rs:86
+msgid "Duplicate backup configuration"
+msgstr "I-duplicate ang backup point"
+
+#: src/window.rs:765
+msgid "Edit"
+msgstr "I-edit"
+
+#: src/editor.rs:85
+msgid "Edit backup configuration"
+msgstr "I-edit ang backup point"
+
+#: src/model.rs:239
+msgid "Enter a valid absolute path."
+msgstr "Maglagay ng wastong absolute path."
+
+#: src/window.rs:636
+msgid "Error details"
+msgstr "Mga detalye ng error"
+
+#: src/editor.rs:26
+msgid "Existing backups will be kept."
+msgstr "Pananatilihin ang mga kasalukuyang backup."
+
+#: src/panels.rs:95 src/window.rs:679
+msgid "Failed"
+msgstr "Nabigo"
+
+#: src/window.rs:881
+msgid "Finishing the current operation…"
+msgstr "Tinatapos ang kasalukuyang operasyon…"
+
+#: src/editor.rs:146 src/editor.rs:147
+msgid "Folder"
+msgstr "Folder"
+
+#: src/appearance.rs:16
+msgid "Follow system"
+msgstr "Sundin ang sistema"
+
+#: src/window.rs:567
+msgid "Free space unknown"
+msgstr "Hindi alam ang bakanteng espasyo"
+
+#: src/window.rs:943
+msgid "If it is not the latest backup, synchronize the snapshot numbers afterwards from the main menu."
+msgstr "Kung hindi ito ang pinakabagong backup, i-sync pagkatapos ang mga numero ng snapshot mula sa pangunahing menu."
+
+#: src/window.rs:245
+msgid "Install the permissions helper with ./preview.sh --install-permissions."
+msgstr "I-install ang permissions helper gamit ang ./preview.sh --install-permissions."
+
+#: src/model.rs:236
+msgid "Invalid SSH server."
+msgstr "Hindi wastong SSH server."
+
+#: src/model.rs:238
+msgid "Invalid SSH user."
+msgstr "Hindi wastong SSH user."
+
+#: src/model.rs:300
+msgid "Invalid backup"
+msgstr "Hindi kumpletong backup"
+
+#: src/editor.rs:212
+msgid "Invalid port."
+msgstr "Hindi wastong port."
+
+#: src/window.rs:213
+msgid "Language"
+msgstr "Wika"
+
+#: src/i18n.rs:309
+msgid "Language saved. Restart the application to apply it."
+msgstr "Na-save ang wika. I-restart ang application upang mailapat ito."
+
+#: src/window.rs:681
+msgid "Last backup this session"
+msgstr "Huling backup sa session na ito"
+
+#: src/panels.rs:52
+msgid "Latest 200 available messages. Some backups may be missing."
+msgstr "Huling 200 available na mensahe. Maaaring may mga backup na wala rito."
+
+#: src/appearance.rs:17
+msgid "Light"
+msgstr "Maliwanag"
+
+#: src/editor.rs:141 src/window.rs:93
+msgid "Local"
+msgstr "Lokal"
+
+#: src/window.rs:230
+msgid "Main menu"
+msgstr "Pangunahing menu"
+
+#: src/window.rs:251
+msgid "Manage local and remote backups of your Snapper snapshots."
+msgstr "Pamahalaan ang mga lokal at remote na backup ng iyong mga snapshot ng Snapper."
+
+#: src/model.rs:301
+msgid "Metadata pending"
+msgstr "Nakabinbin ang metadata"
+
+#: src/editor.rs:122
+msgid "Mount point"
+msgstr "Mount point"
+
+#: src/editor.rs:116
+msgid "Name"
+msgstr "Pangalan"
+
+#: src/editor.rs:87 src/window.rs:380
+msgid "New backup configuration"
+msgstr "Bagong backup point"
+
+#: src/window.rs:408
+msgid "No backup configurations"
+msgstr "Walang mga backup point"
+
+#: src/window.rs:508
+msgid "No matches"
+msgstr "Walang tugma"
+
+#: src/panels.rs:108
+msgid "No operations this session"
+msgstr "Walang operasyon sa session na ito"
+
+#: src/model.rs:250
+msgid "No route to the server. Check the network and the destination address."
+msgstr "Walang ruta papunta sa server. Suriin ang network at ang address ng destinasyon."
+
+#: src/model.rs:277
+msgid "No snapshots"
+msgstr "Walang snapshot"
+
+#: src/model.rs:283
+msgid "No snapshots to back up"
+msgstr "Walang snapshot na iba-backup"
+
+#: src/panels.rs:45
+msgid "No snbk entries"
+msgstr "Walang entry ng snbk"
+
+#: src/client.rs:64
+msgid "Not authorized"
+msgstr "Walang awtorisasyon"
+
+#: src/panels.rs:157
+msgid "Not installed."
+msgstr "Hindi naka-install."
+
+#: src/window.rs:813
+msgid "Nothing to do."
+msgstr "Walang gagawin."
+
+#: src/window.rs:938
+msgid "Only the backup at the destination will be deleted."
+msgstr "Ang backup lang sa destinasyon ang buburahin."
+
+#: src/window.rs:966
+msgid "Operation completed"
+msgstr "Tapos na ang operasyon"
+
+#: src/window.rs:306
+msgid "Operation failed"
+msgstr "Operation failed"
+
+#: src/panels.rs:88 src/window.rs:207
+msgid "Operation history"
+msgstr "Kasaysayan ng operasyon"
+
+#: src/window.rs:897
+msgid "Operations completed: {done} of {total}"
+msgstr "Mga natapos na operasyon: {done} sa {total}"
+
+#: src/model.rs:302
+msgid "Pending"
+msgstr "Nakabinbin"
+
+#: src/editor.rs:150
+msgid "Port"
+msgstr "Port"
+
+#: src/editor.rs:168
+msgid "Preferences"
+msgstr "Mga kagustuhan"
+
+#: src/window.rs:409
+msgid "Press + to create your first backup configuration."
+msgstr "Pindutin ang + para gawin ang iyong unang backup point."
+
+#: src/model.rs:308
+msgid "Read-only"
+msgstr "Read-only"
+
+#: src/window.rs:574
+msgid "Reading snapshots…"
+msgstr "Binabasa ang mga snapshot…"
+
+#: src/window.rs:382
+msgid "Refresh"
+msgstr "I-refresh"
+
+#: src/window.rs:282
+msgid "Refreshing…"
+msgstr "Nire-refresh…"
+
+#: src/editor.rs:148
+msgid "Remote folder"
+msgstr "Remote na folder"
+
+#: src/editor.rs:28
+msgid "Remove"
+msgstr "Alisin"
+
+#: src/window.rs:769
+msgid "Remove backup configuration"
+msgstr "Alisin ang backup point"
+
+#: src/editor.rs:25
+msgid "Remove the backup configuration?"
+msgstr "Alisin ang backup point?"
+
+#: src/editor.rs:171
+msgid "Requires an active snbk timer. It also deletes obsolete backups."
+msgstr "Kailangan ng aktibong timer ng snbk. Binubura rin nito ang mga lumang backup."
+
+#: src/model.rs:115
+msgid "Restore"
+msgstr "Ibalik"
+
+#: src/window.rs:638
+msgid "Retry"
+msgstr "Subukan muli"
+
+#: src/editor.rs:153 src/editor.rs:154
+msgid "SSH key path"
+msgstr "Path ng SSH key"
+
+#: src/editor.rs:99
+msgid "Save"
+msgstr "I-save"
+
+#: src/model.rs:260
+msgid "See the details for the error message."
+msgstr "Tingnan ang mga detalye para sa mensahe ng error."
+
+#: src/window.rs:603
+msgid "Select all"
+msgstr "Piliin lahat"
+
+#: src/window.rs:528
+msgid "Select {name}"
+msgstr "Piliin ang {name}"
+
+#: src/editor.rs:175
+msgid "Send compressed data"
+msgstr "Magpadala ng naka-compress na data"
+
+#: src/window.rs:660
+msgid "Send compressed data when supported by both systems"
+msgstr "Magpadala ng naka-compress na data kung sinusuportahan ng parehong sistema"
+
+#: src/editor.rs:149
+msgid "Server"
+msgstr "Server"
+
+#: src/panels.rs:143 src/window.rs:209
+msgid "Services"
+msgstr "Mga serbisyo"
+
+#: src/client.rs:48 src/client.rs:62
+msgid "Session closed. Unlock again."
+msgstr "Sarado na ang session. I-unlock muli."
+
+#: src/editor.rs:120
+msgid "Snapper configuration"
+msgstr "Configuration ng Snapper"
+
+#: src/window.rs:925
+msgid "Snapshot #{number} failed"
+msgstr "Nabigo ang snapshot #{number}"
+
+#: src/panels.rs:204
+msgid "Snapshot numbers synchronized"
+msgstr "Na-sync ang mga numero ng snapshot"
+
+#: src/window.rs:691
+msgid "Snapshots"
+msgstr "Mga snapshot"
+
+#: src/editor.rs:110 src/window.rs:552
+msgid "Source"
+msgstr "Pinagmulan"
+
+#: src/model.rs:310
+msgid "Source missing"
+msgstr "Walang pinagmulan"
+
+#: src/window.rs:873
+msgid "Stop after this operation"
+msgstr "Huminto pagkatapos ng operasyong ito"
+
+#: src/model.rs:76 src/panels.rs:193
+msgid "Synchronize"
+msgstr "I-sync"
+
+#: src/panels.rs:16
+msgid "Synchronize numbers at boot"
+msgstr "I-sync ang mga numero sa pag-boot"
+
+#: src/panels.rs:190
+msgid "Synchronize snapshot numbers?"
+msgstr "I-sync ang mga numero ng snapshot?"
+
+#: src/window.rs:208
+msgid "Synchronize snapshot numbers…"
+msgstr "I-sync ang mga numero ng snapshot…"
+
+#: src/panels.rs:120
+msgid "System journal"
+msgstr "Journal ng sistema"
+
+#: src/i18n.rs:322
+msgid "System language"
+msgstr "Wika ng sistema"
+
+#: src/editor.rs:140 src/window.rs:552
+msgid "Target"
+msgstr "Destinasyon"
+
+#: src/model.rs:293
+msgid "Target only"
+msgstr "Sa destinasyon lang"
+
+#: src/window.rs:673
+msgid "Target only: {count}"
+msgstr "Sa destinasyon lang: {count}"
+
+#: src/model.rs:234
+msgid "That name already exists."
+msgstr "Mayroon nang ganyang pangalan."
+
+#: src/model.rs:237
+msgid "The port must be between 1 and 65535."
+msgstr "Dapat nasa pagitan ng 1 at 65535 ang port."
+
+#: src/model.rs:256
+msgid "The server did not respond in time."
+msgstr "Hindi sumagot ang server sa takdang oras."
+
+#: src/model.rs:252
+msgid "The server refused the connection. Check the SSH port."
+msgstr "Tinanggihan ng server ang koneksyon. Suriin ang SSH port."
+
+#: src/panels.rs:46
+msgid "The system has no retained messages from snbk or its service."
+msgstr "Walang nakatagong mensahe ang sistema mula sa snbk o sa serbisyo nito."
+
+#: src/editor.rs:79
+msgid "There are no Snapper configurations on Btrfs."
+msgstr "Walang configuration ng Snapper sa Btrfs."
+
+#: src/panels.rs:119
+msgid "This session"
+msgstr "Ang session na ito"
+
+#: src/model.rs:114
+msgid "Transfer"
+msgstr "Ilipat"
+
+#: src/window.rs:397
+msgid "Turn on"
+msgstr "I-on"
+
+#: src/editor.rs:141
+msgid "Type"
+msgstr "Uri"
+
+#: src/window.rs:247
+msgid "Unlock"
+msgstr "I-unlock"
+
+#: src/panels.rs:73 src/window.rs:806
+msgid "Update the permissions helper and restart the application."
+msgstr "I-update ang permissions helper at i-restart ang application."
+
+#: src/model.rs:233
+msgid "Use letters, numbers, hyphens or dots in the name."
+msgstr "Gumamit ng mga titik, numero, gitling o tuldok sa pangalan."
+
+#: src/editor.rs:152
+msgid "User"
+msgstr "User"
+
+#: src/model.rs:299
+msgid "Valid backup"
+msgstr "Wastong backup"
+
+#: src/panels.rs:181 src/window.rs:166 src/window.rs:269
+msgid "Wait for the current operation to finish."
+msgstr "Hintaying matapos ang kasalukuyang operasyon."
+
+#: src/editor.rs:176
+msgid "When supported by both systems"
+msgstr "Kung sinusuportahan ng parehong sistema"
+
+#: src/model.rs:309
+msgid "Writable"
+msgstr "Nasusulatan"
+
+#: src/window.rs:941
+msgid "You may need to restart snapperd to see the snapshot."
+msgstr "Maaaring kailangan mong i-restart ang snapperd para makita ang snapshot."
+
+#: src/panels.rs:15
+msgid "snapper-backup.timer runs the backups of the configurations marked as automatic."
+msgstr "Pinapatakbo ng snapper-backup.timer ang mga backup ng mga point na minarkahang awtomatiko."
+
+#: src/panels.rs:191
+msgid "snapper-sync creates in each source an empty folder with the highest number its backups have, so snapper does not reuse numbers already backed up after a restore."
+msgstr "Gumagawa ang snapper-sync sa bawat pinagmulan ng walang lamang folder na may pinakamalaking numero ng mga backup nito, para hindi muling gamitin ng snapper ang mga numerong na-backup na pagkatapos ng pagbabalik."
+
+#: src/panels.rs:17
+msgid "snapper-sync.service runs snapper-sync at system start, before snapper creates snapshots. Requires snapper 0.13.1 or later."
+msgstr "Pinapatakbo ng snapper-sync.service ang snapper-sync sa pagsisimula ng sistema, bago gumawa ng mga snapshot ang snapper. Kailangan ang snapper 0.13.1 o mas bago."
+
+#: src/window.rs:243
+msgid "snbk is missing. Real backups require snapper-backup, available on Fedora 44 and later."
+msgstr "Walang snbk. Kailangan ng tunay na backup ang snapper-backup, na available sa Fedora 44 at mas bago."
+
+#: src/panels.rs:148
+msgid "systemd units shipped with snapper-backup. They apply to the whole system."
+msgstr "Mga systemd unit na kasama ng snapper-backup. Para sa buong sistema ang mga ito."
+
+#: src/model.rs:279
+msgid "{count} backup pending"
+msgid_plural "{count} backups pending"
+msgstr[0] "{count} backup na nakabinbin"
+msgstr[1] "{count} backup na nakabinbin"
+
+#: src/window.rs:600
+msgid "{count} selected"
+msgid_plural "{count} selected"
+msgstr[0] "{count} ang napili"
+msgstr[1] "{count} ang napili"
+
+#: src/window.rs:564
+msgid "{free} free of {total}"
+msgstr "{free} bakante sa {total}"
+
+#: src/i18n.rs:329
+msgctxt "language autonym"
+msgid "English"
+msgstr "Tagalog"

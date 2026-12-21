@@ -1,0 +1,613 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: snbk-gtk 0.1.0\n"
+"Language: te\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: src/window.rs:214
+msgid "About Checkpoints Cloner"
+msgstr "తనిఖీ పాయింట్ల క్లోనర్ గురించి"
+
+#: src/model.rs:258
+msgid "Access denied. Check the permissions."
+msgstr "ప్రాప్యత నిరాకరించబడింది. అనుమతులు తనిఖీ చేయండి."
+
+#: src/window.rs:773
+msgid "Actions"
+msgstr "చర్యలు"
+
+#: src/window.rs:93
+msgid "All"
+msgstr "అన్నీ"
+
+#: src/window.rs:212
+msgid "Appearance"
+msgstr "రూపం"
+
+#: src/client.rs:63
+msgid "Authentication cancelled"
+msgstr "ప్రమాణీకరణ రద్దు చేయబడింది"
+
+#: src/editor.rs:170 src/panels.rs:14 src/window.rs:656
+msgid "Automatic backups"
+msgstr "స్వయంచాలక బ్యాకప్‌లు"
+
+#: src/window.rs:396
+msgid "Automatic backups do not run: the snbk timer is off"
+msgstr "స్వయంచాలక బ్యాకప్‌లు నడవడం లేదు: snbk టైమర్ ఆఫ్‌లో ఉంది"
+
+#: src/window.rs:429
+msgid "Automatic only"
+msgstr "స్వయంచాలకమైనవి మాత్రమే"
+
+#: src/model.rs:74
+msgid "Back up now"
+msgstr "ఇప్పుడే బ్యాకప్ తీయి"
+
+#: src/window.rs:819
+msgid "Backups marked for deletion no longer exist at the source. Deleting them is permanent."
+msgstr "తొలగించడానికి గుర్తించిన బ్యాకప్‌లు ఇకపై మూలంలో లేవు. తొలగింపు శాశ్వతం."
+
+#: src/panels.rs:217
+msgid "Backups of Snapper snapshots with snbk"
+msgstr "snbk తో Snapper స్నాప్‌షాట్‌ల బ్యాకప్‌లు"
+
+#: src/model.rs:285
+msgid "Backups up to date"
+msgstr "బ్యాకప్‌లు తాజాగా ఉన్నాయి"
+
+#: src/editor.rs:27 src/editor.rs:93 src/panels.rs:192 src/window.rs:826 src/window.rs:947
+msgid "Cancel"
+msgstr "రద్దుచేయి"
+
+#: src/window.rs:628
+msgid "Cannot read the destination"
+msgstr "గమ్యాన్ని చదవలేము"
+
+#: src/model.rs:296
+msgid "Cannot transfer"
+msgstr "బదిలీ చేయలేము"
+
+#: src/model.rs:281
+msgid "Check the incomplete backups"
+msgstr "అసంపూర్ణ బ్యాకప్‌లను తనిఖీ చేయండి"
+
+#: src/main.rs:15
+msgid "Checkpoints Cloner"
+msgstr "తనిఖీ పాయింట్ల క్లోనర్"
+
+#: src/model.rs:235
+msgid "Choose a destination other than the one already in use."
+msgstr "ఇప్పటికే వాడుతున్న గమ్యం కాకుండా వేరే గమ్యాన్ని ఎంచుకోండి."
+
+#: src/model.rs:240
+msgid "Choose a destination other than the source and its .snapshots."
+msgstr "మూలం మరియు దాని .snapshots కాకుండా వేరే గమ్యాన్ని ఎంచుకోండి."
+
+#: src/editor.rs:199
+msgid "Choose a source."
+msgstr "మూలాన్ని ఎంచుకోండి."
+
+#: src/model.rs:75
+msgid "Clean destination"
+msgstr "గమ్యాన్ని శుభ్రం చేయి"
+
+#: src/panels.rs:205 src/panels.rs:27 src/window.rs:307 src/window.rs:926
+msgid "Close"
+msgstr "మూయి"
+
+#: src/panels.rs:95 src/window.rs:679
+msgid "Completed"
+msgstr "పూర్తైంది"
+
+#: src/window.rs:851
+msgid "Copy to the destination"
+msgstr "గమ్యానికి కాపీ చేయి"
+
+#: src/window.rs:903
+msgid "Copying"
+msgstr "కాపీ చేస్తోంది"
+
+#: src/client.rs:65
+msgid "Could not authorize the session."
+msgstr "సెషన్‌ను అధీకృతం చేయలేకపోయింది."
+
+#: src/panels.rs:78
+msgid "Could not read the journal"
+msgstr "జర్నల్‌ను చదవలేకపోయింది"
+
+#: src/model.rs:254
+msgid "Could not resolve the server name."
+msgstr "సర్వర్ పేరును పరిష్కరించలేకపోయింది."
+
+#: src/appearance.rs:39
+msgid "Could not save appearance"
+msgstr "రూపాన్ని భద్రపరచలేకపోయింది"
+
+#: src/i18n.rs:312
+msgid "Could not save language: {error}"
+msgstr "భాషను భద్రపరచలేకపోయింది: {error}"
+
+#: src/appearance.rs:18
+msgid "Dark"
+msgstr "ముదురు"
+
+#: src/model.rs:116
+msgid "Delete backup"
+msgstr "బ్యాకప్‌ను తొలగించు"
+
+#: src/window.rs:851
+msgid "Delete from the destination"
+msgstr "గమ్యం నుండి తొలగించు"
+
+#: src/window.rs:903
+msgid "Deleting"
+msgstr "తొలగిస్తోంది"
+
+#: src/window.rs:605
+msgid "Deselect"
+msgstr "ఎంపికను తీసివేయి"
+
+#: src/window.rs:767
+msgid "Duplicate"
+msgstr "నకలు చేయి"
+
+#: src/editor.rs:86
+msgid "Duplicate backup configuration"
+msgstr "బ్యాకప్ పాయింట్‌ను నకలు చేయి"
+
+#: src/window.rs:765
+msgid "Edit"
+msgstr "సవరించు"
+
+#: src/editor.rs:85
+msgid "Edit backup configuration"
+msgstr "బ్యాకప్ పాయింట్‌ను సవరించు"
+
+#: src/model.rs:239
+msgid "Enter a valid absolute path."
+msgstr "సరైన పూర్తి పాత్‌ను నమోదు చేయండి."
+
+#: src/window.rs:636
+msgid "Error details"
+msgstr "లోపం వివరాలు"
+
+#: src/editor.rs:26
+msgid "Existing backups will be kept."
+msgstr "ఉన్న బ్యాకప్‌లు ఉంచబడతాయి."
+
+#: src/panels.rs:95 src/window.rs:679
+msgid "Failed"
+msgstr "విఫలమైంది"
+
+#: src/window.rs:881
+msgid "Finishing the current operation…"
+msgstr "ప్రస్తుత చర్య ముగుస్తోంది…"
+
+#: src/editor.rs:146 src/editor.rs:147
+msgid "Folder"
+msgstr "సంచయం"
+
+#: src/appearance.rs:16
+msgid "Follow system"
+msgstr "వ్యవస్థను అనుసరించు"
+
+#: src/window.rs:567
+msgid "Free space unknown"
+msgstr "ఖాళీ స్థలం తెలియదు"
+
+#: src/window.rs:943
+msgid "If it is not the latest backup, synchronize the snapshot numbers afterwards from the main menu."
+msgstr "ఇది తాజా బ్యాకప్ కాకపోతే, తర్వాత ప్రధాన మెనూ నుండి స్నాప్‌షాట్ సంఖ్యలను సమకాలీకరించండి."
+
+#: src/window.rs:245
+msgid "Install the permissions helper with ./preview.sh --install-permissions."
+msgstr "./preview.sh --install-permissions తో అనుమతుల సహాయకాన్ని స్థాపించండి."
+
+#: src/model.rs:236
+msgid "Invalid SSH server."
+msgstr "చెల్లని SSH సర్వర్."
+
+#: src/model.rs:238
+msgid "Invalid SSH user."
+msgstr "చెల్లని SSH వాడుకరి."
+
+#: src/model.rs:300
+msgid "Invalid backup"
+msgstr "అసంపూర్ణ బ్యాకప్"
+
+#: src/editor.rs:212
+msgid "Invalid port."
+msgstr "చెల్లని పోర్ట్."
+
+#: src/window.rs:213
+msgid "Language"
+msgstr "భాష"
+
+#: src/i18n.rs:309
+msgid "Language saved. Restart the application to apply it."
+msgstr "భాష భద్రపరచబడింది. వర్తింపజేయడానికి అనువర్తనాన్ని పునఃప్రారంభించండి."
+
+#: src/window.rs:681
+msgid "Last backup this session"
+msgstr "ఈ సెషన్‌లో చివరి బ్యాకప్"
+
+#: src/panels.rs:52
+msgid "Latest 200 available messages. Some backups may be missing."
+msgstr "అందుబాటులో ఉన్న చివరి 200 సందేశాలు. కొన్ని బ్యాకప్‌లు ఇక్కడ లేకపోవచ్చు."
+
+#: src/appearance.rs:17
+msgid "Light"
+msgstr "లేత"
+
+#: src/editor.rs:141 src/window.rs:93
+msgid "Local"
+msgstr "స్థానిక"
+
+#: src/window.rs:230
+msgid "Main menu"
+msgstr "ప్రధాన మెనూ"
+
+#: src/window.rs:251
+msgid "Manage local and remote backups of your Snapper snapshots."
+msgstr "మీ Snapper స్నాప్‌షాట్‌ల స్థానిక మరియు రిమోట్ బ్యాకప్‌లను నిర్వహించండి."
+
+#: src/model.rs:301
+msgid "Metadata pending"
+msgstr "మెటాడేటా పెండింగ్‌లో ఉంది"
+
+#: src/editor.rs:122
+msgid "Mount point"
+msgstr "మౌంట్ పాయింట్"
+
+#: src/editor.rs:116
+msgid "Name"
+msgstr "పేరు"
+
+#: src/editor.rs:87 src/window.rs:380
+msgid "New backup configuration"
+msgstr "కొత్త బ్యాకప్ పాయింట్"
+
+#: src/window.rs:408
+msgid "No backup configurations"
+msgstr "బ్యాకప్ పాయింట్లు లేవు"
+
+#: src/window.rs:508
+msgid "No matches"
+msgstr "సరిపోలికలు లేవు"
+
+#: src/panels.rs:108
+msgid "No operations this session"
+msgstr "ఈ సెషన్‌లో చర్యలు లేవు"
+
+#: src/model.rs:250
+msgid "No route to the server. Check the network and the destination address."
+msgstr "సర్వర్‌కు మార్గం లేదు. నెట్‌వర్క్ మరియు గమ్యం చిరునామాను తనిఖీ చేయండి."
+
+#: src/model.rs:277
+msgid "No snapshots"
+msgstr "స్నాప్‌షాట్‌లు లేవు"
+
+#: src/model.rs:283
+msgid "No snapshots to back up"
+msgstr "బ్యాకప్ తీయడానికి స్నాప్‌షాట్‌లు లేవు"
+
+#: src/panels.rs:45
+msgid "No snbk entries"
+msgstr "snbk నమోదులు లేవు"
+
+#: src/client.rs:64
+msgid "Not authorized"
+msgstr "అధికారం లేదు"
+
+#: src/panels.rs:157
+msgid "Not installed."
+msgstr "స్థాపించబడలేదు."
+
+#: src/window.rs:813
+msgid "Nothing to do."
+msgstr "చేయడానికి ఏమీ లేదు."
+
+#: src/window.rs:938
+msgid "Only the backup at the destination will be deleted."
+msgstr "గమ్యంలోని బ్యాకప్ మాత్రమే తొలగించబడుతుంది."
+
+#: src/window.rs:966
+msgid "Operation completed"
+msgstr "చర్య పూర్తయింది"
+
+#: src/window.rs:306
+msgid "Operation failed"
+msgstr "Operation failed"
+
+#: src/panels.rs:88 src/window.rs:207
+msgid "Operation history"
+msgstr "చర్యల చరిత్ర"
+
+#: src/window.rs:897
+msgid "Operations completed: {done} of {total}"
+msgstr "పూర్తయిన చర్యలు: {total} లో {done}"
+
+#: src/model.rs:302
+msgid "Pending"
+msgstr "పెండింగ్"
+
+#: src/editor.rs:150
+msgid "Port"
+msgstr "పోర్ట్"
+
+#: src/editor.rs:168
+msgid "Preferences"
+msgstr "అభిరుచులు"
+
+#: src/window.rs:409
+msgid "Press + to create your first backup configuration."
+msgstr "మొదటి బ్యాకప్ పాయింట్ సృష్టించడానికి + నొక్కండి."
+
+#: src/model.rs:308
+msgid "Read-only"
+msgstr "చదవడానికి మాత్రమే"
+
+#: src/window.rs:574
+msgid "Reading snapshots…"
+msgstr "స్నాప్‌షాట్‌లను చదువుతోంది…"
+
+#: src/window.rs:382
+msgid "Refresh"
+msgstr "తాజాపరుచు"
+
+#: src/window.rs:282
+msgid "Refreshing…"
+msgstr "తాజాపరుస్తోంది…"
+
+#: src/editor.rs:148
+msgid "Remote folder"
+msgstr "రిమోట్ ఫోల్డర్"
+
+#: src/editor.rs:28
+msgid "Remove"
+msgstr "తీసివేయి"
+
+#: src/window.rs:769
+msgid "Remove backup configuration"
+msgstr "బ్యాకప్ పాయింట్‌ను తీసివేయి"
+
+#: src/editor.rs:25
+msgid "Remove the backup configuration?"
+msgstr "బ్యాకప్ పాయింట్‌ను తీసివేయాలా?"
+
+#: src/editor.rs:171
+msgid "Requires an active snbk timer. It also deletes obsolete backups."
+msgstr "పనిచేస్తున్న snbk టైమర్ అవసరం. ఇది పాత బ్యాకప్‌లను కూడా తొలగిస్తుంది."
+
+#: src/model.rs:115
+msgid "Restore"
+msgstr "పునరుద్ధరించు"
+
+#: src/window.rs:638
+msgid "Retry"
+msgstr "మళ్ళీ ప్రయత్నించు"
+
+#: src/editor.rs:153 src/editor.rs:154
+msgid "SSH key path"
+msgstr "SSH కీ పాత్"
+
+#: src/editor.rs:99
+msgid "Save"
+msgstr "భద్రపరచు"
+
+#: src/model.rs:260
+msgid "See the details for the error message."
+msgstr "లోప సందేశం కోసం వివరాలు చూడండి."
+
+#: src/window.rs:603
+msgid "Select all"
+msgstr "అన్నింటినీ ఎంచుకో"
+
+#: src/window.rs:528
+msgid "Select {name}"
+msgstr "{name} ఎంచుకో"
+
+#: src/editor.rs:175
+msgid "Send compressed data"
+msgstr "కుదించిన డేటాను పంపు"
+
+#: src/window.rs:660
+msgid "Send compressed data when supported by both systems"
+msgstr "రెండు వ్యవస్థలూ మద్దతిస్తే కుదించిన డేటాను పంపు"
+
+#: src/editor.rs:149
+msgid "Server"
+msgstr "సర్వర్"
+
+#: src/panels.rs:143 src/window.rs:209
+msgid "Services"
+msgstr "సేవలు"
+
+#: src/client.rs:48 src/client.rs:62
+msgid "Session closed. Unlock again."
+msgstr "సెషన్ మూసివేయబడింది. మళ్లీ అన్‌లాక్ చేయండి."
+
+#: src/editor.rs:120
+msgid "Snapper configuration"
+msgstr "Snapper కాన్ఫిగరేషన్"
+
+#: src/window.rs:925
+msgid "Snapshot #{number} failed"
+msgstr "స్నాప్‌షాట్ #{number} విఫలమైంది"
+
+#: src/panels.rs:204
+msgid "Snapshot numbers synchronized"
+msgstr "స్నాప్‌షాట్ సంఖ్యలు సమకాలీకరించబడ్డాయి"
+
+#: src/window.rs:691
+msgid "Snapshots"
+msgstr "స్నాప్‌షాట్‌లు"
+
+#: src/editor.rs:110 src/window.rs:552
+msgid "Source"
+msgstr "మూలం"
+
+#: src/model.rs:310
+msgid "Source missing"
+msgstr "మూలం లేదు"
+
+#: src/window.rs:873
+msgid "Stop after this operation"
+msgstr "ఈ చర్య తర్వాత ఆపు"
+
+#: src/model.rs:76 src/panels.rs:193
+msgid "Synchronize"
+msgstr "సమకాలీకరించు"
+
+#: src/panels.rs:16
+msgid "Synchronize numbers at boot"
+msgstr "బూట్‌లో సంఖ్యలను సమకాలీకరించు"
+
+#: src/panels.rs:190
+msgid "Synchronize snapshot numbers?"
+msgstr "స్నాప్‌షాట్ సంఖ్యలను సమకాలీకరించాలా?"
+
+#: src/window.rs:208
+msgid "Synchronize snapshot numbers…"
+msgstr "స్నాప్‌షాట్ సంఖ్యలను సమకాలీకరించు…"
+
+#: src/panels.rs:120
+msgid "System journal"
+msgstr "సిస్టమ్ జర్నల్"
+
+#: src/i18n.rs:322
+msgid "System language"
+msgstr "వ్యవస్థ భాష"
+
+#: src/editor.rs:140 src/window.rs:552
+msgid "Target"
+msgstr "గమ్యం"
+
+#: src/model.rs:293
+msgid "Target only"
+msgstr "గమ్యంలో మాత్రమే"
+
+#: src/window.rs:673
+msgid "Target only: {count}"
+msgstr "గమ్యంలో మాత్రమే: {count}"
+
+#: src/model.rs:234
+msgid "That name already exists."
+msgstr "ఈ పేరు ఇప్పటికే ఉంది."
+
+#: src/model.rs:237
+msgid "The port must be between 1 and 65535."
+msgstr "పోర్ట్ 1 నుండి 65535 మధ్య ఉండాలి."
+
+#: src/model.rs:256
+msgid "The server did not respond in time."
+msgstr "సర్వర్ సమయానికి స్పందించలేదు."
+
+#: src/model.rs:252
+msgid "The server refused the connection. Check the SSH port."
+msgstr "సర్వర్ కనెక్షన్‌ను తిరస్కరించింది. SSH పోర్ట్‌ను తనిఖీ చేయండి."
+
+#: src/panels.rs:46
+msgid "The system has no retained messages from snbk or its service."
+msgstr "సిస్టమ్‌లో snbk లేదా దాని సేవ సందేశాలు లేవు."
+
+#: src/editor.rs:79
+msgid "There are no Snapper configurations on Btrfs."
+msgstr "Btrfs పై Snapper కాన్ఫిగరేషన్‌లు లేవు."
+
+#: src/panels.rs:119
+msgid "This session"
+msgstr "ఈ సెషన్"
+
+#: src/model.rs:114
+msgid "Transfer"
+msgstr "బదిలీ చేయి"
+
+#: src/window.rs:397
+msgid "Turn on"
+msgstr "ఆన్ చేయి"
+
+#: src/editor.rs:141
+msgid "Type"
+msgstr "రకం"
+
+#: src/window.rs:247
+msgid "Unlock"
+msgstr "తాళం తీయి"
+
+#: src/panels.rs:73 src/window.rs:806
+msgid "Update the permissions helper and restart the application."
+msgstr "అనుమతుల సహాయకాన్ని నవీకరించి అనువర్తనాన్ని మళ్లీ ప్రారంభించండి."
+
+#: src/model.rs:233
+msgid "Use letters, numbers, hyphens or dots in the name."
+msgstr "పేరులో అక్షరాలు, అంకెలు, హైఫన్‌లు లేదా చుక్కలు వాడండి."
+
+#: src/editor.rs:152
+msgid "User"
+msgstr "వాడుకరి"
+
+#: src/model.rs:299
+msgid "Valid backup"
+msgstr "చెల్లుబాటయ్యే బ్యాకప్"
+
+#: src/panels.rs:181 src/window.rs:166 src/window.rs:269
+msgid "Wait for the current operation to finish."
+msgstr "ప్రస్తుత చర్య ముగిసే వరకు వేచి ఉండండి."
+
+#: src/editor.rs:176
+msgid "When supported by both systems"
+msgstr "రెండు వ్యవస్థలూ మద్దతిస్తే"
+
+#: src/model.rs:309
+msgid "Writable"
+msgstr "రాయదగినది"
+
+#: src/window.rs:941
+msgid "You may need to restart snapperd to see the snapshot."
+msgstr "స్నాప్‌షాట్‌ను చూడటానికి snapperd ను మళ్లీ ప్రారంభించాల్సి రావచ్చు."
+
+#: src/panels.rs:15
+msgid "snapper-backup.timer runs the backups of the configurations marked as automatic."
+msgstr "snapper-backup.timer స్వయంచాలకంగా గుర్తించిన పాయింట్ల బ్యాకప్‌లను నడుపుతుంది."
+
+#: src/panels.rs:191
+msgid "snapper-sync creates in each source an empty folder with the highest number its backups have, so snapper does not reuse numbers already backed up after a restore."
+msgstr "snapper-sync ప్రతి మూలంలో దాని బ్యాకప్‌ల అత్యధిక సంఖ్యతో ఖాళీ ఫోల్డర్‌ను సృష్టిస్తుంది, దాంతో పునరుద్ధరణ తర్వాత snapper ఇప్పటికే బ్యాకప్ అయిన సంఖ్యలను మళ్లీ వాడదు."
+
+#: src/panels.rs:17
+msgid "snapper-sync.service runs snapper-sync at system start, before snapper creates snapshots. Requires snapper 0.13.1 or later."
+msgstr "snapper-sync.service సిస్టమ్ ప్రారంభంలో, snapper స్నాప్‌షాట్‌లు సృష్టించే ముందు, snapper-sync ను నడుపుతుంది. snapper 0.13.1 లేదా కొత్తది అవసరం."
+
+#: src/window.rs:243
+msgid "snbk is missing. Real backups require snapper-backup, available on Fedora 44 and later."
+msgstr "snbk లేదు. నిజమైన బ్యాకప్‌లకు snapper-backup అవసరం, ఇది Fedora 44 నుండి అందుబాటులో ఉంది."
+
+#: src/panels.rs:148
+msgid "systemd units shipped with snapper-backup. They apply to the whole system."
+msgstr "snapper-backup తో వచ్చే systemd యూనిట్లు. ఇవి మొత్తం సిస్టమ్‌కు వర్తిస్తాయి."
+
+#: src/model.rs:279
+msgid "{count} backup pending"
+msgid_plural "{count} backups pending"
+msgstr[0] "{count} బ్యాకప్ పెండింగ్"
+msgstr[1] "{count} బ్యాకప్‌లు పెండింగ్"
+
+#: src/window.rs:600
+msgid "{count} selected"
+msgid_plural "{count} selected"
+msgstr[0] "{count} ఎంచుకోబడింది"
+msgstr[1] "{count} ఎంచుకోబడ్డాయి"
+
+#: src/window.rs:564
+msgid "{free} free of {total}"
+msgstr "{total} లో {free} ఖాళీ"
+
+#: src/i18n.rs:329
+msgctxt "language autonym"
+msgid "English"
+msgstr "తెలుగు"

@@ -1,0 +1,613 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: snbk-gtk 0.1.0\n"
+"Language: bn\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+
+#: src/window.rs:214
+msgid "About Checkpoints Cloner"
+msgstr "চেকপয়েন্ট ক্লোনার সম্পর্কে"
+
+#: src/model.rs:258
+msgid "Access denied. Check the permissions."
+msgstr "প্রবেশ প্রত্যাখ্যাত। অনুমতি পরীক্ষা করুন।"
+
+#: src/window.rs:773
+msgid "Actions"
+msgstr "কাজ"
+
+#: src/window.rs:93
+msgid "All"
+msgstr "সব"
+
+#: src/window.rs:212
+msgid "Appearance"
+msgstr "চেহারা"
+
+#: src/client.rs:63
+msgid "Authentication cancelled"
+msgstr "প্রমাণীকরণ বাতিল হয়েছে"
+
+#: src/editor.rs:170 src/panels.rs:14 src/window.rs:656
+msgid "Automatic backups"
+msgstr "স্বয়ংক্রিয় ব্যাকআপ"
+
+#: src/window.rs:396
+msgid "Automatic backups do not run: the snbk timer is off"
+msgstr "স্বয়ংক্রিয় ব্যাকআপ চলছে না: snbk-এর টাইমার বন্ধ"
+
+#: src/window.rs:429
+msgid "Automatic only"
+msgstr "শুধু স্বয়ংক্রিয়"
+
+#: src/model.rs:74
+msgid "Back up now"
+msgstr "এখনই ব্যাকআপ নিন"
+
+#: src/window.rs:819
+msgid "Backups marked for deletion no longer exist at the source. Deleting them is permanent."
+msgstr "মোছার জন্য চিহ্নিত ব্যাকআপগুলো আর উৎসে নেই। মোছা স্থায়ী।"
+
+#: src/panels.rs:217
+msgid "Backups of Snapper snapshots with snbk"
+msgstr "snbk দিয়ে Snapper স্ন্যাপশটের ব্যাকআপ"
+
+#: src/model.rs:285
+msgid "Backups up to date"
+msgstr "ব্যাকআপ হালনাগাদ"
+
+#: src/editor.rs:27 src/editor.rs:93 src/panels.rs:192 src/window.rs:826 src/window.rs:947
+msgid "Cancel"
+msgstr "বাতিল"
+
+#: src/window.rs:628
+msgid "Cannot read the destination"
+msgstr "গন্তব্য পড়া যাচ্ছে না"
+
+#: src/model.rs:296
+msgid "Cannot transfer"
+msgstr "স্থানান্তর করা যায় না"
+
+#: src/model.rs:281
+msgid "Check the incomplete backups"
+msgstr "অসম্পূর্ণ ব্যাকআপ পরীক্ষা করুন"
+
+#: src/main.rs:15
+msgid "Checkpoints Cloner"
+msgstr "চেকপয়েন্ট ক্লোনার"
+
+#: src/model.rs:235
+msgid "Choose a destination other than the one already in use."
+msgstr "আগে থেকে ব্যবহৃত গন্তব্য ছাড়া অন্য গন্তব্য বেছে নিন।"
+
+#: src/model.rs:240
+msgid "Choose a destination other than the source and its .snapshots."
+msgstr "উৎস ও তার .snapshots ছাড়া অন্য গন্তব্য বেছে নিন।"
+
+#: src/editor.rs:199
+msgid "Choose a source."
+msgstr "উৎস বেছে নিন।"
+
+#: src/model.rs:75
+msgid "Clean destination"
+msgstr "গন্তব্য পরিষ্কার করুন"
+
+#: src/panels.rs:205 src/panels.rs:27 src/window.rs:307 src/window.rs:926
+msgid "Close"
+msgstr "বন্ধ"
+
+#: src/panels.rs:95 src/window.rs:679
+msgid "Completed"
+msgstr "সম্পন্ন"
+
+#: src/window.rs:851
+msgid "Copy to the destination"
+msgstr "গন্তব্যে অনুলিপি করুন"
+
+#: src/window.rs:903
+msgid "Copying"
+msgstr "অনুলিপি হচ্ছে"
+
+#: src/client.rs:65
+msgid "Could not authorize the session."
+msgstr "সেশন অনুমোদন করা যায়নি।"
+
+#: src/panels.rs:78
+msgid "Could not read the journal"
+msgstr "জার্নাল পড়া যায়নি"
+
+#: src/model.rs:254
+msgid "Could not resolve the server name."
+msgstr "সার্ভারের নাম নির্ণয় করা যায়নি।"
+
+#: src/appearance.rs:39
+msgid "Could not save appearance"
+msgstr "চেহারা সংরক্ষণ করা যায়নি"
+
+#: src/i18n.rs:312
+msgid "Could not save language: {error}"
+msgstr "ভাষা সংরক্ষণ করা যায়নি: {error}"
+
+#: src/appearance.rs:18
+msgid "Dark"
+msgstr "গাঢ়"
+
+#: src/model.rs:116
+msgid "Delete backup"
+msgstr "ব্যাকআপ মুছুন"
+
+#: src/window.rs:851
+msgid "Delete from the destination"
+msgstr "গন্তব্য থেকে মুছুন"
+
+#: src/window.rs:903
+msgid "Deleting"
+msgstr "মোছা হচ্ছে"
+
+#: src/window.rs:605
+msgid "Deselect"
+msgstr "নির্বাচন বাতিল"
+
+#: src/window.rs:767
+msgid "Duplicate"
+msgstr "প্রতিলিপি করুন"
+
+#: src/editor.rs:86
+msgid "Duplicate backup configuration"
+msgstr "ব্যাকআপ পয়েন্টের প্রতিলিপি করুন"
+
+#: src/window.rs:765
+msgid "Edit"
+msgstr "সম্পাদনা"
+
+#: src/editor.rs:85
+msgid "Edit backup configuration"
+msgstr "ব্যাকআপ পয়েন্ট সম্পাদনা"
+
+#: src/model.rs:239
+msgid "Enter a valid absolute path."
+msgstr "একটি বৈধ পূর্ণ পথ লিখুন।"
+
+#: src/window.rs:636
+msgid "Error details"
+msgstr "ত্রুটির বিবরণ"
+
+#: src/editor.rs:26
+msgid "Existing backups will be kept."
+msgstr "বিদ্যমান ব্যাকআপ রাখা হবে।"
+
+#: src/panels.rs:95 src/window.rs:679
+msgid "Failed"
+msgstr "ব্যর্থ"
+
+#: src/window.rs:881
+msgid "Finishing the current operation…"
+msgstr "বর্তমান কাজ শেষ হচ্ছে…"
+
+#: src/editor.rs:146 src/editor.rs:147
+msgid "Folder"
+msgstr "ফোল্ডার"
+
+#: src/appearance.rs:16
+msgid "Follow system"
+msgstr "সিস্টেম অনুসরণ করুন"
+
+#: src/window.rs:567
+msgid "Free space unknown"
+msgstr "খালি জায়গা অজানা"
+
+#: src/window.rs:943
+msgid "If it is not the latest backup, synchronize the snapshot numbers afterwards from the main menu."
+msgstr "এটি সবচেয়ে নতুন ব্যাকআপ না হলে, পরে প্রধান মেনু থেকে স্ন্যাপশট নম্বর সিঙ্ক করুন।"
+
+#: src/window.rs:245
+msgid "Install the permissions helper with ./preview.sh --install-permissions."
+msgstr "./preview.sh --install-permissions দিয়ে অনুমতি সহায়ক ইনস্টল করুন।"
+
+#: src/model.rs:236
+msgid "Invalid SSH server."
+msgstr "অবৈধ SSH সার্ভার।"
+
+#: src/model.rs:238
+msgid "Invalid SSH user."
+msgstr "অবৈধ SSH ব্যবহারকারী।"
+
+#: src/model.rs:300
+msgid "Invalid backup"
+msgstr "অসম্পূর্ণ ব্যাকআপ"
+
+#: src/editor.rs:212
+msgid "Invalid port."
+msgstr "অবৈধ পোর্ট।"
+
+#: src/window.rs:213
+msgid "Language"
+msgstr "ভাষা"
+
+#: src/i18n.rs:309
+msgid "Language saved. Restart the application to apply it."
+msgstr "ভাষা সংরক্ষিত হয়েছে। প্রয়োগ করতে অ্যাপ্লিকেশন পুনরায় চালু করুন।"
+
+#: src/window.rs:681
+msgid "Last backup this session"
+msgstr "এই সেশনের শেষ ব্যাকআপ"
+
+#: src/panels.rs:52
+msgid "Latest 200 available messages. Some backups may be missing."
+msgstr "উপলব্ধ শেষ 200টি বার্তা। কিছু ব্যাকআপ হয়তো এখানে নেই।"
+
+#: src/appearance.rs:17
+msgid "Light"
+msgstr "হালকা"
+
+#: src/editor.rs:141 src/window.rs:93
+msgid "Local"
+msgstr "স্থানীয়"
+
+#: src/window.rs:230
+msgid "Main menu"
+msgstr "প্রধান মেনু"
+
+#: src/window.rs:251
+msgid "Manage local and remote backups of your Snapper snapshots."
+msgstr "আপনার Snapper স্ন্যাপশটের স্থানীয় ও দূরবর্তী ব্যাকআপ পরিচালনা করুন।"
+
+#: src/model.rs:301
+msgid "Metadata pending"
+msgstr "মেটাডেটা বাকি"
+
+#: src/editor.rs:122
+msgid "Mount point"
+msgstr "মাউন্ট পয়েন্ট"
+
+#: src/editor.rs:116
+msgid "Name"
+msgstr "নাম"
+
+#: src/editor.rs:87 src/window.rs:380
+msgid "New backup configuration"
+msgstr "নতুন ব্যাকআপ পয়েন্ট"
+
+#: src/window.rs:408
+msgid "No backup configurations"
+msgstr "কোনো ব্যাকআপ পয়েন্ট নেই"
+
+#: src/window.rs:508
+msgid "No matches"
+msgstr "কোনো মিল নেই"
+
+#: src/panels.rs:108
+msgid "No operations this session"
+msgstr "এই সেশনে কোনো কাজ নেই"
+
+#: src/model.rs:250
+msgid "No route to the server. Check the network and the destination address."
+msgstr "সার্ভারে যাওয়ার পথ নেই। নেটওয়ার্ক ও গন্তব্যের ঠিকানা পরীক্ষা করুন।"
+
+#: src/model.rs:277
+msgid "No snapshots"
+msgstr "কোনো স্ন্যাপশট নেই"
+
+#: src/model.rs:283
+msgid "No snapshots to back up"
+msgstr "ব্যাকআপের জন্য কোনো স্ন্যাপশট নেই"
+
+#: src/panels.rs:45
+msgid "No snbk entries"
+msgstr "snbk-এর কোনো এন্ট্রি নেই"
+
+#: src/client.rs:64
+msgid "Not authorized"
+msgstr "অনুমোদিত নয়"
+
+#: src/panels.rs:157
+msgid "Not installed."
+msgstr "ইনস্টল করা নেই।"
+
+#: src/window.rs:813
+msgid "Nothing to do."
+msgstr "করার কিছু নেই।"
+
+#: src/window.rs:938
+msgid "Only the backup at the destination will be deleted."
+msgstr "শুধু গন্তব্যের ব্যাকআপ মোছা হবে।"
+
+#: src/window.rs:966
+msgid "Operation completed"
+msgstr "কাজ সম্পন্ন"
+
+#: src/window.rs:306
+msgid "Operation failed"
+msgstr "Operation failed"
+
+#: src/panels.rs:88 src/window.rs:207
+msgid "Operation history"
+msgstr "কাজের ইতিহাস"
+
+#: src/window.rs:897
+msgid "Operations completed: {done} of {total}"
+msgstr "সম্পন্ন কাজ: {total}টির মধ্যে {done}টি"
+
+#: src/model.rs:302
+msgid "Pending"
+msgstr "বাকি"
+
+#: src/editor.rs:150
+msgid "Port"
+msgstr "পোর্ট"
+
+#: src/editor.rs:168
+msgid "Preferences"
+msgstr "পছন্দসমূহ"
+
+#: src/window.rs:409
+msgid "Press + to create your first backup configuration."
+msgstr "প্রথম ব্যাকআপ পয়েন্ট তৈরি করতে + চাপুন।"
+
+#: src/model.rs:308
+msgid "Read-only"
+msgstr "শুধু পড়ার জন্য"
+
+#: src/window.rs:574
+msgid "Reading snapshots…"
+msgstr "স্ন্যাপশট পড়া হচ্ছে…"
+
+#: src/window.rs:382
+msgid "Refresh"
+msgstr "রিফ্রেশ"
+
+#: src/window.rs:282
+msgid "Refreshing…"
+msgstr "হালনাগাদ হচ্ছে…"
+
+#: src/editor.rs:148
+msgid "Remote folder"
+msgstr "দূরবর্তী ফোল্ডার"
+
+#: src/editor.rs:28
+msgid "Remove"
+msgstr "সরান"
+
+#: src/window.rs:769
+msgid "Remove backup configuration"
+msgstr "ব্যাকআপ পয়েন্ট সরান"
+
+#: src/editor.rs:25
+msgid "Remove the backup configuration?"
+msgstr "ব্যাকআপ পয়েন্ট সরাবেন?"
+
+#: src/editor.rs:171
+msgid "Requires an active snbk timer. It also deletes obsolete backups."
+msgstr "snbk-এর সক্রিয় টাইমার প্রয়োজন। এটি পুরোনো ব্যাকআপও মোছে।"
+
+#: src/model.rs:115
+msgid "Restore"
+msgstr "পুনরুদ্ধার"
+
+#: src/window.rs:638
+msgid "Retry"
+msgstr "আবার চেষ্টা করুন"
+
+#: src/editor.rs:153 src/editor.rs:154
+msgid "SSH key path"
+msgstr "SSH কি-র পথ"
+
+#: src/editor.rs:99
+msgid "Save"
+msgstr "সংরক্ষণ"
+
+#: src/model.rs:260
+msgid "See the details for the error message."
+msgstr "ত্রুটির বার্তা দেখতে বিবরণ দেখুন।"
+
+#: src/window.rs:603
+msgid "Select all"
+msgstr "সব নির্বাচন করুন"
+
+#: src/window.rs:528
+msgid "Select {name}"
+msgstr "{name} নির্বাচন করুন"
+
+#: src/editor.rs:175
+msgid "Send compressed data"
+msgstr "সংকুচিত ডেটা পাঠান"
+
+#: src/window.rs:660
+msgid "Send compressed data when supported by both systems"
+msgstr "দুই সিস্টেমই সমর্থন করলে সংকুচিত ডেটা পাঠান"
+
+#: src/editor.rs:149
+msgid "Server"
+msgstr "সার্ভার"
+
+#: src/panels.rs:143 src/window.rs:209
+msgid "Services"
+msgstr "পরিষেবা"
+
+#: src/client.rs:48 src/client.rs:62
+msgid "Session closed. Unlock again."
+msgstr "সেশন বন্ধ হয়েছে। আবার আনলক করুন।"
+
+#: src/editor.rs:120
+msgid "Snapper configuration"
+msgstr "Snapper কনফিগারেশন"
+
+#: src/window.rs:925
+msgid "Snapshot #{number} failed"
+msgstr "স্ন্যাপশট #{number} ব্যর্থ"
+
+#: src/panels.rs:204
+msgid "Snapshot numbers synchronized"
+msgstr "স্ন্যাপশট নম্বর সিঙ্ক হয়েছে"
+
+#: src/window.rs:691
+msgid "Snapshots"
+msgstr "স্ন্যাপশট"
+
+#: src/editor.rs:110 src/window.rs:552
+msgid "Source"
+msgstr "উৎস"
+
+#: src/model.rs:310
+msgid "Source missing"
+msgstr "উৎস নেই"
+
+#: src/window.rs:873
+msgid "Stop after this operation"
+msgstr "এই কাজের পরে থামুন"
+
+#: src/model.rs:76 src/panels.rs:193
+msgid "Synchronize"
+msgstr "সিঙ্ক করুন"
+
+#: src/panels.rs:16
+msgid "Synchronize numbers at boot"
+msgstr "বুটে নম্বর সিঙ্ক করুন"
+
+#: src/panels.rs:190
+msgid "Synchronize snapshot numbers?"
+msgstr "স্ন্যাপশট নম্বর সিঙ্ক করবেন?"
+
+#: src/window.rs:208
+msgid "Synchronize snapshot numbers…"
+msgstr "স্ন্যাপশট নম্বর সিঙ্ক করুন…"
+
+#: src/panels.rs:120
+msgid "System journal"
+msgstr "সিস্টেম জার্নাল"
+
+#: src/i18n.rs:322
+msgid "System language"
+msgstr "সিস্টেমের ভাষা"
+
+#: src/editor.rs:140 src/window.rs:552
+msgid "Target"
+msgstr "গন্তব্য"
+
+#: src/model.rs:293
+msgid "Target only"
+msgstr "শুধু গন্তব্যে"
+
+#: src/window.rs:673
+msgid "Target only: {count}"
+msgstr "শুধু গন্তব্যে: {count}"
+
+#: src/model.rs:234
+msgid "That name already exists."
+msgstr "এই নাম আগে থেকেই আছে।"
+
+#: src/model.rs:237
+msgid "The port must be between 1 and 65535."
+msgstr "পোর্ট 1 থেকে 65535-এর মধ্যে হতে হবে।"
+
+#: src/model.rs:256
+msgid "The server did not respond in time."
+msgstr "সার্ভার সময়মতো সাড়া দেয়নি।"
+
+#: src/model.rs:252
+msgid "The server refused the connection. Check the SSH port."
+msgstr "সার্ভার সংযোগ প্রত্যাখ্যান করেছে। SSH পোর্ট পরীক্ষা করুন।"
+
+#: src/panels.rs:46
+msgid "The system has no retained messages from snbk or its service."
+msgstr "সিস্টেমে snbk বা তার পরিষেবার কোনো বার্তা রাখা নেই।"
+
+#: src/editor.rs:79
+msgid "There are no Snapper configurations on Btrfs."
+msgstr "Btrfs-এ কোনো Snapper কনফিগারেশন নেই।"
+
+#: src/panels.rs:119
+msgid "This session"
+msgstr "এই সেশন"
+
+#: src/model.rs:114
+msgid "Transfer"
+msgstr "স্থানান্তর"
+
+#: src/window.rs:397
+msgid "Turn on"
+msgstr "চালু করুন"
+
+#: src/editor.rs:141
+msgid "Type"
+msgstr "ধরন"
+
+#: src/window.rs:247
+msgid "Unlock"
+msgstr "আনলক করুন"
+
+#: src/panels.rs:73 src/window.rs:806
+msgid "Update the permissions helper and restart the application."
+msgstr "অনুমতি সহায়ক হালনাগাদ করে অ্যাপ্লিকেশন আবার চালু করুন।"
+
+#: src/model.rs:233
+msgid "Use letters, numbers, hyphens or dots in the name."
+msgstr "নামে অক্ষর, সংখ্যা, হাইফেন বা বিন্দু ব্যবহার করুন।"
+
+#: src/editor.rs:152
+msgid "User"
+msgstr "ব্যবহারকারী"
+
+#: src/model.rs:299
+msgid "Valid backup"
+msgstr "বৈধ ব্যাকআপ"
+
+#: src/panels.rs:181 src/window.rs:166 src/window.rs:269
+msgid "Wait for the current operation to finish."
+msgstr "বর্তমান কাজ শেষ হওয়া পর্যন্ত অপেক্ষা করুন।"
+
+#: src/editor.rs:176
+msgid "When supported by both systems"
+msgstr "দুই সিস্টেমই সমর্থন করলে"
+
+#: src/model.rs:309
+msgid "Writable"
+msgstr "লেখা যায়"
+
+#: src/window.rs:941
+msgid "You may need to restart snapperd to see the snapshot."
+msgstr "স্ন্যাপশট দেখতে snapperd আবার চালু করতে হতে পারে।"
+
+#: src/panels.rs:15
+msgid "snapper-backup.timer runs the backups of the configurations marked as automatic."
+msgstr "snapper-backup.timer স্বয়ংক্রিয় চিহ্নিত পয়েন্টগুলোর ব্যাকআপ চালায়।"
+
+#: src/panels.rs:191
+msgid "snapper-sync creates in each source an empty folder with the highest number its backups have, so snapper does not reuse numbers already backed up after a restore."
+msgstr "snapper-sync প্রতিটি উৎসে তার ব্যাকআপের সবচেয়ে বড় নম্বরের একটি খালি ফোল্ডার তৈরি করে, যাতে পুনরুদ্ধারের পরে snapper আগে ব্যাকআপ হওয়া নম্বর আবার ব্যবহার না করে।"
+
+#: src/panels.rs:17
+msgid "snapper-sync.service runs snapper-sync at system start, before snapper creates snapshots. Requires snapper 0.13.1 or later."
+msgstr "snapper-sync.service সিস্টেম চালু হওয়ার সময়, snapper স্ন্যাপশট তৈরির আগে, snapper-sync চালায়। snapper 0.13.1 বা নতুন প্রয়োজন।"
+
+#: src/window.rs:243
+msgid "snbk is missing. Real backups require snapper-backup, available on Fedora 44 and later."
+msgstr "snbk নেই। আসল ব্যাকআপের জন্য snapper-backup প্রয়োজন, যা Fedora 44 থেকে পাওয়া যায়।"
+
+#: src/panels.rs:148
+msgid "systemd units shipped with snapper-backup. They apply to the whole system."
+msgstr "snapper-backup-এর সঙ্গে আসা systemd ইউনিট। এগুলো পুরো সিস্টেমে প্রযোজ্য।"
+
+#: src/model.rs:279
+msgid "{count} backup pending"
+msgid_plural "{count} backups pending"
+msgstr[0] "{count}টি ব্যাকআপ বাকি"
+msgstr[1] "{count}টি ব্যাকআপ বাকি"
+
+#: src/window.rs:600
+msgid "{count} selected"
+msgid_plural "{count} selected"
+msgstr[0] "{count}টি নির্বাচিত"
+msgstr[1] "{count}টি নির্বাচিত"
+
+#: src/window.rs:564
+msgid "{free} free of {total}"
+msgstr "{total}-এর মধ্যে {free} খালি"
+
+#: src/i18n.rs:329
+msgctxt "language autonym"
+msgid "English"
+msgstr "বাংলা"

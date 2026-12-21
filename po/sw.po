@@ -1,0 +1,613 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: snbk-gtk 0.1.0\n"
+"Language: sw\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: src/window.rs:214
+msgid "About Checkpoints Cloner"
+msgstr "Kuhusu Kinakili cha Vituo vya ukaguzi"
+
+#: src/model.rs:258
+msgid "Access denied. Check the permissions."
+msgstr "Ufikiaji umekataliwa. Kagua ruhusa."
+
+#: src/window.rs:773
+msgid "Actions"
+msgstr "Vitendo"
+
+#: src/window.rs:93
+msgid "All"
+msgstr "Zote"
+
+#: src/window.rs:212
+msgid "Appearance"
+msgstr "Mwonekano"
+
+#: src/client.rs:63
+msgid "Authentication cancelled"
+msgstr "Uthibitishaji umeghairiwa"
+
+#: src/editor.rs:170 src/panels.rs:14 src/window.rs:656
+msgid "Automatic backups"
+msgstr "Hifadhi za kiotomatiki"
+
+#: src/window.rs:396
+msgid "Automatic backups do not run: the snbk timer is off"
+msgstr "Hifadhi za kiotomatiki haziendeshwi: kipima muda cha snbk kimezimwa"
+
+#: src/window.rs:429
+msgid "Automatic only"
+msgstr "Za kiotomatiki tu"
+
+#: src/model.rs:74
+msgid "Back up now"
+msgstr "Hifadhi sasa"
+
+#: src/window.rs:819
+msgid "Backups marked for deletion no longer exist at the source. Deleting them is permanent."
+msgstr "Hifadhi zilizowekwa alama kufutwa hazipo tena kwenye chanzo. Kufuta ni kwa kudumu."
+
+#: src/panels.rs:217
+msgid "Backups of Snapper snapshots with snbk"
+msgstr "Hifadhi za Nakala za muda maalumu za Snapper kwa snbk"
+
+#: src/model.rs:285
+msgid "Backups up to date"
+msgstr "Hifadhi ziko za kisasa"
+
+#: src/editor.rs:27 src/editor.rs:93 src/panels.rs:192 src/window.rs:826 src/window.rs:947
+msgid "Cancel"
+msgstr "Ghairi"
+
+#: src/window.rs:628
+msgid "Cannot read the destination"
+msgstr "Haiwezi kusoma lengwa"
+
+#: src/model.rs:296
+msgid "Cannot transfer"
+msgstr "Haiwezi kuhamisha"
+
+#: src/model.rs:281
+msgid "Check the incomplete backups"
+msgstr "Kagua hifadhi zisizokamilika"
+
+#: src/main.rs:15
+msgid "Checkpoints Cloner"
+msgstr "Kinakili cha Vituo vya ukaguzi"
+
+#: src/model.rs:235
+msgid "Choose a destination other than the one already in use."
+msgstr "Chagua lengwa tofauti na lile linalotumika tayari."
+
+#: src/model.rs:240
+msgid "Choose a destination other than the source and its .snapshots."
+msgstr "Chagua lengwa tofauti na chanzo na .snapshots yake."
+
+#: src/editor.rs:199
+msgid "Choose a source."
+msgstr "Chagua chanzo."
+
+#: src/model.rs:75
+msgid "Clean destination"
+msgstr "Safisha lengwa"
+
+#: src/panels.rs:205 src/panels.rs:27 src/window.rs:307 src/window.rs:926
+msgid "Close"
+msgstr "Funga"
+
+#: src/panels.rs:95 src/window.rs:679
+msgid "Completed"
+msgstr "Imekamilika"
+
+#: src/window.rs:851
+msgid "Copy to the destination"
+msgstr "Nakili kwenye lengwa"
+
+#: src/window.rs:903
+msgid "Copying"
+msgstr "Inanakili"
+
+#: src/client.rs:65
+msgid "Could not authorize the session."
+msgstr "Haikuweza kuidhinisha kipindi."
+
+#: src/panels.rs:78
+msgid "Could not read the journal"
+msgstr "Haikuweza kusoma kumbukumbu"
+
+#: src/model.rs:254
+msgid "Could not resolve the server name."
+msgstr "Haikuweza kutatua jina la seva."
+
+#: src/appearance.rs:39
+msgid "Could not save appearance"
+msgstr "Haikuweza kuhifadhi mwonekano"
+
+#: src/i18n.rs:312
+msgid "Could not save language: {error}"
+msgstr "Haikuweza kuhifadhi lugha: {error}"
+
+#: src/appearance.rs:18
+msgid "Dark"
+msgstr "Giza"
+
+#: src/model.rs:116
+msgid "Delete backup"
+msgstr "Futa hifadhi"
+
+#: src/window.rs:851
+msgid "Delete from the destination"
+msgstr "Futa kutoka lengwa"
+
+#: src/window.rs:903
+msgid "Deleting"
+msgstr "Inafuta"
+
+#: src/window.rs:605
+msgid "Deselect"
+msgstr "Ondoa uteuzi"
+
+#: src/window.rs:767
+msgid "Duplicate"
+msgstr "Rudufu"
+
+#: src/editor.rs:86
+msgid "Duplicate backup configuration"
+msgstr "Rudufu kituo cha hifadhi"
+
+#: src/window.rs:765
+msgid "Edit"
+msgstr "Hariri"
+
+#: src/editor.rs:85
+msgid "Edit backup configuration"
+msgstr "Hariri kituo cha hifadhi"
+
+#: src/model.rs:239
+msgid "Enter a valid absolute path."
+msgstr "Weka njia kamili halali."
+
+#: src/window.rs:636
+msgid "Error details"
+msgstr "Maelezo ya hitilafu"
+
+#: src/editor.rs:26
+msgid "Existing backups will be kept."
+msgstr "Hifadhi zilizopo zitabaki."
+
+#: src/panels.rs:95 src/window.rs:679
+msgid "Failed"
+msgstr "Imeshindwa"
+
+#: src/window.rs:881
+msgid "Finishing the current operation…"
+msgstr "Inamaliza operesheni ya sasa…"
+
+#: src/editor.rs:146 src/editor.rs:147
+msgid "Folder"
+msgstr "Folda"
+
+#: src/appearance.rs:16
+msgid "Follow system"
+msgstr "Fuata mfumo"
+
+#: src/window.rs:567
+msgid "Free space unknown"
+msgstr "Nafasi huru haijulikani"
+
+#: src/window.rs:943
+msgid "If it is not the latest backup, synchronize the snapshot numbers afterwards from the main menu."
+msgstr "Ikiwa si hifadhi ya karibuni, sawazisha namba za Nakala za muda maalumu kutoka menyu kuu baadaye."
+
+#: src/window.rs:245
+msgid "Install the permissions helper with ./preview.sh --install-permissions."
+msgstr "Sakinisha msaidizi wa ruhusa kwa ./preview.sh --install-permissions."
+
+#: src/model.rs:236
+msgid "Invalid SSH server."
+msgstr "Seva ya SSH si halali."
+
+#: src/model.rs:238
+msgid "Invalid SSH user."
+msgstr "Mtumiaji wa SSH si halali."
+
+#: src/model.rs:300
+msgid "Invalid backup"
+msgstr "Hifadhi isiyokamilika"
+
+#: src/editor.rs:212
+msgid "Invalid port."
+msgstr "Mlango si halali."
+
+#: src/window.rs:213
+msgid "Language"
+msgstr "Lugha"
+
+#: src/i18n.rs:309
+msgid "Language saved. Restart the application to apply it."
+msgstr "Lugha imehifadhiwa. Anzisha upya programu ili itumike."
+
+#: src/window.rs:681
+msgid "Last backup this session"
+msgstr "Hifadhi ya mwisho ya kipindi hiki"
+
+#: src/panels.rs:52
+msgid "Latest 200 available messages. Some backups may be missing."
+msgstr "Ujumbe 200 wa mwisho uliopo. Baadhi ya hifadhi huenda hazipo."
+
+#: src/appearance.rs:17
+msgid "Light"
+msgstr "Angavu"
+
+#: src/editor.rs:141 src/window.rs:93
+msgid "Local"
+msgstr "Ya ndani"
+
+#: src/window.rs:230
+msgid "Main menu"
+msgstr "Menyu kuu"
+
+#: src/window.rs:251
+msgid "Manage local and remote backups of your Snapper snapshots."
+msgstr "Simamia hifadhi za ndani na za mbali za Nakala za muda maalumu za Snapper."
+
+#: src/model.rs:301
+msgid "Metadata pending"
+msgstr "Metadata inasubiri"
+
+#: src/editor.rs:122
+msgid "Mount point"
+msgstr "Kituo cha kupachika"
+
+#: src/editor.rs:116
+msgid "Name"
+msgstr "Jina"
+
+#: src/editor.rs:87 src/window.rs:380
+msgid "New backup configuration"
+msgstr "Kituo kipya cha hifadhi"
+
+#: src/window.rs:408
+msgid "No backup configurations"
+msgstr "Hakuna vituo vya hifadhi"
+
+#: src/window.rs:508
+msgid "No matches"
+msgstr "Hakuna vinavyolingana"
+
+#: src/panels.rs:108
+msgid "No operations this session"
+msgstr "Hakuna operesheni katika kipindi hiki"
+
+#: src/model.rs:250
+msgid "No route to the server. Check the network and the destination address."
+msgstr "Hakuna njia ya kufikia seva. Kagua mtandao na anwani ya lengwa."
+
+#: src/model.rs:277
+msgid "No snapshots"
+msgstr "Hakuna nakala"
+
+#: src/model.rs:283
+msgid "No snapshots to back up"
+msgstr "Hakuna Nakala za muda maalumu za kuhifadhi"
+
+#: src/panels.rs:45
+msgid "No snbk entries"
+msgstr "Hakuna maingizo ya snbk"
+
+#: src/client.rs:64
+msgid "Not authorized"
+msgstr "Hajaidhinishwa"
+
+#: src/panels.rs:157
+msgid "Not installed."
+msgstr "Haijasakinishwa."
+
+#: src/window.rs:813
+msgid "Nothing to do."
+msgstr "Hakuna cha kufanya."
+
+#: src/window.rs:938
+msgid "Only the backup at the destination will be deleted."
+msgstr "Ni hifadhi iliyo kwenye lengwa tu itakayofutwa."
+
+#: src/window.rs:966
+msgid "Operation completed"
+msgstr "Operesheni imekamilika"
+
+#: src/window.rs:306
+msgid "Operation failed"
+msgstr "Operation failed"
+
+#: src/panels.rs:88 src/window.rs:207
+msgid "Operation history"
+msgstr "Historia ya operesheni"
+
+#: src/window.rs:897
+msgid "Operations completed: {done} of {total}"
+msgstr "Operesheni zilizokamilika: {done} kati ya {total}"
+
+#: src/model.rs:302
+msgid "Pending"
+msgstr "Inasubiri"
+
+#: src/editor.rs:150
+msgid "Port"
+msgstr "Mlango"
+
+#: src/editor.rs:168
+msgid "Preferences"
+msgstr "Mapendeleo"
+
+#: src/window.rs:409
+msgid "Press + to create your first backup configuration."
+msgstr "Bonyeza + kuunda kituo chako cha kwanza cha hifadhi."
+
+#: src/model.rs:308
+msgid "Read-only"
+msgstr "Kusoma pekee"
+
+#: src/window.rs:574
+msgid "Reading snapshots…"
+msgstr "Inasoma Nakala za muda maalumu…"
+
+#: src/window.rs:382
+msgid "Refresh"
+msgstr "Onyesha upya"
+
+#: src/window.rs:282
+msgid "Refreshing…"
+msgstr "Inaonyesha upya…"
+
+#: src/editor.rs:148
+msgid "Remote folder"
+msgstr "Folda ya mbali"
+
+#: src/editor.rs:28
+msgid "Remove"
+msgstr "Ondoa"
+
+#: src/window.rs:769
+msgid "Remove backup configuration"
+msgstr "Ondoa kituo cha hifadhi"
+
+#: src/editor.rs:25
+msgid "Remove the backup configuration?"
+msgstr "Ondoa kituo cha hifadhi?"
+
+#: src/editor.rs:171
+msgid "Requires an active snbk timer. It also deletes obsolete backups."
+msgstr "Inahitaji kipima muda cha snbk kilichowashwa. Pia hufuta hifadhi zilizopitwa na wakati."
+
+#: src/model.rs:115
+msgid "Restore"
+msgstr "Rejesha"
+
+#: src/window.rs:638
+msgid "Retry"
+msgstr "Jaribu tena"
+
+#: src/editor.rs:153 src/editor.rs:154
+msgid "SSH key path"
+msgstr "Njia ya ufunguo wa SSH"
+
+#: src/editor.rs:99
+msgid "Save"
+msgstr "Hifadhi"
+
+#: src/model.rs:260
+msgid "See the details for the error message."
+msgstr "Angalia maelezo kwa ujumbe wa hitilafu."
+
+#: src/window.rs:603
+msgid "Select all"
+msgstr "Teua vyote"
+
+#: src/window.rs:528
+msgid "Select {name}"
+msgstr "Chagua {name}"
+
+#: src/editor.rs:175
+msgid "Send compressed data"
+msgstr "Tuma data iliyobanwa"
+
+#: src/window.rs:660
+msgid "Send compressed data when supported by both systems"
+msgstr "Tuma data iliyobanwa ikiwa mifumo yote miwili inaiunga mkono"
+
+#: src/editor.rs:149
+msgid "Server"
+msgstr "Seva"
+
+#: src/panels.rs:143 src/window.rs:209
+msgid "Services"
+msgstr "Huduma"
+
+#: src/client.rs:48 src/client.rs:62
+msgid "Session closed. Unlock again."
+msgstr "Kipindi kimefungwa. Fungua tena."
+
+#: src/editor.rs:120
+msgid "Snapper configuration"
+msgstr "Usanidi wa Snapper"
+
+#: src/window.rs:925
+msgid "Snapshot #{number} failed"
+msgstr "Nakala ya muda maalumu #{number} imeshindwa"
+
+#: src/panels.rs:204
+msgid "Snapshot numbers synchronized"
+msgstr "Namba za Nakala za muda maalumu zimesawazishwa"
+
+#: src/window.rs:691
+msgid "Snapshots"
+msgstr "Nakala za muda maalumu"
+
+#: src/editor.rs:110 src/window.rs:552
+msgid "Source"
+msgstr "Chanzo"
+
+#: src/model.rs:310
+msgid "Source missing"
+msgstr "Chanzo hakipo"
+
+#: src/window.rs:873
+msgid "Stop after this operation"
+msgstr "Simama baada ya operesheni hii"
+
+#: src/model.rs:76 src/panels.rs:193
+msgid "Synchronize"
+msgstr "Sawazisha"
+
+#: src/panels.rs:16
+msgid "Synchronize numbers at boot"
+msgstr "Sawazisha namba wakati wa kuwasha"
+
+#: src/panels.rs:190
+msgid "Synchronize snapshot numbers?"
+msgstr "Sawazisha namba za Nakala za muda maalumu?"
+
+#: src/window.rs:208
+msgid "Synchronize snapshot numbers…"
+msgstr "Sawazisha namba za Nakala za muda maalumu…"
+
+#: src/panels.rs:120
+msgid "System journal"
+msgstr "Kumbukumbu ya mfumo"
+
+#: src/i18n.rs:322
+msgid "System language"
+msgstr "Lugha ya mfumo"
+
+#: src/editor.rs:140 src/window.rs:552
+msgid "Target"
+msgstr "Lengwa"
+
+#: src/model.rs:293
+msgid "Target only"
+msgstr "Kwenye lengwa tu"
+
+#: src/window.rs:673
+msgid "Target only: {count}"
+msgstr "Kwenye lengwa tu: {count}"
+
+#: src/model.rs:234
+msgid "That name already exists."
+msgstr "Jina hilo lipo tayari."
+
+#: src/model.rs:237
+msgid "The port must be between 1 and 65535."
+msgstr "Mlango lazima uwe kati ya 1 na 65535."
+
+#: src/model.rs:256
+msgid "The server did not respond in time."
+msgstr "Seva haikujibu kwa wakati."
+
+#: src/model.rs:252
+msgid "The server refused the connection. Check the SSH port."
+msgstr "Seva imekataa muunganisho. Kagua mlango wa SSH."
+
+#: src/panels.rs:46
+msgid "The system has no retained messages from snbk or its service."
+msgstr "Mfumo hauna ujumbe uliohifadhiwa wa snbk au huduma yake."
+
+#: src/editor.rs:79
+msgid "There are no Snapper configurations on Btrfs."
+msgstr "Hakuna usanidi wa Snapper kwenye Btrfs."
+
+#: src/panels.rs:119
+msgid "This session"
+msgstr "Kipindi hiki"
+
+#: src/model.rs:114
+msgid "Transfer"
+msgstr "Hamisha"
+
+#: src/window.rs:397
+msgid "Turn on"
+msgstr "Washa"
+
+#: src/editor.rs:141
+msgid "Type"
+msgstr "Aina"
+
+#: src/window.rs:247
+msgid "Unlock"
+msgstr "Fungua"
+
+#: src/panels.rs:73 src/window.rs:806
+msgid "Update the permissions helper and restart the application."
+msgstr "Sasisha msaidizi wa ruhusa na uanzishe programu upya."
+
+#: src/model.rs:233
+msgid "Use letters, numbers, hyphens or dots in the name."
+msgstr "Tumia herufi, namba, vistari au nukta katika jina."
+
+#: src/editor.rs:152
+msgid "User"
+msgstr "Mtumiaji"
+
+#: src/model.rs:299
+msgid "Valid backup"
+msgstr "Hifadhi halali"
+
+#: src/panels.rs:181 src/window.rs:166 src/window.rs:269
+msgid "Wait for the current operation to finish."
+msgstr "Subiri operesheni ya sasa imalizike."
+
+#: src/editor.rs:176
+msgid "When supported by both systems"
+msgstr "Ikiwa mifumo yote miwili inaiunga mkono"
+
+#: src/model.rs:309
+msgid "Writable"
+msgstr "Inaandikika"
+
+#: src/window.rs:941
+msgid "You may need to restart snapperd to see the snapshot."
+msgstr "Huenda ukahitaji kuanzisha upya snapperd ili kuona Nakala ya muda maalumu."
+
+#: src/panels.rs:15
+msgid "snapper-backup.timer runs the backups of the configurations marked as automatic."
+msgstr "snapper-backup.timer huendesha hifadhi za vituo vilivyowekwa alama ya kiotomatiki."
+
+#: src/panels.rs:191
+msgid "snapper-sync creates in each source an empty folder with the highest number its backups have, so snapper does not reuse numbers already backed up after a restore."
+msgstr "snapper-sync huunda katika kila chanzo folda tupu yenye namba kubwa zaidi ya hifadhi zake, ili baada ya kurejesha snapper isitumie tena namba zilizokwisha hifadhiwa."
+
+#: src/panels.rs:17
+msgid "snapper-sync.service runs snapper-sync at system start, before snapper creates snapshots. Requires snapper 0.13.1 or later."
+msgstr "snapper-sync.service huendesha snapper-sync mfumo unapoanza, kabla snapper haijaunda Nakala za muda maalumu. Inahitaji snapper 0.13.1 au mpya zaidi."
+
+#: src/window.rs:243
+msgid "snbk is missing. Real backups require snapper-backup, available on Fedora 44 and later."
+msgstr "snbk haipo. Hifadhi halisi zinahitaji snapper-backup, inayopatikana kuanzia Fedora 44."
+
+#: src/panels.rs:148
+msgid "systemd units shipped with snapper-backup. They apply to the whole system."
+msgstr "Vipashio vya systemd vinavyokuja na snapper-backup. Vinahusu mfumo mzima."
+
+#: src/model.rs:279
+msgid "{count} backup pending"
+msgid_plural "{count} backups pending"
+msgstr[0] "Hifadhi {count} inasubiri"
+msgstr[1] "Hifadhi {count} zinasubiri"
+
+#: src/window.rs:600
+msgid "{count} selected"
+msgid_plural "{count} selected"
+msgstr[0] "{count} imechaguliwa"
+msgstr[1] "{count} zimechaguliwa"
+
+#: src/window.rs:564
+msgid "{free} free of {total}"
+msgstr "{free} huru kati ya {total}"
+
+#: src/i18n.rs:329
+msgctxt "language autonym"
+msgid "English"
+msgstr "Kiswahili"

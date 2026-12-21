@@ -1,0 +1,615 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: snbk-gtk 0.1.0\n"
+"Language: ru\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=3; plural=((n%10==1 && n%100!=11) ? 0 : ((n%10>=2 && n%10<=4 && (n%100<10 || n%100>=20)) ? 1 : 2));\n"
+
+#: src/window.rs:214
+msgid "About Checkpoints Cloner"
+msgstr "О программе «Клонировщик контрольных точек»"
+
+#: src/model.rs:258
+msgid "Access denied. Check the permissions."
+msgstr "Доступ запрещён. Проверьте права."
+
+#: src/window.rs:773
+msgid "Actions"
+msgstr "Действия"
+
+#: src/window.rs:93
+msgid "All"
+msgstr "Все"
+
+#: src/window.rs:212
+msgid "Appearance"
+msgstr "Внешний вид"
+
+#: src/client.rs:63
+msgid "Authentication cancelled"
+msgstr "Аутентификация отменена"
+
+#: src/editor.rs:170 src/panels.rs:14 src/window.rs:656
+msgid "Automatic backups"
+msgstr "Автоматические копии"
+
+#: src/window.rs:396
+msgid "Automatic backups do not run: the snbk timer is off"
+msgstr "Автоматические копии не выполняются: таймер snbk выключен"
+
+#: src/window.rs:429
+msgid "Automatic only"
+msgstr "Только автоматические"
+
+#: src/model.rs:74
+msgid "Back up now"
+msgstr "Скопировать сейчас"
+
+#: src/window.rs:819
+msgid "Backups marked for deletion no longer exist at the source. Deleting them is permanent."
+msgstr "Копий, отмеченных для удаления, больше нет в источнике. Удаление необратимо."
+
+#: src/panels.rs:217
+msgid "Backups of Snapper snapshots with snbk"
+msgstr "Резервные копии снимков Snapper с помощью snbk"
+
+#: src/model.rs:285
+msgid "Backups up to date"
+msgstr "Копии актуальны"
+
+#: src/editor.rs:27 src/editor.rs:93 src/panels.rs:192 src/window.rs:826 src/window.rs:947
+msgid "Cancel"
+msgstr "Отмена"
+
+#: src/window.rs:628
+msgid "Cannot read the destination"
+msgstr "Не удаётся прочитать назначение"
+
+#: src/model.rs:296
+msgid "Cannot transfer"
+msgstr "Нельзя перенести"
+
+#: src/model.rs:281
+msgid "Check the incomplete backups"
+msgstr "Проверьте неполные копии"
+
+#: src/main.rs:15
+msgid "Checkpoints Cloner"
+msgstr "Клонировщик контрольных точек"
+
+#: src/model.rs:235
+msgid "Choose a destination other than the one already in use."
+msgstr "Выберите назначение, отличное от уже используемого."
+
+#: src/model.rs:240
+msgid "Choose a destination other than the source and its .snapshots."
+msgstr "Выберите назначение, отличное от источника и его .snapshots."
+
+#: src/editor.rs:199
+msgid "Choose a source."
+msgstr "Выберите источник."
+
+#: src/model.rs:75
+msgid "Clean destination"
+msgstr "Очистить назначение"
+
+#: src/panels.rs:205 src/panels.rs:27 src/window.rs:307 src/window.rs:926
+msgid "Close"
+msgstr "Закрыть"
+
+#: src/panels.rs:95 src/window.rs:679
+msgid "Completed"
+msgstr "Завершено"
+
+#: src/window.rs:851
+msgid "Copy to the destination"
+msgstr "Копировать в назначение"
+
+#: src/window.rs:903
+msgid "Copying"
+msgstr "Копирование"
+
+#: src/client.rs:65
+msgid "Could not authorize the session."
+msgstr "Не удалось авторизовать сеанс."
+
+#: src/panels.rs:78
+msgid "Could not read the journal"
+msgstr "Не удалось прочитать журнал"
+
+#: src/model.rs:254
+msgid "Could not resolve the server name."
+msgstr "Не удалось определить имя сервера."
+
+#: src/appearance.rs:39
+msgid "Could not save appearance"
+msgstr "Не удалось сохранить внешний вид"
+
+#: src/i18n.rs:312
+msgid "Could not save language: {error}"
+msgstr "Не удалось сохранить язык: {error}"
+
+#: src/appearance.rs:18
+msgid "Dark"
+msgstr "Тёмная"
+
+#: src/model.rs:116
+msgid "Delete backup"
+msgstr "Удалить копию"
+
+#: src/window.rs:851
+msgid "Delete from the destination"
+msgstr "Удалить из назначения"
+
+#: src/window.rs:903
+msgid "Deleting"
+msgstr "Удаление"
+
+#: src/window.rs:605
+msgid "Deselect"
+msgstr "Снять выделение"
+
+#: src/window.rs:767
+msgid "Duplicate"
+msgstr "Дублировать"
+
+#: src/editor.rs:86
+msgid "Duplicate backup configuration"
+msgstr "Дублировать точку копирования"
+
+#: src/window.rs:765
+msgid "Edit"
+msgstr "Изменить"
+
+#: src/editor.rs:85
+msgid "Edit backup configuration"
+msgstr "Изменить точку копирования"
+
+#: src/model.rs:239
+msgid "Enter a valid absolute path."
+msgstr "Укажите правильный абсолютный путь."
+
+#: src/window.rs:636
+msgid "Error details"
+msgstr "Подробности ошибки"
+
+#: src/editor.rs:26
+msgid "Existing backups will be kept."
+msgstr "Существующие копии сохранятся."
+
+#: src/panels.rs:95 src/window.rs:679
+msgid "Failed"
+msgstr "Ошибка"
+
+#: src/window.rs:881
+msgid "Finishing the current operation…"
+msgstr "Завершение текущей операции…"
+
+#: src/editor.rs:146 src/editor.rs:147
+msgid "Folder"
+msgstr "Папка"
+
+#: src/appearance.rs:16
+msgid "Follow system"
+msgstr "Как в системе"
+
+#: src/window.rs:567
+msgid "Free space unknown"
+msgstr "Свободное место неизвестно"
+
+#: src/window.rs:943
+msgid "If it is not the latest backup, synchronize the snapshot numbers afterwards from the main menu."
+msgstr "Если это не самая свежая копия, затем синхронизируйте номера снимков из главного меню."
+
+#: src/window.rs:245
+msgid "Install the permissions helper with ./preview.sh --install-permissions."
+msgstr "Установите помощник прав командой ./preview.sh --install-permissions."
+
+#: src/model.rs:236
+msgid "Invalid SSH server."
+msgstr "Неверный SSH-сервер."
+
+#: src/model.rs:238
+msgid "Invalid SSH user."
+msgstr "Неверный пользователь SSH."
+
+#: src/model.rs:300
+msgid "Invalid backup"
+msgstr "Неполная копия"
+
+#: src/editor.rs:212
+msgid "Invalid port."
+msgstr "Неверный порт."
+
+#: src/window.rs:213
+msgid "Language"
+msgstr "Язык"
+
+#: src/i18n.rs:309
+msgid "Language saved. Restart the application to apply it."
+msgstr "Язык сохранён. Перезапустите приложение, чтобы применить его."
+
+#: src/window.rs:681
+msgid "Last backup this session"
+msgstr "Последняя копия за сеанс"
+
+#: src/panels.rs:52
+msgid "Latest 200 available messages. Some backups may be missing."
+msgstr "Последние 200 доступных сообщений. Некоторые копии могут отсутствовать."
+
+#: src/appearance.rs:17
+msgid "Light"
+msgstr "Светлая"
+
+#: src/editor.rs:141 src/window.rs:93
+msgid "Local"
+msgstr "Локальные"
+
+#: src/window.rs:230
+msgid "Main menu"
+msgstr "Главное меню"
+
+#: src/window.rs:251
+msgid "Manage local and remote backups of your Snapper snapshots."
+msgstr "Управляйте локальными и удалёнными копиями снимков Snapper."
+
+#: src/model.rs:301
+msgid "Metadata pending"
+msgstr "Метаданные ожидаются"
+
+#: src/editor.rs:122
+msgid "Mount point"
+msgstr "Точка монтирования"
+
+#: src/editor.rs:116
+msgid "Name"
+msgstr "Имя"
+
+#: src/editor.rs:87 src/window.rs:380
+msgid "New backup configuration"
+msgstr "Новая точка копирования"
+
+#: src/window.rs:408
+msgid "No backup configurations"
+msgstr "Нет точек копирования"
+
+#: src/window.rs:508
+msgid "No matches"
+msgstr "Нет совпадений"
+
+#: src/panels.rs:108
+msgid "No operations this session"
+msgstr "Нет операций за этот сеанс"
+
+#: src/model.rs:250
+msgid "No route to the server. Check the network and the destination address."
+msgstr "Нет маршрута к серверу. Проверьте сеть и адрес назначения."
+
+#: src/model.rs:277
+msgid "No snapshots"
+msgstr "Нет снимков"
+
+#: src/model.rs:283
+msgid "No snapshots to back up"
+msgstr "Нет снимков для копирования"
+
+#: src/panels.rs:45
+msgid "No snbk entries"
+msgstr "Нет записей snbk"
+
+#: src/client.rs:64
+msgid "Not authorized"
+msgstr "Нет разрешения"
+
+#: src/panels.rs:157
+msgid "Not installed."
+msgstr "Не установлено."
+
+#: src/window.rs:813
+msgid "Nothing to do."
+msgstr "Делать нечего."
+
+#: src/window.rs:938
+msgid "Only the backup at the destination will be deleted."
+msgstr "Будет удалена только копия в назначении."
+
+#: src/window.rs:966
+msgid "Operation completed"
+msgstr "Операция завершена"
+
+#: src/window.rs:306
+msgid "Operation failed"
+msgstr "Operation failed"
+
+#: src/panels.rs:88 src/window.rs:207
+msgid "Operation history"
+msgstr "Журнал операций"
+
+#: src/window.rs:897
+msgid "Operations completed: {done} of {total}"
+msgstr "Выполнено операций: {done} из {total}"
+
+#: src/model.rs:302
+msgid "Pending"
+msgstr "Ожидает"
+
+#: src/editor.rs:150
+msgid "Port"
+msgstr "Порт"
+
+#: src/editor.rs:168
+msgid "Preferences"
+msgstr "Параметры"
+
+#: src/window.rs:409
+msgid "Press + to create your first backup configuration."
+msgstr "Нажмите +, чтобы создать первую точку копирования."
+
+#: src/model.rs:308
+msgid "Read-only"
+msgstr "Только чтение"
+
+#: src/window.rs:574
+msgid "Reading snapshots…"
+msgstr "Чтение снимков…"
+
+#: src/window.rs:382
+msgid "Refresh"
+msgstr "Обновить"
+
+#: src/window.rs:282
+msgid "Refreshing…"
+msgstr "Обновление…"
+
+#: src/editor.rs:148
+msgid "Remote folder"
+msgstr "Удалённая папка"
+
+#: src/editor.rs:28
+msgid "Remove"
+msgstr "Удалить"
+
+#: src/window.rs:769
+msgid "Remove backup configuration"
+msgstr "Удалить точку копирования"
+
+#: src/editor.rs:25
+msgid "Remove the backup configuration?"
+msgstr "Удалить точку копирования?"
+
+#: src/editor.rs:171
+msgid "Requires an active snbk timer. It also deletes obsolete backups."
+msgstr "Требуется включённый таймер snbk. Также удаляет устаревшие копии."
+
+#: src/model.rs:115
+msgid "Restore"
+msgstr "Восстановить"
+
+#: src/window.rs:638
+msgid "Retry"
+msgstr "Повторить"
+
+#: src/editor.rs:153 src/editor.rs:154
+msgid "SSH key path"
+msgstr "Путь к ключу SSH"
+
+#: src/editor.rs:99
+msgid "Save"
+msgstr "Сохранить"
+
+#: src/model.rs:260
+msgid "See the details for the error message."
+msgstr "Сообщение об ошибке — в подробностях."
+
+#: src/window.rs:603
+msgid "Select all"
+msgstr "Выделить всё"
+
+#: src/window.rs:528
+msgid "Select {name}"
+msgstr "Выбрать {name}"
+
+#: src/editor.rs:175
+msgid "Send compressed data"
+msgstr "Отправлять сжатые данные"
+
+#: src/window.rs:660
+msgid "Send compressed data when supported by both systems"
+msgstr "Отправлять сжатые данные, если обе системы это поддерживают"
+
+#: src/editor.rs:149
+msgid "Server"
+msgstr "Сервер"
+
+#: src/panels.rs:143 src/window.rs:209
+msgid "Services"
+msgstr "Службы"
+
+#: src/client.rs:48 src/client.rs:62
+msgid "Session closed. Unlock again."
+msgstr "Сеанс закрыт. Разблокируйте снова."
+
+#: src/editor.rs:120
+msgid "Snapper configuration"
+msgstr "Конфигурация Snapper"
+
+#: src/window.rs:925
+msgid "Snapshot #{number} failed"
+msgstr "Ошибка снимка № {number}"
+
+#: src/panels.rs:204
+msgid "Snapshot numbers synchronized"
+msgstr "Номера снимков синхронизированы"
+
+#: src/window.rs:691
+msgid "Snapshots"
+msgstr "Снимки"
+
+#: src/editor.rs:110 src/window.rs:552
+msgid "Source"
+msgstr "Источник"
+
+#: src/model.rs:310
+msgid "Source missing"
+msgstr "Нет источника"
+
+#: src/window.rs:873
+msgid "Stop after this operation"
+msgstr "Остановить после этой операции"
+
+#: src/model.rs:76 src/panels.rs:193
+msgid "Synchronize"
+msgstr "Синхронизировать"
+
+#: src/panels.rs:16
+msgid "Synchronize numbers at boot"
+msgstr "Синхронизировать номера при загрузке"
+
+#: src/panels.rs:190
+msgid "Synchronize snapshot numbers?"
+msgstr "Синхронизировать номера снимков?"
+
+#: src/window.rs:208
+msgid "Synchronize snapshot numbers…"
+msgstr "Синхронизировать номера снимков…"
+
+#: src/panels.rs:120
+msgid "System journal"
+msgstr "Системный журнал"
+
+#: src/i18n.rs:322
+msgid "System language"
+msgstr "Язык системы"
+
+#: src/editor.rs:140 src/window.rs:552
+msgid "Target"
+msgstr "Назначение"
+
+#: src/model.rs:293
+msgid "Target only"
+msgstr "Только в назначении"
+
+#: src/window.rs:673
+msgid "Target only: {count}"
+msgstr "Только в назначении: {count}"
+
+#: src/model.rs:234
+msgid "That name already exists."
+msgstr "Такое имя уже существует."
+
+#: src/model.rs:237
+msgid "The port must be between 1 and 65535."
+msgstr "Порт должен быть от 1 до 65535."
+
+#: src/model.rs:256
+msgid "The server did not respond in time."
+msgstr "Сервер не ответил вовремя."
+
+#: src/model.rs:252
+msgid "The server refused the connection. Check the SSH port."
+msgstr "Сервер отклонил соединение. Проверьте порт SSH."
+
+#: src/panels.rs:46
+msgid "The system has no retained messages from snbk or its service."
+msgstr "В системе нет сохранённых сообщений snbk или его службы."
+
+#: src/editor.rs:79
+msgid "There are no Snapper configurations on Btrfs."
+msgstr "Нет конфигураций Snapper на Btrfs."
+
+#: src/panels.rs:119
+msgid "This session"
+msgstr "Этот сеанс"
+
+#: src/model.rs:114
+msgid "Transfer"
+msgstr "Перенести"
+
+#: src/window.rs:397
+msgid "Turn on"
+msgstr "Включить"
+
+#: src/editor.rs:141
+msgid "Type"
+msgstr "Тип"
+
+#: src/window.rs:247
+msgid "Unlock"
+msgstr "Разблокировать"
+
+#: src/panels.rs:73 src/window.rs:806
+msgid "Update the permissions helper and restart the application."
+msgstr "Обновите помощник прав и перезапустите приложение."
+
+#: src/model.rs:233
+msgid "Use letters, numbers, hyphens or dots in the name."
+msgstr "Используйте в имени буквы, цифры, дефисы или точки."
+
+#: src/editor.rs:152
+msgid "User"
+msgstr "Пользователь"
+
+#: src/model.rs:299
+msgid "Valid backup"
+msgstr "Корректная копия"
+
+#: src/panels.rs:181 src/window.rs:166 src/window.rs:269
+msgid "Wait for the current operation to finish."
+msgstr "Дождитесь завершения текущей операции."
+
+#: src/editor.rs:176
+msgid "When supported by both systems"
+msgstr "Если обе системы это поддерживают"
+
+#: src/model.rs:309
+msgid "Writable"
+msgstr "Для записи"
+
+#: src/window.rs:941
+msgid "You may need to restart snapperd to see the snapshot."
+msgstr "Чтобы увидеть снимок, может потребоваться перезапустить snapperd."
+
+#: src/panels.rs:15
+msgid "snapper-backup.timer runs the backups of the configurations marked as automatic."
+msgstr "snapper-backup.timer выполняет копирование точек, отмеченных как автоматические."
+
+#: src/panels.rs:191
+msgid "snapper-sync creates in each source an empty folder with the highest number its backups have, so snapper does not reuse numbers already backed up after a restore."
+msgstr "snapper-sync создаёт в каждом источнике пустую папку с наибольшим номером его копий, чтобы после восстановления snapper не использовал повторно уже скопированные номера."
+
+#: src/panels.rs:17
+msgid "snapper-sync.service runs snapper-sync at system start, before snapper creates snapshots. Requires snapper 0.13.1 or later."
+msgstr "snapper-sync.service запускает snapper-sync при старте системы, до того как snapper создаст снимки. Требуется snapper 0.13.1 или новее."
+
+#: src/window.rs:243
+msgid "snbk is missing. Real backups require snapper-backup, available on Fedora 44 and later."
+msgstr "Нет snbk. Для настоящих копий нужен snapper-backup, доступный начиная с Fedora 44."
+
+#: src/panels.rs:148
+msgid "systemd units shipped with snapper-backup. They apply to the whole system."
+msgstr "Юниты systemd из состава snapper-backup. Действуют для всей системы."
+
+#: src/model.rs:279
+msgid "{count} backup pending"
+msgid_plural "{count} backups pending"
+msgstr[0] "{count} копия ожидает"
+msgstr[1] "{count} копии ожидают"
+msgstr[2] "{count} копий ожидают"
+
+#: src/window.rs:600
+msgid "{count} selected"
+msgid_plural "{count} selected"
+msgstr[0] "Выбрана {count}"
+msgstr[1] "Выбрано {count}"
+msgstr[2] "Выбрано {count}"
+
+#: src/window.rs:564
+msgid "{free} free of {total}"
+msgstr "Свободно {free} из {total}"
+
+#: src/i18n.rs:329
+msgctxt "language autonym"
+msgid "English"
+msgstr "Русский"

@@ -1,0 +1,613 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: snbk-gtk 0.1.0\n"
+"Language: ta\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: src/window.rs:214
+msgid "About Checkpoints Cloner"
+msgstr "சோதனைப் புள்ளிகள் நகலி பற்றி"
+
+#: src/model.rs:258
+msgid "Access denied. Check the permissions."
+msgstr "அணுகல் மறுக்கப்பட்டது. அனுமதிகளைச் சரிபாருங்கள்."
+
+#: src/window.rs:773
+msgid "Actions"
+msgstr "செயல்கள்"
+
+#: src/window.rs:93
+msgid "All"
+msgstr "அனைத்தும்"
+
+#: src/window.rs:212
+msgid "Appearance"
+msgstr "தோற்றம்"
+
+#: src/client.rs:63
+msgid "Authentication cancelled"
+msgstr "அங்கீகாரம் ரத்து செய்யப்பட்டது"
+
+#: src/editor.rs:170 src/panels.rs:14 src/window.rs:656
+msgid "Automatic backups"
+msgstr "தானியங்கு காப்புநகல்கள்"
+
+#: src/window.rs:396
+msgid "Automatic backups do not run: the snbk timer is off"
+msgstr "தானியங்கு காப்புநகல்கள் இயங்கவில்லை: snbk நேரங்காட்டி அணைக்கப்பட்டுள்ளது"
+
+#: src/window.rs:429
+msgid "Automatic only"
+msgstr "தானியங்கு மட்டும்"
+
+#: src/model.rs:74
+msgid "Back up now"
+msgstr "இப்போது காப்புநகல் எடு"
+
+#: src/window.rs:819
+msgid "Backups marked for deletion no longer exist at the source. Deleting them is permanent."
+msgstr "நீக்கக் குறிக்கப்பட்ட காப்புநகல்கள் இனி மூலத்தில் இல்லை. நீக்குவது நிரந்தரமானது."
+
+#: src/panels.rs:217
+msgid "Backups of Snapper snapshots with snbk"
+msgstr "snbk மூலம் Snapper நிலைநகல்களின் காப்புநகல்கள்"
+
+#: src/model.rs:285
+msgid "Backups up to date"
+msgstr "காப்புநகல்கள் புதுப்பித்த நிலையில் உள்ளன"
+
+#: src/editor.rs:27 src/editor.rs:93 src/panels.rs:192 src/window.rs:826 src/window.rs:947
+msgid "Cancel"
+msgstr "ரத்து"
+
+#: src/window.rs:628
+msgid "Cannot read the destination"
+msgstr "இலக்கைப் படிக்க முடியவில்லை"
+
+#: src/model.rs:296
+msgid "Cannot transfer"
+msgstr "இடமாற்ற முடியாது"
+
+#: src/model.rs:281
+msgid "Check the incomplete backups"
+msgstr "முழுமையற்ற காப்புநகல்களைச் சரிபாருங்கள்"
+
+#: src/main.rs:15
+msgid "Checkpoints Cloner"
+msgstr "சோதனைப் புள்ளிகள் நகலி"
+
+#: src/model.rs:235
+msgid "Choose a destination other than the one already in use."
+msgstr "ஏற்கனவே பயன்பாட்டில் உள்ள இலக்கைத் தவிர வேறு இலக்கைத் தேர்ந்தெடுங்கள்."
+
+#: src/model.rs:240
+msgid "Choose a destination other than the source and its .snapshots."
+msgstr "மூலம் மற்றும் அதன் .snapshots தவிர வேறு இலக்கைத் தேர்ந்தெடுங்கள்."
+
+#: src/editor.rs:199
+msgid "Choose a source."
+msgstr "மூலத்தைத் தேர்ந்தெடுங்கள்."
+
+#: src/model.rs:75
+msgid "Clean destination"
+msgstr "இலக்கைச் சுத்தம் செய்"
+
+#: src/panels.rs:205 src/panels.rs:27 src/window.rs:307 src/window.rs:926
+msgid "Close"
+msgstr "மூடு"
+
+#: src/panels.rs:95 src/window.rs:679
+msgid "Completed"
+msgstr "முடிந்தது"
+
+#: src/window.rs:851
+msgid "Copy to the destination"
+msgstr "இலக்கிற்கு நகலெடு"
+
+#: src/window.rs:903
+msgid "Copying"
+msgstr "நகலெடுக்கிறது"
+
+#: src/client.rs:65
+msgid "Could not authorize the session."
+msgstr "அமர்வை அங்கீகரிக்க முடியவில்லை."
+
+#: src/panels.rs:78
+msgid "Could not read the journal"
+msgstr "பதிவேட்டைப் படிக்க முடியவில்லை"
+
+#: src/model.rs:254
+msgid "Could not resolve the server name."
+msgstr "சேவையகப் பெயரைத் தீர்க்க முடியவில்லை."
+
+#: src/appearance.rs:39
+msgid "Could not save appearance"
+msgstr "தோற்றத்தைச் சேமிக்க முடியவில்லை"
+
+#: src/i18n.rs:312
+msgid "Could not save language: {error}"
+msgstr "மொழியைச் சேமிக்க முடியவில்லை: {error}"
+
+#: src/appearance.rs:18
+msgid "Dark"
+msgstr "இருள்"
+
+#: src/model.rs:116
+msgid "Delete backup"
+msgstr "காப்புநகலை நீக்கு"
+
+#: src/window.rs:851
+msgid "Delete from the destination"
+msgstr "இலக்கிலிருந்து நீக்கு"
+
+#: src/window.rs:903
+msgid "Deleting"
+msgstr "நீக்குகிறது"
+
+#: src/window.rs:605
+msgid "Deselect"
+msgstr "தேர்வை நீக்கு"
+
+#: src/window.rs:767
+msgid "Duplicate"
+msgstr "படியெடு"
+
+#: src/editor.rs:86
+msgid "Duplicate backup configuration"
+msgstr "காப்புப் புள்ளியைப் படியெடு"
+
+#: src/window.rs:765
+msgid "Edit"
+msgstr "திருத்து"
+
+#: src/editor.rs:85
+msgid "Edit backup configuration"
+msgstr "காப்புப் புள்ளியைத் திருத்து"
+
+#: src/model.rs:239
+msgid "Enter a valid absolute path."
+msgstr "சரியான முழுப் பாதையை உள்ளிடுங்கள்."
+
+#: src/window.rs:636
+msgid "Error details"
+msgstr "பிழை விவரங்கள்"
+
+#: src/editor.rs:26
+msgid "Existing backups will be kept."
+msgstr "இருக்கும் காப்புநகல்கள் வைக்கப்படும்."
+
+#: src/panels.rs:95 src/window.rs:679
+msgid "Failed"
+msgstr "தோல்வி"
+
+#: src/window.rs:881
+msgid "Finishing the current operation…"
+msgstr "நடப்புச் செயல் முடிகிறது…"
+
+#: src/editor.rs:146 src/editor.rs:147
+msgid "Folder"
+msgstr "கோப்புறை"
+
+#: src/appearance.rs:16
+msgid "Follow system"
+msgstr "கணினியைப் பின்பற்று"
+
+#: src/window.rs:567
+msgid "Free space unknown"
+msgstr "காலி இடம் தெரியவில்லை"
+
+#: src/window.rs:943
+msgid "If it is not the latest backup, synchronize the snapshot numbers afterwards from the main menu."
+msgstr "இது சமீபத்திய காப்புநகல் இல்லையெனில், பின்னர் முதன்மைப் பட்டியிலிருந்து நிலைநகல் எண்களை ஒத்திசையுங்கள்."
+
+#: src/window.rs:245
+msgid "Install the permissions helper with ./preview.sh --install-permissions."
+msgstr "./preview.sh --install-permissions மூலம் அனுமதி உதவியை நிறுவுங்கள்."
+
+#: src/model.rs:236
+msgid "Invalid SSH server."
+msgstr "தவறான SSH சேவையகம்."
+
+#: src/model.rs:238
+msgid "Invalid SSH user."
+msgstr "தவறான SSH பயனர்."
+
+#: src/model.rs:300
+msgid "Invalid backup"
+msgstr "முழுமையற்ற காப்புநகல்"
+
+#: src/editor.rs:212
+msgid "Invalid port."
+msgstr "தவறான போர்ட்."
+
+#: src/window.rs:213
+msgid "Language"
+msgstr "மொழி"
+
+#: src/i18n.rs:309
+msgid "Language saved. Restart the application to apply it."
+msgstr "மொழி சேமிக்கப்பட்டது. செயல்படுத்த பயன்பாட்டை மறுதொடக்கம் செய்யவும்."
+
+#: src/window.rs:681
+msgid "Last backup this session"
+msgstr "இந்த அமர்வின் கடைசி காப்புநகல்"
+
+#: src/panels.rs:52
+msgid "Latest 200 available messages. Some backups may be missing."
+msgstr "கிடைக்கும் கடைசி 200 செய்திகள். சில காப்புநகல்கள் இங்கே இல்லாமல் இருக்கலாம்."
+
+#: src/appearance.rs:17
+msgid "Light"
+msgstr "வெளிர்"
+
+#: src/editor.rs:141 src/window.rs:93
+msgid "Local"
+msgstr "உள்ளூர்"
+
+#: src/window.rs:230
+msgid "Main menu"
+msgstr "முதன்மை பட்டி"
+
+#: src/window.rs:251
+msgid "Manage local and remote backups of your Snapper snapshots."
+msgstr "உங்கள் Snapper நிலைநகல்களின் உள்ளூர் மற்றும் தொலை காப்புநகல்களை நிர்வகியுங்கள்."
+
+#: src/model.rs:301
+msgid "Metadata pending"
+msgstr "மீதரவு நிலுவையில்"
+
+#: src/editor.rs:122
+msgid "Mount point"
+msgstr "ஏற்றப் புள்ளி"
+
+#: src/editor.rs:116
+msgid "Name"
+msgstr "பெயர்"
+
+#: src/editor.rs:87 src/window.rs:380
+msgid "New backup configuration"
+msgstr "புதிய காப்புப் புள்ளி"
+
+#: src/window.rs:408
+msgid "No backup configurations"
+msgstr "காப்புப் புள்ளிகள் இல்லை"
+
+#: src/window.rs:508
+msgid "No matches"
+msgstr "பொருத்தங்கள் இல்லை"
+
+#: src/panels.rs:108
+msgid "No operations this session"
+msgstr "இந்த அமர்வில் செயல்கள் இல்லை"
+
+#: src/model.rs:250
+msgid "No route to the server. Check the network and the destination address."
+msgstr "சேவையகத்திற்கு வழி இல்லை. பிணையத்தையும் இலக்கு முகவரியையும் சரிபாருங்கள்."
+
+#: src/model.rs:277
+msgid "No snapshots"
+msgstr "நிலைநகல்கள் இல்லை"
+
+#: src/model.rs:283
+msgid "No snapshots to back up"
+msgstr "காப்புநகல் எடுக்க நிலைநகல்கள் இல்லை"
+
+#: src/panels.rs:45
+msgid "No snbk entries"
+msgstr "snbk பதிவுகள் இல்லை"
+
+#: src/client.rs:64
+msgid "Not authorized"
+msgstr "அங்கீகரிக்கப்படவில்லை"
+
+#: src/panels.rs:157
+msgid "Not installed."
+msgstr "நிறுவப்படவில்லை."
+
+#: src/window.rs:813
+msgid "Nothing to do."
+msgstr "செய்ய எதுவும் இல்லை."
+
+#: src/window.rs:938
+msgid "Only the backup at the destination will be deleted."
+msgstr "இலக்கில் உள்ள காப்புநகல் மட்டுமே நீக்கப்படும்."
+
+#: src/window.rs:966
+msgid "Operation completed"
+msgstr "செயல் முடிந்தது"
+
+#: src/window.rs:306
+msgid "Operation failed"
+msgstr "Operation failed"
+
+#: src/panels.rs:88 src/window.rs:207
+msgid "Operation history"
+msgstr "செயல் வரலாறு"
+
+#: src/window.rs:897
+msgid "Operations completed: {done} of {total}"
+msgstr "முடிந்த செயல்கள்: {total} இல் {done}"
+
+#: src/model.rs:302
+msgid "Pending"
+msgstr "நிலுவையில்"
+
+#: src/editor.rs:150
+msgid "Port"
+msgstr "போர்ட்"
+
+#: src/editor.rs:168
+msgid "Preferences"
+msgstr "விருப்பங்கள்"
+
+#: src/window.rs:409
+msgid "Press + to create your first backup configuration."
+msgstr "முதல் காப்புப் புள்ளியை உருவாக்க + அழுத்துங்கள்."
+
+#: src/model.rs:308
+msgid "Read-only"
+msgstr "படிக்க மட்டும்"
+
+#: src/window.rs:574
+msgid "Reading snapshots…"
+msgstr "நிலைநகல்களைப் படிக்கிறது…"
+
+#: src/window.rs:382
+msgid "Refresh"
+msgstr "புதுப்பி"
+
+#: src/window.rs:282
+msgid "Refreshing…"
+msgstr "புதுப்பிக்கிறது…"
+
+#: src/editor.rs:148
+msgid "Remote folder"
+msgstr "தொலை கோப்புறை"
+
+#: src/editor.rs:28
+msgid "Remove"
+msgstr "அகற்று"
+
+#: src/window.rs:769
+msgid "Remove backup configuration"
+msgstr "காப்புப் புள்ளியை அகற்று"
+
+#: src/editor.rs:25
+msgid "Remove the backup configuration?"
+msgstr "காப்புப் புள்ளியை அகற்றவா?"
+
+#: src/editor.rs:171
+msgid "Requires an active snbk timer. It also deletes obsolete backups."
+msgstr "இயங்கும் snbk நேரங்காட்டி தேவை. இது பழைய காப்புநகல்களையும் நீக்கும்."
+
+#: src/model.rs:115
+msgid "Restore"
+msgstr "மீட்டமை"
+
+#: src/window.rs:638
+msgid "Retry"
+msgstr "மீண்டும் முயற்சி செய்"
+
+#: src/editor.rs:153 src/editor.rs:154
+msgid "SSH key path"
+msgstr "SSH விசையின் பாதை"
+
+#: src/editor.rs:99
+msgid "Save"
+msgstr "சேமி"
+
+#: src/model.rs:260
+msgid "See the details for the error message."
+msgstr "பிழைச் செய்தியைக் காண விவரங்களைப் பாருங்கள்."
+
+#: src/window.rs:603
+msgid "Select all"
+msgstr "அனைத்தையும் தேர்ந்தெடு"
+
+#: src/window.rs:528
+msgid "Select {name}"
+msgstr "{name} ஐத் தேர்ந்தெடு"
+
+#: src/editor.rs:175
+msgid "Send compressed data"
+msgstr "சுருக்கிய தரவை அனுப்பு"
+
+#: src/window.rs:660
+msgid "Send compressed data when supported by both systems"
+msgstr "இரு அமைப்புகளும் ஆதரித்தால் சுருக்கிய தரவை அனுப்பு"
+
+#: src/editor.rs:149
+msgid "Server"
+msgstr "சேவையகம்"
+
+#: src/panels.rs:143 src/window.rs:209
+msgid "Services"
+msgstr "சேவைகள்"
+
+#: src/client.rs:48 src/client.rs:62
+msgid "Session closed. Unlock again."
+msgstr "அமர்வு மூடப்பட்டது. மீண்டும் திறவுங்கள்."
+
+#: src/editor.rs:120
+msgid "Snapper configuration"
+msgstr "Snapper அமைவடிவம்"
+
+#: src/window.rs:925
+msgid "Snapshot #{number} failed"
+msgstr "நிலைநகல் #{number} தோல்வியடைந்தது"
+
+#: src/panels.rs:204
+msgid "Snapshot numbers synchronized"
+msgstr "நிலைநகல் எண்கள் ஒத்திசைக்கப்பட்டன"
+
+#: src/window.rs:691
+msgid "Snapshots"
+msgstr "நிலைநகல்கள்"
+
+#: src/editor.rs:110 src/window.rs:552
+msgid "Source"
+msgstr "மூலம்"
+
+#: src/model.rs:310
+msgid "Source missing"
+msgstr "மூலம் இல்லை"
+
+#: src/window.rs:873
+msgid "Stop after this operation"
+msgstr "இந்தச் செயலுக்குப் பிறகு நிறுத்து"
+
+#: src/model.rs:76 src/panels.rs:193
+msgid "Synchronize"
+msgstr "ஒத்திசை"
+
+#: src/panels.rs:16
+msgid "Synchronize numbers at boot"
+msgstr "துவக்கத்தில் எண்களை ஒத்திசை"
+
+#: src/panels.rs:190
+msgid "Synchronize snapshot numbers?"
+msgstr "நிலைநகல் எண்களை ஒத்திசைக்கவா?"
+
+#: src/window.rs:208
+msgid "Synchronize snapshot numbers…"
+msgstr "நிலைநகல் எண்களை ஒத்திசை…"
+
+#: src/panels.rs:120
+msgid "System journal"
+msgstr "கணினிப் பதிவேடு"
+
+#: src/i18n.rs:322
+msgid "System language"
+msgstr "கணினி மொழி"
+
+#: src/editor.rs:140 src/window.rs:552
+msgid "Target"
+msgstr "இலக்கு"
+
+#: src/model.rs:293
+msgid "Target only"
+msgstr "இலக்கில் மட்டும்"
+
+#: src/window.rs:673
+msgid "Target only: {count}"
+msgstr "இலக்கில் மட்டும்: {count}"
+
+#: src/model.rs:234
+msgid "That name already exists."
+msgstr "இந்தப் பெயர் ஏற்கனவே உள்ளது."
+
+#: src/model.rs:237
+msgid "The port must be between 1 and 65535."
+msgstr "போர்ட் 1 முதல் 65535 வரை இருக்க வேண்டும்."
+
+#: src/model.rs:256
+msgid "The server did not respond in time."
+msgstr "சேவையகம் உரிய நேரத்தில் பதிலளிக்கவில்லை."
+
+#: src/model.rs:252
+msgid "The server refused the connection. Check the SSH port."
+msgstr "சேவையகம் இணைப்பை மறுத்தது. SSH போர்ட்டைச் சரிபாருங்கள்."
+
+#: src/panels.rs:46
+msgid "The system has no retained messages from snbk or its service."
+msgstr "snbk அல்லது அதன் சேவையின் செய்திகள் கணினியில் இல்லை."
+
+#: src/editor.rs:79
+msgid "There are no Snapper configurations on Btrfs."
+msgstr "Btrfs இல் Snapper அமைவடிவங்கள் இல்லை."
+
+#: src/panels.rs:119
+msgid "This session"
+msgstr "இந்த அமர்வு"
+
+#: src/model.rs:114
+msgid "Transfer"
+msgstr "இடமாற்று"
+
+#: src/window.rs:397
+msgid "Turn on"
+msgstr "இயக்கு"
+
+#: src/editor.rs:141
+msgid "Type"
+msgstr "வகை"
+
+#: src/window.rs:247
+msgid "Unlock"
+msgstr "பூட்டுநீக்கு"
+
+#: src/panels.rs:73 src/window.rs:806
+msgid "Update the permissions helper and restart the application."
+msgstr "அனுமதி உதவியைப் புதுப்பித்து பயன்பாட்டை மீண்டும் தொடங்குங்கள்."
+
+#: src/model.rs:233
+msgid "Use letters, numbers, hyphens or dots in the name."
+msgstr "பெயரில் எழுத்துகள், எண்கள், இணைப்புக்கோடுகள் அல்லது புள்ளிகளைப் பயன்படுத்துங்கள்."
+
+#: src/editor.rs:152
+msgid "User"
+msgstr "பயனர்"
+
+#: src/model.rs:299
+msgid "Valid backup"
+msgstr "சரியான காப்புநகல்"
+
+#: src/panels.rs:181 src/window.rs:166 src/window.rs:269
+msgid "Wait for the current operation to finish."
+msgstr "நடப்புச் செயல் முடியும் வரை காத்திருங்கள்."
+
+#: src/editor.rs:176
+msgid "When supported by both systems"
+msgstr "இரு அமைப்புகளும் ஆதரித்தால்"
+
+#: src/model.rs:309
+msgid "Writable"
+msgstr "எழுதக்கூடியது"
+
+#: src/window.rs:941
+msgid "You may need to restart snapperd to see the snapshot."
+msgstr "நிலைநகலைக் காண snapperd ஐ மீண்டும் தொடங்க வேண்டியிருக்கலாம்."
+
+#: src/panels.rs:15
+msgid "snapper-backup.timer runs the backups of the configurations marked as automatic."
+msgstr "snapper-backup.timer தானியங்கு எனக் குறிக்கப்பட்ட புள்ளிகளின் காப்புநகல்களை இயக்குகிறது."
+
+#: src/panels.rs:191
+msgid "snapper-sync creates in each source an empty folder with the highest number its backups have, so snapper does not reuse numbers already backed up after a restore."
+msgstr "snapper-sync ஒவ்வொரு மூலத்திலும் அதன் காப்புநகல்களின் மிகப்பெரிய எண்ணுடன் ஒரு வெற்றுக் கோப்புறையை உருவாக்குகிறது; இதனால் மீட்டமைப்புக்குப் பிறகு ஏற்கனவே காப்புநகல் எடுத்த எண்களை snapper மீண்டும் பயன்படுத்தாது."
+
+#: src/panels.rs:17
+msgid "snapper-sync.service runs snapper-sync at system start, before snapper creates snapshots. Requires snapper 0.13.1 or later."
+msgstr "snapper-sync.service கணினி தொடங்கும்போது, snapper நிலைநகல்களை உருவாக்கும் முன், snapper-sync ஐ இயக்குகிறது. snapper 0.13.1 அல்லது புதியது தேவை."
+
+#: src/window.rs:243
+msgid "snbk is missing. Real backups require snapper-backup, available on Fedora 44 and later."
+msgstr "snbk இல்லை. உண்மையான காப்புநகல்களுக்கு snapper-backup தேவை; இது Fedora 44 முதல் கிடைக்கிறது."
+
+#: src/panels.rs:148
+msgid "systemd units shipped with snapper-backup. They apply to the whole system."
+msgstr "snapper-backup உடன் வரும் systemd அலகுகள். இவை முழு கணினிக்கும் பொருந்தும்."
+
+#: src/model.rs:279
+msgid "{count} backup pending"
+msgid_plural "{count} backups pending"
+msgstr[0] "{count} காப்புநகல் நிலுவையில்"
+msgstr[1] "{count} காப்புநகல்கள் நிலுவையில்"
+
+#: src/window.rs:600
+msgid "{count} selected"
+msgid_plural "{count} selected"
+msgstr[0] "{count} தேர்ந்தெடுக்கப்பட்டது"
+msgstr[1] "{count} தேர்ந்தெடுக்கப்பட்டன"
+
+#: src/window.rs:564
+msgid "{free} free of {total}"
+msgstr "{total} இல் {free} காலி"
+
+#: src/i18n.rs:329
+msgctxt "language autonym"
+msgid "English"
+msgstr "தமிழ்"

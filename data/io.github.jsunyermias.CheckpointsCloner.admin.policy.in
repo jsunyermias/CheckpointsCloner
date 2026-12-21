@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<policyconfig>
+  <action id="io.github.jsunyermias.CheckpointsCloner.admin">
+    <description>Open an administrator session for Checkpoints Cloner</description>
+    <description xml:lang="am">ለየፍተሻ ነጥቦች ክሎነር የአስተዳዳሪ ክፍለ ጊዜ ክፈት</description>
+    <description xml:lang="ar">فتح جلسة مدير لـناسخ نقاط التحقق</description>
+    <description xml:lang="bho">जाँच बिंदु क्लोनर खातिर व्यवस्थापक सत्र खोलीं</description>
+    <description xml:lang="bn">চেকপয়েন্ট ক্লোনার-এর জন্য প্রশাসক সেশন খুলুন</description>
+    <description xml:lang="de">Eine Administratorsitzung für Prüfpunkte-Kloner öffnen</description>
+    <description xml:lang="es">Abrir una sesión de administrador para Clonador de puntos de control</description>
+    <description xml:lang="fa">باز کردن نشست مدیر برای کلون‌ساز نقاط وارسی</description>
+    <description xml:lang="fr">Ouvrir une session administrateur pour Cloneur de points de contrôle</description>
+    <description xml:lang="gu">ચકાસણી બિંદુઓ ક્લોનર માટે સંચાલક સત્ર ખોલો</description>
+    <description xml:lang="ha">Buɗe zaman mai gudanarwa don Mai kwafin Wuraren dubawa</description>
+    <description xml:lang="hi">जाँच बिंदु क्लोनर के लिए व्यवस्थापक सत्र खोलें</description>
+    <description xml:lang="id">Buka sesi administrator untuk Pengklona Titik Pemeriksaan</description>
+    <description xml:lang="it">Apri una sessione di amministratore per Clonatore di punti di controllo</description>
+    <description xml:lang="ja">チェックポイント クローナー の管理者セッションを開く</description>
+    <description xml:lang="jv">Bukak sesi administrator kanggo Pangklon Titik Pamriksan</description>
+    <description xml:lang="kn">ಪರಿಶೀಲನಾ ಬಿಂದುಗಳ ಕ್ಲೋನರ್ ಗಾಗಿ ನಿರ್ವಾಹಕ ಅಧಿವೇಶನವನ್ನು ತೆರೆಯಿರಿ</description>
+    <description xml:lang="ko">체크포인트 복제기의 관리자 세션 열기</description>
+    <description xml:lang="mr">तपासणी बिंदू क्लोनर साठी प्रशासक सत्र उघडा</description>
+    <description xml:lang="pcm">Open administrator session for Checkpoints Cloner</description>
+    <description xml:lang="pnb">چیک پوائنٹ کلونر لئی منتظم سیشن کھولو</description>
+    <description xml:lang="pt">Abrir uma sessão de administrador para Clonador de pontos de controlo</description>
+    <description xml:lang="ru">Открыть сеанс администратора для приложения «Клонировщик контрольных точек»</description>
+    <description xml:lang="sw">Fungua kipindi cha msimamizi kwa Kinakili cha Vituo vya ukaguzi</description>
+    <description xml:lang="ta">சோதனைப் புள்ளிகள் நகலி க்கான நிர்வாகி அமர்வைத் திற</description>
+    <description xml:lang="te">తనిఖీ పాయింట్ల క్లోనర్ కోసం నిర్వాహక సెషన్‌ను తెరవండి</description>
+    <description xml:lang="th">เปิดเซสชันผู้ดูแลระบบสำหรับ ตัวโคลนจุดตรวจสอบ</description>
+    <description xml:lang="tl">Magbukas ng administrator session para sa Cloner ng mga Checkpoint</description>
+    <description xml:lang="tr">Denetim Noktaları Klonlayıcı için yönetici oturumu aç</description>
+    <description xml:lang="ur">چیک پوائنٹس کلونر کے لیے منتظم سیشن کھولیں</description>
+    <description xml:lang="vi">Mở phiên quản trị cho Trình nhân bản Điểm kiểm tra</description>
+    <description xml:lang="yo">Ṣí ìgbà alábòójútó fún Olùdàkọ Àwọn ibi àyẹ̀wò</description>
+    <description xml:lang="yue">為檢查點複製器開啟管理員工作階段</description>
+    <description xml:lang="zh">为检查点克隆器打开管理员会话</description>
+    <message>Authenticate so that Checkpoints Cloner can manage snapshot backups until you close the application.</message>
+    <message xml:lang="am">መተግበሪያውን እስኪዘጉ ድረስ የፍተሻ ነጥቦች ክሎነር የቅጽበታዊ ቅጂዎችን ምትኬዎች እንዲያስተዳድር ያረጋግጡ።</message>
+    <message xml:lang="ar">استوثق لكي يتمكن ناسخ نقاط التحقق من إدارة نسخ اللقطات حتى تغلق التطبيق.</message>
+    <message xml:lang="bho">पहचान पक्का करीं ताकि जाँच बिंदु क्लोनर ऐप बंद करे तक स्नैपशॉट के बैकअप सँभार सके।</message>
+    <message xml:lang="bn">প্রমাণীকরণ করুন যাতে অ্যাপ্লিকেশন বন্ধ না করা পর্যন্ত চেকপয়েন্ট ক্লোনার স্ন্যাপশটের ব্যাকআপ পরিচালনা করতে পারে।</message>
+    <message xml:lang="de">Legitimieren Sie sich, damit Prüfpunkte-Kloner die Sicherungen der Schnappschüsse verwalten kann, bis Sie die Anwendung schließen.</message>
+    <message xml:lang="es">Autorízate para que Clonador de puntos de control pueda gestionar las copias de las instantáneas hasta que cierres la aplicación.</message>
+    <message xml:lang="fa">احراز هویت کنید تا کلون‌ساز نقاط وارسی بتواند تا زمانی که برنامه را می‌بندید، پشتیبان‌های تصاویر لحظه‌ای را مدیریت کند.</message>
+    <message xml:lang="fr">Authentifiez-vous pour que Cloneur de points de contrôle puisse gérer les sauvegardes des instantanés jusqu’à la fermeture de l’application.</message>
+    <message xml:lang="gu">પ્રમાણિત કરો જેથી ઍપ્લિકેશન બંધ કરો ત્યાં સુધી ચકાસણી બિંદુઓ ક્લોનર સ્નૅપશૉટના બૅકઅપ સંચાલિત કરી શકે.</message>
+    <message xml:lang="ha">Tabbatar da kai domin Mai kwafin Wuraren dubawa ya iya sarrafa ajiyoyin Kwafin lokaci har sai ka rufe manhajar.</message>
+    <message xml:lang="hi">प्रमाणित करें ताकि जाँच बिंदु क्लोनर ऐप्लिकेशन बंद करने तक स्नैपशॉट के बैकअप प्रबंधित कर सके।</message>
+    <message xml:lang="id">Lakukan autentikasi agar Pengklona Titik Pemeriksaan dapat mengelola cadangan rekam jepret sampai Anda menutup aplikasi.</message>
+    <message xml:lang="it">Autenticati affinché Clonatore di punti di controllo possa gestire i backup delle istantanee finché non chiudi l’applicazione.</message>
+    <message xml:lang="ja">アプリケーションを閉じるまで チェックポイント クローナー がスナップショットのバックアップを管理できるように認証してください。</message>
+    <message xml:lang="jv">Otentikasi supaya Pangklon Titik Pamriksan bisa ngatur serep Snapshot nganti sampeyan nutup aplikasi.</message>
+    <message xml:lang="kn">ಅನ್ವಯವನ್ನು ಮುಚ್ಚುವವರೆಗೆ ಪರಿಶೀಲನಾ ಬಿಂದುಗಳ ಕ್ಲೋನರ್ ಸ್ನ್ಯಾಪ್‌ಶಾಟ್‌ಗಳ ಬ್ಯಾಕಪ್‌ಗಳನ್ನು ನಿರ್ವಹಿಸಲು ದೃಢೀಕರಿಸಿ.</message>
+    <message xml:lang="ko">애플리케이션을 닫을 때까지 체크포인트 복제기이(가) 스냅샷 백업을 관리할 수 있도록 인증하세요.</message>
+    <message xml:lang="mr">प्रमाणीकरण करा जेणेकरून अनुप्रयोग बंद करेपर्यंत तपासणी बिंदू क्लोनर स्नॅपशॉटचे बॅकअप व्यवस्थापित करू शकेल.</message>
+    <message xml:lang="pcm">Confirm say na you so dat Checkpoints Cloner fit manage di Snapshot backups until you close di app.</message>
+    <message xml:lang="pnb">تصدیق کرو تاں جو چیک پوائنٹ کلونر سنیپ شاٹ دے بیک اپ سنبھال سکے جد تک تسیں ایپ بند نہ کرو۔</message>
+    <message xml:lang="pt">Autentique-se para que o Clonador de pontos de controlo possa gerir as cópias dos instantâneos até fechar a aplicação.</message>
+    <message xml:lang="ru">Пройдите проверку подлинности, чтобы «Клонировщик контрольных точек» могла управлять копиями снимков, пока вы не закроете приложение.</message>
+    <message xml:lang="sw">Thibitisha ili Kinakili cha Vituo vya ukaguzi iweze kusimamia hifadhi za Nakala za muda maalumu hadi utakapofunga programu.</message>
+    <message xml:lang="ta">பயன்பாட்டை மூடும் வரை சோதனைப் புள்ளிகள் நகலி நிலைநகல்களின் காப்புநகல்களை நிர்வகிக்க அங்கீகரியுங்கள்.</message>
+    <message xml:lang="te">అనువర్తనాన్ని మూసే వరకు తనిఖీ పాయింట్ల క్లోనర్ స్నాప్‌షాట్‌ల బ్యాకప్‌లను నిర్వహించగలిగేలా ధృవీకరించండి.</message>
+    <message xml:lang="th">ยืนยันตัวตนเพื่อให้ ตัวโคลนจุดตรวจสอบ จัดการข้อมูลสำรองของสแนปช็อตได้จนกว่าคุณจะปิดแอปพลิเคชัน</message>
+    <message xml:lang="tl">Mag-authenticate para mapamahalaan ng Cloner ng mga Checkpoint ang mga backup ng snapshot hanggang isara mo ang application.</message>
+    <message xml:lang="tr">Uygulamayı kapatana dek Denetim Noktaları Klonlayıcı uygulamasının anlık görüntü yedeklerini yönetebilmesi için kimlik doğrulayın.</message>
+    <message xml:lang="ur">تصدیق کریں تاکہ چیک پوائنٹس کلونر اسنیپ شاٹس کے بیک اپ کا انتظام کر سکے جب تک آپ ایپلیکیشن بند نہ کریں۔</message>
+    <message xml:lang="vi">Hãy xác thực để Trình nhân bản Điểm kiểm tra có thể quản lý bản sao lưu của các bản chụp nhanh cho đến khi bạn đóng ứng dụng.</message>
+    <message xml:lang="yo">Fi ìdánimọ̀ rẹ hàn kí Olùdàkọ Àwọn ibi àyẹ̀wò lè ṣàkóso àwọn ẹ̀dà ìpamọ́ Àwọn ẹ̀dà ìṣẹ́jú kan títí tí o fi pa ohun èlò náà.</message>
+    <message xml:lang="yue">請驗證身份，等 檢查點複製器 可以喺你關閉應用程式之前管理快照備份。</message>
+    <message xml:lang="zh">请进行身份验证，以便 检查点克隆器 在您关闭应用程序之前管理快照备份。</message>
+    <defaults>
+      <allow_any>no</allow_any>
+      <allow_inactive>no</allow_inactive>
+      <allow_active>auth_admin</allow_active>
+    </defaults>
+    <annotate key="org.freedesktop.policykit.exec.path">@LIBEXECDIR@/checkpoints-cloner-admin</annotate>
+  </action>
+</policyconfig>

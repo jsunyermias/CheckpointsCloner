@@ -1,0 +1,611 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: snbk-gtk 0.1.0\n"
+"Language: zh\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+#: src/window.rs:214
+msgid "About Checkpoints Cloner"
+msgstr "关于检查点克隆器"
+
+#: src/model.rs:258
+msgid "Access denied. Check the permissions."
+msgstr "访问被拒绝。请检查权限。"
+
+#: src/window.rs:773
+msgid "Actions"
+msgstr "操作"
+
+#: src/window.rs:93
+msgid "All"
+msgstr "全部"
+
+#: src/window.rs:212
+msgid "Appearance"
+msgstr "外观"
+
+#: src/client.rs:63
+msgid "Authentication cancelled"
+msgstr "已取消身份验证"
+
+#: src/editor.rs:170 src/panels.rs:14 src/window.rs:656
+msgid "Automatic backups"
+msgstr "自动备份"
+
+#: src/window.rs:396
+msgid "Automatic backups do not run: the snbk timer is off"
+msgstr "自动备份未运行：snbk 定时器已关闭"
+
+#: src/window.rs:429
+msgid "Automatic only"
+msgstr "仅自动"
+
+#: src/model.rs:74
+msgid "Back up now"
+msgstr "立即备份"
+
+#: src/window.rs:819
+msgid "Backups marked for deletion no longer exist at the source. Deleting them is permanent."
+msgstr "标记为删除的备份已不在源中。删除无法撤销。"
+
+#: src/panels.rs:217
+msgid "Backups of Snapper snapshots with snbk"
+msgstr "使用 snbk 备份 Snapper 快照"
+
+#: src/model.rs:285
+msgid "Backups up to date"
+msgstr "备份已是最新"
+
+#: src/editor.rs:27 src/editor.rs:93 src/panels.rs:192 src/window.rs:826 src/window.rs:947
+msgid "Cancel"
+msgstr "取消"
+
+#: src/window.rs:628
+msgid "Cannot read the destination"
+msgstr "无法读取目标"
+
+#: src/model.rs:296
+msgid "Cannot transfer"
+msgstr "无法传输"
+
+#: src/model.rs:281
+msgid "Check the incomplete backups"
+msgstr "请检查不完整的备份"
+
+#: src/main.rs:15
+msgid "Checkpoints Cloner"
+msgstr "检查点克隆器"
+
+#: src/model.rs:235
+msgid "Choose a destination other than the one already in use."
+msgstr "请选择与已在使用的目标不同的目标。"
+
+#: src/model.rs:240
+msgid "Choose a destination other than the source and its .snapshots."
+msgstr "请选择与源及其 .snapshots 不同的目标。"
+
+#: src/editor.rs:199
+msgid "Choose a source."
+msgstr "请选择源。"
+
+#: src/model.rs:75
+msgid "Clean destination"
+msgstr "清理目标"
+
+#: src/panels.rs:205 src/panels.rs:27 src/window.rs:307 src/window.rs:926
+msgid "Close"
+msgstr "关闭"
+
+#: src/panels.rs:95 src/window.rs:679
+msgid "Completed"
+msgstr "已完成"
+
+#: src/window.rs:851
+msgid "Copy to the destination"
+msgstr "复制到目标"
+
+#: src/window.rs:903
+msgid "Copying"
+msgstr "正在复制"
+
+#: src/client.rs:65
+msgid "Could not authorize the session."
+msgstr "无法授权会话。"
+
+#: src/panels.rs:78
+msgid "Could not read the journal"
+msgstr "无法读取日志"
+
+#: src/model.rs:254
+msgid "Could not resolve the server name."
+msgstr "无法解析服务器名称。"
+
+#: src/appearance.rs:39
+msgid "Could not save appearance"
+msgstr "无法保存外观设置"
+
+#: src/i18n.rs:312
+msgid "Could not save language: {error}"
+msgstr "无法保存语言设置：{error}"
+
+#: src/appearance.rs:18
+msgid "Dark"
+msgstr "深色"
+
+#: src/model.rs:116
+msgid "Delete backup"
+msgstr "删除备份"
+
+#: src/window.rs:851
+msgid "Delete from the destination"
+msgstr "从目标删除"
+
+#: src/window.rs:903
+msgid "Deleting"
+msgstr "正在删除"
+
+#: src/window.rs:605
+msgid "Deselect"
+msgstr "取消选择"
+
+#: src/window.rs:767
+msgid "Duplicate"
+msgstr "复制"
+
+#: src/editor.rs:86
+msgid "Duplicate backup configuration"
+msgstr "复制备份点"
+
+#: src/window.rs:765
+msgid "Edit"
+msgstr "编辑"
+
+#: src/editor.rs:85
+msgid "Edit backup configuration"
+msgstr "编辑备份点"
+
+#: src/model.rs:239
+msgid "Enter a valid absolute path."
+msgstr "请输入有效的绝对路径。"
+
+#: src/window.rs:636
+msgid "Error details"
+msgstr "错误详情"
+
+#: src/editor.rs:26
+msgid "Existing backups will be kept."
+msgstr "现有备份将保留。"
+
+#: src/panels.rs:95 src/window.rs:679
+msgid "Failed"
+msgstr "失败"
+
+#: src/window.rs:881
+msgid "Finishing the current operation…"
+msgstr "正在完成当前操作…"
+
+#: src/editor.rs:146 src/editor.rs:147
+msgid "Folder"
+msgstr "文件夹"
+
+#: src/appearance.rs:16
+msgid "Follow system"
+msgstr "跟随系统"
+
+#: src/window.rs:567
+msgid "Free space unknown"
+msgstr "可用空间未知"
+
+#: src/window.rs:943
+msgid "If it is not the latest backup, synchronize the snapshot numbers afterwards from the main menu."
+msgstr "如果这不是最新的备份，请随后在主菜单中同步快照编号。"
+
+#: src/window.rs:245
+msgid "Install the permissions helper with ./preview.sh --install-permissions."
+msgstr "请使用 ./preview.sh --install-permissions 安装权限助手。"
+
+#: src/model.rs:236
+msgid "Invalid SSH server."
+msgstr "无效的 SSH 服务器。"
+
+#: src/model.rs:238
+msgid "Invalid SSH user."
+msgstr "无效的 SSH 用户。"
+
+#: src/model.rs:300
+msgid "Invalid backup"
+msgstr "不完整的备份"
+
+#: src/editor.rs:212
+msgid "Invalid port."
+msgstr "无效的端口。"
+
+#: src/window.rs:213
+msgid "Language"
+msgstr "语言"
+
+#: src/i18n.rs:309
+msgid "Language saved. Restart the application to apply it."
+msgstr "已保存语言设置。重启应用后生效。"
+
+#: src/window.rs:681
+msgid "Last backup this session"
+msgstr "本次会话的最后一次备份"
+
+#: src/panels.rs:52
+msgid "Latest 200 available messages. Some backups may be missing."
+msgstr "最近 200 条可用消息。部分备份可能未列出。"
+
+#: src/appearance.rs:17
+msgid "Light"
+msgstr "浅色"
+
+#: src/editor.rs:141 src/window.rs:93
+msgid "Local"
+msgstr "本地"
+
+#: src/window.rs:230
+msgid "Main menu"
+msgstr "主菜单"
+
+#: src/window.rs:251
+msgid "Manage local and remote backups of your Snapper snapshots."
+msgstr "管理 Snapper 快照的本地和远程备份。"
+
+#: src/model.rs:301
+msgid "Metadata pending"
+msgstr "元数据待定"
+
+#: src/editor.rs:122
+msgid "Mount point"
+msgstr "挂载点"
+
+#: src/editor.rs:116
+msgid "Name"
+msgstr "名称"
+
+#: src/editor.rs:87 src/window.rs:380
+msgid "New backup configuration"
+msgstr "新建备份点"
+
+#: src/window.rs:408
+msgid "No backup configurations"
+msgstr "没有备份点"
+
+#: src/window.rs:508
+msgid "No matches"
+msgstr "没有匹配项"
+
+#: src/panels.rs:108
+msgid "No operations this session"
+msgstr "本次会话没有操作"
+
+#: src/model.rs:250
+msgid "No route to the server. Check the network and the destination address."
+msgstr "无法到达服务器。请检查网络和目标地址。"
+
+#: src/model.rs:277
+msgid "No snapshots"
+msgstr "没有快照"
+
+#: src/model.rs:283
+msgid "No snapshots to back up"
+msgstr "没有要备份的快照"
+
+#: src/panels.rs:45
+msgid "No snbk entries"
+msgstr "没有 snbk 记录"
+
+#: src/client.rs:64
+msgid "Not authorized"
+msgstr "没有授权"
+
+#: src/panels.rs:157
+msgid "Not installed."
+msgstr "未安装。"
+
+#: src/window.rs:813
+msgid "Nothing to do."
+msgstr "无需执行任何操作。"
+
+#: src/window.rs:938
+msgid "Only the backup at the destination will be deleted."
+msgstr "只会删除目标中的备份。"
+
+#: src/window.rs:966
+msgid "Operation completed"
+msgstr "操作已完成"
+
+#: src/window.rs:306
+msgid "Operation failed"
+msgstr "Operation failed"
+
+#: src/panels.rs:88 src/window.rs:207
+msgid "Operation history"
+msgstr "操作历史"
+
+#: src/window.rs:897
+msgid "Operations completed: {done} of {total}"
+msgstr "已完成的操作：{done}/{total}"
+
+#: src/model.rs:302
+msgid "Pending"
+msgstr "待定"
+
+#: src/editor.rs:150
+msgid "Port"
+msgstr "端口"
+
+#: src/editor.rs:168
+msgid "Preferences"
+msgstr "首选项"
+
+#: src/window.rs:409
+msgid "Press + to create your first backup configuration."
+msgstr "按 + 创建第一个备份点。"
+
+#: src/model.rs:308
+msgid "Read-only"
+msgstr "只读"
+
+#: src/window.rs:574
+msgid "Reading snapshots…"
+msgstr "正在读取快照…"
+
+#: src/window.rs:382
+msgid "Refresh"
+msgstr "刷新"
+
+#: src/window.rs:282
+msgid "Refreshing…"
+msgstr "正在刷新…"
+
+#: src/editor.rs:148
+msgid "Remote folder"
+msgstr "远程文件夹"
+
+#: src/editor.rs:28
+msgid "Remove"
+msgstr "移除"
+
+#: src/window.rs:769
+msgid "Remove backup configuration"
+msgstr "移除备份点"
+
+#: src/editor.rs:25
+msgid "Remove the backup configuration?"
+msgstr "要移除备份点吗？"
+
+#: src/editor.rs:171
+msgid "Requires an active snbk timer. It also deletes obsolete backups."
+msgstr "需要启用 snbk 定时器。它还会删除过时的备份。"
+
+#: src/model.rs:115
+msgid "Restore"
+msgstr "恢复"
+
+#: src/window.rs:638
+msgid "Retry"
+msgstr "重试"
+
+#: src/editor.rs:153 src/editor.rs:154
+msgid "SSH key path"
+msgstr "SSH 密钥路径"
+
+#: src/editor.rs:99
+msgid "Save"
+msgstr "保存"
+
+#: src/model.rs:260
+msgid "See the details for the error message."
+msgstr "请查看详情了解错误消息。"
+
+#: src/window.rs:603
+msgid "Select all"
+msgstr "全选"
+
+#: src/window.rs:528
+msgid "Select {name}"
+msgstr "选择 {name}"
+
+#: src/editor.rs:175
+msgid "Send compressed data"
+msgstr "发送压缩数据"
+
+#: src/window.rs:660
+msgid "Send compressed data when supported by both systems"
+msgstr "双方系统均支持时发送压缩数据"
+
+#: src/editor.rs:149
+msgid "Server"
+msgstr "服务器"
+
+#: src/panels.rs:143 src/window.rs:209
+msgid "Services"
+msgstr "服务"
+
+#: src/client.rs:48 src/client.rs:62
+msgid "Session closed. Unlock again."
+msgstr "会话已关闭。请重新解锁。"
+
+#: src/editor.rs:120
+msgid "Snapper configuration"
+msgstr "Snapper 配置"
+
+#: src/window.rs:925
+msgid "Snapshot #{number} failed"
+msgstr "快照 #{number} 失败"
+
+#: src/panels.rs:204
+msgid "Snapshot numbers synchronized"
+msgstr "快照编号已同步"
+
+#: src/window.rs:691
+msgid "Snapshots"
+msgstr "快照"
+
+#: src/editor.rs:110 src/window.rs:552
+msgid "Source"
+msgstr "源"
+
+#: src/model.rs:310
+msgid "Source missing"
+msgstr "源缺失"
+
+#: src/window.rs:873
+msgid "Stop after this operation"
+msgstr "完成此操作后停止"
+
+#: src/model.rs:76 src/panels.rs:193
+msgid "Synchronize"
+msgstr "同步"
+
+#: src/panels.rs:16
+msgid "Synchronize numbers at boot"
+msgstr "启动时同步编号"
+
+#: src/panels.rs:190
+msgid "Synchronize snapshot numbers?"
+msgstr "要同步快照编号吗？"
+
+#: src/window.rs:208
+msgid "Synchronize snapshot numbers…"
+msgstr "同步快照编号…"
+
+#: src/panels.rs:120
+msgid "System journal"
+msgstr "系统日志"
+
+#: src/i18n.rs:322
+msgid "System language"
+msgstr "系统语言"
+
+#: src/editor.rs:140 src/window.rs:552
+msgid "Target"
+msgstr "目标"
+
+#: src/model.rs:293
+msgid "Target only"
+msgstr "仅在目标中"
+
+#: src/window.rs:673
+msgid "Target only: {count}"
+msgstr "仅在目标中：{count}"
+
+#: src/model.rs:234
+msgid "That name already exists."
+msgstr "该名称已存在。"
+
+#: src/model.rs:237
+msgid "The port must be between 1 and 65535."
+msgstr "端口必须介于 1 和 65535 之间。"
+
+#: src/model.rs:256
+msgid "The server did not respond in time."
+msgstr "服务器未及时响应。"
+
+#: src/model.rs:252
+msgid "The server refused the connection. Check the SSH port."
+msgstr "服务器拒绝了连接。请检查 SSH 端口。"
+
+#: src/panels.rs:46
+msgid "The system has no retained messages from snbk or its service."
+msgstr "系统中没有保留 snbk 或其服务的消息。"
+
+#: src/editor.rs:79
+msgid "There are no Snapper configurations on Btrfs."
+msgstr "Btrfs 上没有 Snapper 配置。"
+
+#: src/panels.rs:119
+msgid "This session"
+msgstr "本次会话"
+
+#: src/model.rs:114
+msgid "Transfer"
+msgstr "传输"
+
+#: src/window.rs:397
+msgid "Turn on"
+msgstr "开启"
+
+#: src/editor.rs:141
+msgid "Type"
+msgstr "类型"
+
+#: src/window.rs:247
+msgid "Unlock"
+msgstr "解锁"
+
+#: src/panels.rs:73 src/window.rs:806
+msgid "Update the permissions helper and restart the application."
+msgstr "请更新权限助手并重新启动应用程序。"
+
+#: src/model.rs:233
+msgid "Use letters, numbers, hyphens or dots in the name."
+msgstr "名称中请使用字母、数字、连字符或点。"
+
+#: src/editor.rs:152
+msgid "User"
+msgstr "用户"
+
+#: src/model.rs:299
+msgid "Valid backup"
+msgstr "有效的备份"
+
+#: src/panels.rs:181 src/window.rs:166 src/window.rs:269
+msgid "Wait for the current operation to finish."
+msgstr "请等待当前操作完成。"
+
+#: src/editor.rs:176
+msgid "When supported by both systems"
+msgstr "双方系统均支持时"
+
+#: src/model.rs:309
+msgid "Writable"
+msgstr "可写"
+
+#: src/window.rs:941
+msgid "You may need to restart snapperd to see the snapshot."
+msgstr "可能需要重新启动 snapperd 才能看到快照。"
+
+#: src/panels.rs:15
+msgid "snapper-backup.timer runs the backups of the configurations marked as automatic."
+msgstr "snapper-backup.timer 运行标记为自动的备份点的备份。"
+
+#: src/panels.rs:191
+msgid "snapper-sync creates in each source an empty folder with the highest number its backups have, so snapper does not reuse numbers already backed up after a restore."
+msgstr "snapper-sync 在每个源中创建一个以其备份最大编号命名的空文件夹，这样恢复后 snapper 不会再次使用已备份的编号。"
+
+#: src/panels.rs:17
+msgid "snapper-sync.service runs snapper-sync at system start, before snapper creates snapshots. Requires snapper 0.13.1 or later."
+msgstr "snapper-sync.service 在系统启动时、snapper 创建快照之前运行 snapper-sync。需要 snapper 0.13.1 或更高版本。"
+
+#: src/window.rs:243
+msgid "snbk is missing. Real backups require snapper-backup, available on Fedora 44 and later."
+msgstr "缺少 snbk。实际备份需要 snapper-backup，Fedora 44 及更高版本提供。"
+
+#: src/panels.rs:148
+msgid "systemd units shipped with snapper-backup. They apply to the whole system."
+msgstr "snapper-backup 自带的 systemd 单元。它们作用于整个系统。"
+
+#: src/model.rs:279
+msgid "{count} backup pending"
+msgid_plural "{count} backups pending"
+msgstr[0] "{count} 个备份待完成"
+
+#: src/window.rs:600
+msgid "{count} selected"
+msgid_plural "{count} selected"
+msgstr[0] "已选择 {count} 个"
+
+#: src/window.rs:564
+msgid "{free} free of {total}"
+msgstr "可用 {free}，共 {total}"
+
+#: src/i18n.rs:329
+msgctxt "language autonym"
+msgid "English"
+msgstr "中文（普通话）"

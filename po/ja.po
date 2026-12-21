@@ -1,0 +1,611 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: snbk-gtk 0.1.0\n"
+"Language: ja\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+#: src/window.rs:214
+msgid "About Checkpoints Cloner"
+msgstr "チェックポイント クローナーについて"
+
+#: src/model.rs:258
+msgid "Access denied. Check the permissions."
+msgstr "アクセスが拒否されました。権限を確認してください。"
+
+#: src/window.rs:773
+msgid "Actions"
+msgstr "操作"
+
+#: src/window.rs:93
+msgid "All"
+msgstr "すべて"
+
+#: src/window.rs:212
+msgid "Appearance"
+msgstr "外観"
+
+#: src/client.rs:63
+msgid "Authentication cancelled"
+msgstr "認証がキャンセルされました"
+
+#: src/editor.rs:170 src/panels.rs:14 src/window.rs:656
+msgid "Automatic backups"
+msgstr "自動バックアップ"
+
+#: src/window.rs:396
+msgid "Automatic backups do not run: the snbk timer is off"
+msgstr "自動バックアップが実行されません: snbk のタイマーがオフです"
+
+#: src/window.rs:429
+msgid "Automatic only"
+msgstr "自動のみ"
+
+#: src/model.rs:74
+msgid "Back up now"
+msgstr "今すぐバックアップ"
+
+#: src/window.rs:819
+msgid "Backups marked for deletion no longer exist at the source. Deleting them is permanent."
+msgstr "削除対象のバックアップは、もう元の場所に存在しません。削除は取り消せません。"
+
+#: src/panels.rs:217
+msgid "Backups of Snapper snapshots with snbk"
+msgstr "snbk による Snapper スナップショットのバックアップ"
+
+#: src/model.rs:285
+msgid "Backups up to date"
+msgstr "バックアップは最新です"
+
+#: src/editor.rs:27 src/editor.rs:93 src/panels.rs:192 src/window.rs:826 src/window.rs:947
+msgid "Cancel"
+msgstr "キャンセル"
+
+#: src/window.rs:628
+msgid "Cannot read the destination"
+msgstr "バックアップ先を読み取れません"
+
+#: src/model.rs:296
+msgid "Cannot transfer"
+msgstr "転送できません"
+
+#: src/model.rs:281
+msgid "Check the incomplete backups"
+msgstr "不完全なバックアップを確認してください"
+
+#: src/main.rs:15
+msgid "Checkpoints Cloner"
+msgstr "チェックポイント クローナー"
+
+#: src/model.rs:235
+msgid "Choose a destination other than the one already in use."
+msgstr "すでに使われているバックアップ先とは別の場所を選んでください。"
+
+#: src/model.rs:240
+msgid "Choose a destination other than the source and its .snapshots."
+msgstr "元の場所とその .snapshots 以外のバックアップ先を選んでください。"
+
+#: src/editor.rs:199
+msgid "Choose a source."
+msgstr "元の場所を選んでください。"
+
+#: src/model.rs:75
+msgid "Clean destination"
+msgstr "バックアップ先を整理"
+
+#: src/panels.rs:205 src/panels.rs:27 src/window.rs:307 src/window.rs:926
+msgid "Close"
+msgstr "閉じる"
+
+#: src/panels.rs:95 src/window.rs:679
+msgid "Completed"
+msgstr "完了"
+
+#: src/window.rs:851
+msgid "Copy to the destination"
+msgstr "バックアップ先へコピー"
+
+#: src/window.rs:903
+msgid "Copying"
+msgstr "コピー中"
+
+#: src/client.rs:65
+msgid "Could not authorize the session."
+msgstr "セッションを認可できませんでした。"
+
+#: src/panels.rs:78
+msgid "Could not read the journal"
+msgstr "ジャーナルを読み取れませんでした"
+
+#: src/model.rs:254
+msgid "Could not resolve the server name."
+msgstr "サーバー名を解決できませんでした。"
+
+#: src/appearance.rs:39
+msgid "Could not save appearance"
+msgstr "外観を保存できませんでした"
+
+#: src/i18n.rs:312
+msgid "Could not save language: {error}"
+msgstr "言語を保存できませんでした: {error}"
+
+#: src/appearance.rs:18
+msgid "Dark"
+msgstr "ダーク"
+
+#: src/model.rs:116
+msgid "Delete backup"
+msgstr "バックアップを削除"
+
+#: src/window.rs:851
+msgid "Delete from the destination"
+msgstr "バックアップ先から削除"
+
+#: src/window.rs:903
+msgid "Deleting"
+msgstr "削除中"
+
+#: src/window.rs:605
+msgid "Deselect"
+msgstr "選択を解除"
+
+#: src/window.rs:767
+msgid "Duplicate"
+msgstr "複製"
+
+#: src/editor.rs:86
+msgid "Duplicate backup configuration"
+msgstr "バックアップポイントを複製"
+
+#: src/window.rs:765
+msgid "Edit"
+msgstr "編集"
+
+#: src/editor.rs:85
+msgid "Edit backup configuration"
+msgstr "バックアップポイントを編集"
+
+#: src/model.rs:239
+msgid "Enter a valid absolute path."
+msgstr "有効な絶対パスを入力してください。"
+
+#: src/window.rs:636
+msgid "Error details"
+msgstr "エラーの詳細"
+
+#: src/editor.rs:26
+msgid "Existing backups will be kept."
+msgstr "既存のバックアップは残ります。"
+
+#: src/panels.rs:95 src/window.rs:679
+msgid "Failed"
+msgstr "失敗"
+
+#: src/window.rs:881
+msgid "Finishing the current operation…"
+msgstr "現在の操作を終了しています…"
+
+#: src/editor.rs:146 src/editor.rs:147
+msgid "Folder"
+msgstr "フォルダー"
+
+#: src/appearance.rs:16
+msgid "Follow system"
+msgstr "システムに従う"
+
+#: src/window.rs:567
+msgid "Free space unknown"
+msgstr "空き容量は不明です"
+
+#: src/window.rs:943
+msgid "If it is not the latest backup, synchronize the snapshot numbers afterwards from the main menu."
+msgstr "最新のバックアップでない場合は、あとでメインメニューからスナップショット番号を同期してください。"
+
+#: src/window.rs:245
+msgid "Install the permissions helper with ./preview.sh --install-permissions."
+msgstr "./preview.sh --install-permissions で権限ヘルパーをインストールしてください。"
+
+#: src/model.rs:236
+msgid "Invalid SSH server."
+msgstr "SSH サーバーが無効です。"
+
+#: src/model.rs:238
+msgid "Invalid SSH user."
+msgstr "SSH ユーザーが無効です。"
+
+#: src/model.rs:300
+msgid "Invalid backup"
+msgstr "不完全なバックアップ"
+
+#: src/editor.rs:212
+msgid "Invalid port."
+msgstr "ポートが無効です。"
+
+#: src/window.rs:213
+msgid "Language"
+msgstr "言語"
+
+#: src/i18n.rs:309
+msgid "Language saved. Restart the application to apply it."
+msgstr "言語を保存しました。アプリを再起動すると適用されます。"
+
+#: src/window.rs:681
+msgid "Last backup this session"
+msgstr "このセッションの最後のバックアップ"
+
+#: src/panels.rs:52
+msgid "Latest 200 available messages. Some backups may be missing."
+msgstr "利用できる最新 200 件のメッセージです。一部のバックアップは含まれない場合があります。"
+
+#: src/appearance.rs:17
+msgid "Light"
+msgstr "ライト"
+
+#: src/editor.rs:141 src/window.rs:93
+msgid "Local"
+msgstr "ローカル"
+
+#: src/window.rs:230
+msgid "Main menu"
+msgstr "メインメニュー"
+
+#: src/window.rs:251
+msgid "Manage local and remote backups of your Snapper snapshots."
+msgstr "Snapper スナップショットのローカルとリモートのバックアップを管理します。"
+
+#: src/model.rs:301
+msgid "Metadata pending"
+msgstr "メタデータ保留中"
+
+#: src/editor.rs:122
+msgid "Mount point"
+msgstr "マウントポイント"
+
+#: src/editor.rs:116
+msgid "Name"
+msgstr "名前"
+
+#: src/editor.rs:87 src/window.rs:380
+msgid "New backup configuration"
+msgstr "新しいバックアップポイント"
+
+#: src/window.rs:408
+msgid "No backup configurations"
+msgstr "バックアップポイントがありません"
+
+#: src/window.rs:508
+msgid "No matches"
+msgstr "一致するものがありません"
+
+#: src/panels.rs:108
+msgid "No operations this session"
+msgstr "このセッションの操作はありません"
+
+#: src/model.rs:250
+msgid "No route to the server. Check the network and the destination address."
+msgstr "サーバーへの経路がありません。ネットワークとバックアップ先のアドレスを確認してください。"
+
+#: src/model.rs:277
+msgid "No snapshots"
+msgstr "スナップショットがありません"
+
+#: src/model.rs:283
+msgid "No snapshots to back up"
+msgstr "バックアップするスナップショットがありません"
+
+#: src/panels.rs:45
+msgid "No snbk entries"
+msgstr "snbk の記録がありません"
+
+#: src/client.rs:64
+msgid "Not authorized"
+msgstr "権限がありません"
+
+#: src/panels.rs:157
+msgid "Not installed."
+msgstr "インストールされていません。"
+
+#: src/window.rs:813
+msgid "Nothing to do."
+msgstr "行うことはありません。"
+
+#: src/window.rs:938
+msgid "Only the backup at the destination will be deleted."
+msgstr "バックアップ先のバックアップだけが削除されます。"
+
+#: src/window.rs:966
+msgid "Operation completed"
+msgstr "操作が完了しました"
+
+#: src/window.rs:306
+msgid "Operation failed"
+msgstr "Operation failed"
+
+#: src/panels.rs:88 src/window.rs:207
+msgid "Operation history"
+msgstr "操作履歴"
+
+#: src/window.rs:897
+msgid "Operations completed: {done} of {total}"
+msgstr "完了した操作: {total} 件中 {done} 件"
+
+#: src/model.rs:302
+msgid "Pending"
+msgstr "保留中"
+
+#: src/editor.rs:150
+msgid "Port"
+msgstr "ポート"
+
+#: src/editor.rs:168
+msgid "Preferences"
+msgstr "設定"
+
+#: src/window.rs:409
+msgid "Press + to create your first backup configuration."
+msgstr "+ を押して最初のバックアップポイントを作成します。"
+
+#: src/model.rs:308
+msgid "Read-only"
+msgstr "読み取り専用"
+
+#: src/window.rs:574
+msgid "Reading snapshots…"
+msgstr "スナップショットを読み込んでいます…"
+
+#: src/window.rs:382
+msgid "Refresh"
+msgstr "更新"
+
+#: src/window.rs:282
+msgid "Refreshing…"
+msgstr "更新しています…"
+
+#: src/editor.rs:148
+msgid "Remote folder"
+msgstr "リモートフォルダー"
+
+#: src/editor.rs:28
+msgid "Remove"
+msgstr "削除"
+
+#: src/window.rs:769
+msgid "Remove backup configuration"
+msgstr "バックアップポイントを削除"
+
+#: src/editor.rs:25
+msgid "Remove the backup configuration?"
+msgstr "バックアップポイントを削除しますか?"
+
+#: src/editor.rs:171
+msgid "Requires an active snbk timer. It also deletes obsolete backups."
+msgstr "snbk のタイマーが有効である必要があります。古いバックアップも削除します。"
+
+#: src/model.rs:115
+msgid "Restore"
+msgstr "復元"
+
+#: src/window.rs:638
+msgid "Retry"
+msgstr "再試行"
+
+#: src/editor.rs:153 src/editor.rs:154
+msgid "SSH key path"
+msgstr "SSH 鍵のパス"
+
+#: src/editor.rs:99
+msgid "Save"
+msgstr "保存"
+
+#: src/model.rs:260
+msgid "See the details for the error message."
+msgstr "エラーメッセージは詳細を確認してください。"
+
+#: src/window.rs:603
+msgid "Select all"
+msgstr "すべて選択"
+
+#: src/window.rs:528
+msgid "Select {name}"
+msgstr "{name} を選択"
+
+#: src/editor.rs:175
+msgid "Send compressed data"
+msgstr "圧縮データを送信"
+
+#: src/window.rs:660
+msgid "Send compressed data when supported by both systems"
+msgstr "両方のシステムが対応していれば圧縮データを送信"
+
+#: src/editor.rs:149
+msgid "Server"
+msgstr "サーバー"
+
+#: src/panels.rs:143 src/window.rs:209
+msgid "Services"
+msgstr "サービス"
+
+#: src/client.rs:48 src/client.rs:62
+msgid "Session closed. Unlock again."
+msgstr "セッションが閉じました。もう一度ロックを解除してください。"
+
+#: src/editor.rs:120
+msgid "Snapper configuration"
+msgstr "Snapper の設定"
+
+#: src/window.rs:925
+msgid "Snapshot #{number} failed"
+msgstr "スナップショット #{number} が失敗しました"
+
+#: src/panels.rs:204
+msgid "Snapshot numbers synchronized"
+msgstr "スナップショット番号を同期しました"
+
+#: src/window.rs:691
+msgid "Snapshots"
+msgstr "スナップショット"
+
+#: src/editor.rs:110 src/window.rs:552
+msgid "Source"
+msgstr "元の場所"
+
+#: src/model.rs:310
+msgid "Source missing"
+msgstr "元の場所なし"
+
+#: src/window.rs:873
+msgid "Stop after this operation"
+msgstr "この操作の後で停止"
+
+#: src/model.rs:76 src/panels.rs:193
+msgid "Synchronize"
+msgstr "同期"
+
+#: src/panels.rs:16
+msgid "Synchronize numbers at boot"
+msgstr "起動時に番号を同期"
+
+#: src/panels.rs:190
+msgid "Synchronize snapshot numbers?"
+msgstr "スナップショット番号を同期しますか?"
+
+#: src/window.rs:208
+msgid "Synchronize snapshot numbers…"
+msgstr "スナップショット番号を同期…"
+
+#: src/panels.rs:120
+msgid "System journal"
+msgstr "システムジャーナル"
+
+#: src/i18n.rs:322
+msgid "System language"
+msgstr "システムの言語"
+
+#: src/editor.rs:140 src/window.rs:552
+msgid "Target"
+msgstr "バックアップ先"
+
+#: src/model.rs:293
+msgid "Target only"
+msgstr "バックアップ先のみ"
+
+#: src/window.rs:673
+msgid "Target only: {count}"
+msgstr "バックアップ先のみ: {count}"
+
+#: src/model.rs:234
+msgid "That name already exists."
+msgstr "その名前はすでに存在します。"
+
+#: src/model.rs:237
+msgid "The port must be between 1 and 65535."
+msgstr "ポートは 1 から 65535 の間で指定してください。"
+
+#: src/model.rs:256
+msgid "The server did not respond in time."
+msgstr "サーバーが時間内に応答しませんでした。"
+
+#: src/model.rs:252
+msgid "The server refused the connection. Check the SSH port."
+msgstr "サーバーが接続を拒否しました。SSH ポートを確認してください。"
+
+#: src/panels.rs:46
+msgid "The system has no retained messages from snbk or its service."
+msgstr "システムには snbk やそのサービスのメッセージが残っていません。"
+
+#: src/editor.rs:79
+msgid "There are no Snapper configurations on Btrfs."
+msgstr "Btrfs 上の Snapper 設定がありません。"
+
+#: src/panels.rs:119
+msgid "This session"
+msgstr "このセッション"
+
+#: src/model.rs:114
+msgid "Transfer"
+msgstr "転送"
+
+#: src/window.rs:397
+msgid "Turn on"
+msgstr "オンにする"
+
+#: src/editor.rs:141
+msgid "Type"
+msgstr "タイプ"
+
+#: src/window.rs:247
+msgid "Unlock"
+msgstr "ロック解除"
+
+#: src/panels.rs:73 src/window.rs:806
+msgid "Update the permissions helper and restart the application."
+msgstr "権限ヘルパーを更新してアプリケーションを再起動してください。"
+
+#: src/model.rs:233
+msgid "Use letters, numbers, hyphens or dots in the name."
+msgstr "名前には英字、数字、ハイフン、ドットを使ってください。"
+
+#: src/editor.rs:152
+msgid "User"
+msgstr "ユーザー"
+
+#: src/model.rs:299
+msgid "Valid backup"
+msgstr "有効なバックアップ"
+
+#: src/panels.rs:181 src/window.rs:166 src/window.rs:269
+msgid "Wait for the current operation to finish."
+msgstr "現在の操作が終わるまでお待ちください。"
+
+#: src/editor.rs:176
+msgid "When supported by both systems"
+msgstr "両方のシステムが対応している場合"
+
+#: src/model.rs:309
+msgid "Writable"
+msgstr "書き込み可能"
+
+#: src/window.rs:941
+msgid "You may need to restart snapperd to see the snapshot."
+msgstr "スナップショットを表示するには snapperd の再起動が必要な場合があります。"
+
+#: src/panels.rs:15
+msgid "snapper-backup.timer runs the backups of the configurations marked as automatic."
+msgstr "snapper-backup.timer は、自動に設定したポイントのバックアップを実行します。"
+
+#: src/panels.rs:191
+msgid "snapper-sync creates in each source an empty folder with the highest number its backups have, so snapper does not reuse numbers already backed up after a restore."
+msgstr "snapper-sync は各元の場所に、そのバックアップの最大番号を持つ空のフォルダーを作成します。これにより、復元後に snapper がバックアップ済みの番号を再利用しません。"
+
+#: src/panels.rs:17
+msgid "snapper-sync.service runs snapper-sync at system start, before snapper creates snapshots. Requires snapper 0.13.1 or later."
+msgstr "snapper-sync.service はシステムの起動時、snapper がスナップショットを作成する前に snapper-sync を実行します。snapper 0.13.1 以降が必要です。"
+
+#: src/window.rs:243
+msgid "snbk is missing. Real backups require snapper-backup, available on Fedora 44 and later."
+msgstr "snbk がありません。実際のバックアップには snapper-backup が必要で、Fedora 44 以降で利用できます。"
+
+#: src/panels.rs:148
+msgid "systemd units shipped with snapper-backup. They apply to the whole system."
+msgstr "snapper-backup に含まれる systemd ユニットです。システム全体に適用されます。"
+
+#: src/model.rs:279
+msgid "{count} backup pending"
+msgid_plural "{count} backups pending"
+msgstr[0] "保留中のバックアップ {count} 件"
+
+#: src/window.rs:600
+msgid "{count} selected"
+msgid_plural "{count} selected"
+msgstr[0] "{count} 件を選択"
+
+#: src/window.rs:564
+msgid "{free} free of {total}"
+msgstr "空き {free} / {total}"
+
+#: src/i18n.rs:329
+msgctxt "language autonym"
+msgid "English"
+msgstr "日本語"

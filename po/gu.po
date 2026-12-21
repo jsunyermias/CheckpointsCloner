@@ -1,0 +1,613 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: snbk-gtk 0.1.0\n"
+"Language: gu\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+
+#: src/window.rs:214
+msgid "About Checkpoints Cloner"
+msgstr "ચકાસણી બિંદુઓ ક્લોનર વિશે"
+
+#: src/model.rs:258
+msgid "Access denied. Check the permissions."
+msgstr "પ્રવેશ નકાર્યો. પરવાનગીઓ તપાસો."
+
+#: src/window.rs:773
+msgid "Actions"
+msgstr "ક્રિયાઓ"
+
+#: src/window.rs:93
+msgid "All"
+msgstr "બધા"
+
+#: src/window.rs:212
+msgid "Appearance"
+msgstr "દેખાવ"
+
+#: src/client.rs:63
+msgid "Authentication cancelled"
+msgstr "પ્રમાણીકરણ રદ કર્યું"
+
+#: src/editor.rs:170 src/panels.rs:14 src/window.rs:656
+msgid "Automatic backups"
+msgstr "સ્વચાલિત બૅકઅપ"
+
+#: src/window.rs:396
+msgid "Automatic backups do not run: the snbk timer is off"
+msgstr "સ્વચાલિત બૅકઅપ ચાલતા નથી: snbk નું ટાઇમર બંધ છે"
+
+#: src/window.rs:429
+msgid "Automatic only"
+msgstr "ફક્ત સ્વચાલિત"
+
+#: src/model.rs:74
+msgid "Back up now"
+msgstr "હમણાં બૅકઅપ લો"
+
+#: src/window.rs:819
+msgid "Backups marked for deletion no longer exist at the source. Deleting them is permanent."
+msgstr "કાઢવા માટે ચિહ્નિત બૅકઅપ હવે સ્રોતમાં નથી. કાઢી નાખવું કાયમી છે."
+
+#: src/panels.rs:217
+msgid "Backups of Snapper snapshots with snbk"
+msgstr "snbk વડે Snapper સ્નૅપશૉટના બૅકઅપ"
+
+#: src/model.rs:285
+msgid "Backups up to date"
+msgstr "બૅકઅપ અદ્યતન છે"
+
+#: src/editor.rs:27 src/editor.rs:93 src/panels.rs:192 src/window.rs:826 src/window.rs:947
+msgid "Cancel"
+msgstr "રદ કરો"
+
+#: src/window.rs:628
+msgid "Cannot read the destination"
+msgstr "ગંતવ્ય વાંચી શકાતું નથી"
+
+#: src/model.rs:296
+msgid "Cannot transfer"
+msgstr "ખસેડી શકાતું નથી"
+
+#: src/model.rs:281
+msgid "Check the incomplete backups"
+msgstr "અધૂરા બૅકઅપ તપાસો"
+
+#: src/main.rs:15
+msgid "Checkpoints Cloner"
+msgstr "ચકાસણી બિંદુઓ ક્લોનર"
+
+#: src/model.rs:235
+msgid "Choose a destination other than the one already in use."
+msgstr "પહેલેથી વપરાતા ગંતવ્ય સિવાય બીજું ગંતવ્ય પસંદ કરો."
+
+#: src/model.rs:240
+msgid "Choose a destination other than the source and its .snapshots."
+msgstr "સ્રોત અને તેના .snapshots સિવાય બીજું ગંતવ્ય પસંદ કરો."
+
+#: src/editor.rs:199
+msgid "Choose a source."
+msgstr "સ્રોત પસંદ કરો."
+
+#: src/model.rs:75
+msgid "Clean destination"
+msgstr "ગંતવ્ય સાફ કરો"
+
+#: src/panels.rs:205 src/panels.rs:27 src/window.rs:307 src/window.rs:926
+msgid "Close"
+msgstr "બંધ કરો"
+
+#: src/panels.rs:95 src/window.rs:679
+msgid "Completed"
+msgstr "પૂર્ણ થયું"
+
+#: src/window.rs:851
+msgid "Copy to the destination"
+msgstr "ગંતવ્ય પર નકલ કરો"
+
+#: src/window.rs:903
+msgid "Copying"
+msgstr "નકલ થઈ રહી છે"
+
+#: src/client.rs:65
+msgid "Could not authorize the session."
+msgstr "સત્રને અધિકૃત કરી શકાયું નહીં."
+
+#: src/panels.rs:78
+msgid "Could not read the journal"
+msgstr "જર્નલ વાંચી શકાયું નહીં"
+
+#: src/model.rs:254
+msgid "Could not resolve the server name."
+msgstr "સર્વરનું નામ ઉકેલી શકાયું નહીં."
+
+#: src/appearance.rs:39
+msgid "Could not save appearance"
+msgstr "દેખાવ સાચવી શકાયો નહીં"
+
+#: src/i18n.rs:312
+msgid "Could not save language: {error}"
+msgstr "ભાષા સાચવી શકાઈ નહીં: {error}"
+
+#: src/appearance.rs:18
+msgid "Dark"
+msgstr "ઘેરું"
+
+#: src/model.rs:116
+msgid "Delete backup"
+msgstr "બૅકઅપ કાઢો"
+
+#: src/window.rs:851
+msgid "Delete from the destination"
+msgstr "ગંતવ્યમાંથી કાઢો"
+
+#: src/window.rs:903
+msgid "Deleting"
+msgstr "કાઢી રહ્યું છે"
+
+#: src/window.rs:605
+msgid "Deselect"
+msgstr "પસંદગી દૂર કરો"
+
+#: src/window.rs:767
+msgid "Duplicate"
+msgstr "નકલ બનાવો"
+
+#: src/editor.rs:86
+msgid "Duplicate backup configuration"
+msgstr "બૅકઅપ પૉઇન્ટની નકલ બનાવો"
+
+#: src/window.rs:765
+msgid "Edit"
+msgstr "ફેરફાર કરો"
+
+#: src/editor.rs:85
+msgid "Edit backup configuration"
+msgstr "બૅકઅપ પૉઇન્ટમાં ફેરફાર કરો"
+
+#: src/model.rs:239
+msgid "Enter a valid absolute path."
+msgstr "માન્ય પૂર્ણ પાથ લખો."
+
+#: src/window.rs:636
+msgid "Error details"
+msgstr "ભૂલની વિગતો"
+
+#: src/editor.rs:26
+msgid "Existing backups will be kept."
+msgstr "હાલના બૅકઅપ રાખવામાં આવશે."
+
+#: src/panels.rs:95 src/window.rs:679
+msgid "Failed"
+msgstr "નિષ્ફળ"
+
+#: src/window.rs:881
+msgid "Finishing the current operation…"
+msgstr "હાલનું કાર્ય પૂરું થઈ રહ્યું છે…"
+
+#: src/editor.rs:146 src/editor.rs:147
+msgid "Folder"
+msgstr "ફોલ્ડર"
+
+#: src/appearance.rs:16
+msgid "Follow system"
+msgstr "સિસ્ટમને અનુસરો"
+
+#: src/window.rs:567
+msgid "Free space unknown"
+msgstr "ખાલી જગ્યા અજાણ"
+
+#: src/window.rs:943
+msgid "If it is not the latest backup, synchronize the snapshot numbers afterwards from the main menu."
+msgstr "જો આ સૌથી નવો બૅકઅપ ન હોય, તો પછી મુખ્ય મેનૂમાંથી સ્નૅપશૉટ નંબર સમન્વયિત કરો."
+
+#: src/window.rs:245
+msgid "Install the permissions helper with ./preview.sh --install-permissions."
+msgstr "./preview.sh --install-permissions વડે પરવાનગી સહાયક સ્થાપિત કરો."
+
+#: src/model.rs:236
+msgid "Invalid SSH server."
+msgstr "અમાન્ય SSH સર્વર."
+
+#: src/model.rs:238
+msgid "Invalid SSH user."
+msgstr "અમાન્ય SSH વપરાશકર્તા."
+
+#: src/model.rs:300
+msgid "Invalid backup"
+msgstr "અધૂરો બૅકઅપ"
+
+#: src/editor.rs:212
+msgid "Invalid port."
+msgstr "અમાન્ય પોર્ટ."
+
+#: src/window.rs:213
+msgid "Language"
+msgstr "ભાષા"
+
+#: src/i18n.rs:309
+msgid "Language saved. Restart the application to apply it."
+msgstr "ભાષા સાચવી. લાગુ કરવા ઍપ્લિકેશન ફરી શરૂ કરો."
+
+#: src/window.rs:681
+msgid "Last backup this session"
+msgstr "આ સત્રનો છેલ્લો બૅકઅપ"
+
+#: src/panels.rs:52
+msgid "Latest 200 available messages. Some backups may be missing."
+msgstr "ઉપલબ્ધ છેલ્લા 200 સંદેશા. કેટલાક બૅકઅપ કદાચ અહીં ન હોય."
+
+#: src/appearance.rs:17
+msgid "Light"
+msgstr "આછું"
+
+#: src/editor.rs:141 src/window.rs:93
+msgid "Local"
+msgstr "સ્થાનિક"
+
+#: src/window.rs:230
+msgid "Main menu"
+msgstr "મુખ્ય મેનૂ"
+
+#: src/window.rs:251
+msgid "Manage local and remote backups of your Snapper snapshots."
+msgstr "તમારા Snapper સ્નૅપશૉટના સ્થાનિક અને દૂરસ્થ બૅકઅપ સંચાલિત કરો."
+
+#: src/model.rs:301
+msgid "Metadata pending"
+msgstr "મેટાડેટા બાકી"
+
+#: src/editor.rs:122
+msgid "Mount point"
+msgstr "માઉન્ટ પૉઇન્ટ"
+
+#: src/editor.rs:116
+msgid "Name"
+msgstr "નામ"
+
+#: src/editor.rs:87 src/window.rs:380
+msgid "New backup configuration"
+msgstr "નવો બૅકઅપ પૉઇન્ટ"
+
+#: src/window.rs:408
+msgid "No backup configurations"
+msgstr "કોઈ બૅકઅપ પૉઇન્ટ નથી"
+
+#: src/window.rs:508
+msgid "No matches"
+msgstr "કોઈ મેળ નથી"
+
+#: src/panels.rs:108
+msgid "No operations this session"
+msgstr "આ સત્રમાં કોઈ કાર્ય નથી"
+
+#: src/model.rs:250
+msgid "No route to the server. Check the network and the destination address."
+msgstr "સર્વર સુધી કોઈ માર્ગ નથી. નેટવર્ક અને ગંતવ્યનું સરનામું તપાસો."
+
+#: src/model.rs:277
+msgid "No snapshots"
+msgstr "કોઈ સ્નૅપશૉટ નથી"
+
+#: src/model.rs:283
+msgid "No snapshots to back up"
+msgstr "બૅકઅપ માટે કોઈ સ્નૅપશૉટ નથી"
+
+#: src/panels.rs:45
+msgid "No snbk entries"
+msgstr "snbk ની કોઈ નોંધ નથી"
+
+#: src/client.rs:64
+msgid "Not authorized"
+msgstr "અધિકૃત નથી"
+
+#: src/panels.rs:157
+msgid "Not installed."
+msgstr "સ્થાપિત નથી."
+
+#: src/window.rs:813
+msgid "Nothing to do."
+msgstr "કરવા જેવું કંઈ નથી."
+
+#: src/window.rs:938
+msgid "Only the backup at the destination will be deleted."
+msgstr "ફક્ત ગંતવ્ય પરનો બૅકઅપ કાઢી નખાશે."
+
+#: src/window.rs:966
+msgid "Operation completed"
+msgstr "કાર્ય પૂર્ણ થયું"
+
+#: src/window.rs:306
+msgid "Operation failed"
+msgstr "Operation failed"
+
+#: src/panels.rs:88 src/window.rs:207
+msgid "Operation history"
+msgstr "કાર્યોનો ઇતિહાસ"
+
+#: src/window.rs:897
+msgid "Operations completed: {done} of {total}"
+msgstr "પૂર્ણ થયેલાં કાર્યો: {total} માંથી {done}"
+
+#: src/model.rs:302
+msgid "Pending"
+msgstr "બાકી"
+
+#: src/editor.rs:150
+msgid "Port"
+msgstr "પોર્ટ"
+
+#: src/editor.rs:168
+msgid "Preferences"
+msgstr "પસંદગીઓ"
+
+#: src/window.rs:409
+msgid "Press + to create your first backup configuration."
+msgstr "પહેલો બૅકઅપ પૉઇન્ટ બનાવવા + દબાવો."
+
+#: src/model.rs:308
+msgid "Read-only"
+msgstr "ફક્ત વાંચી શકાય"
+
+#: src/window.rs:574
+msgid "Reading snapshots…"
+msgstr "સ્નૅપશૉટ વાંચી રહ્યું છે…"
+
+#: src/window.rs:382
+msgid "Refresh"
+msgstr "તાજું કરો"
+
+#: src/window.rs:282
+msgid "Refreshing…"
+msgstr "તાજું થઈ રહ્યું છે…"
+
+#: src/editor.rs:148
+msgid "Remote folder"
+msgstr "દૂરસ્થ ફોલ્ડર"
+
+#: src/editor.rs:28
+msgid "Remove"
+msgstr "દૂર કરો"
+
+#: src/window.rs:769
+msgid "Remove backup configuration"
+msgstr "બૅકઅપ પૉઇન્ટ દૂર કરો"
+
+#: src/editor.rs:25
+msgid "Remove the backup configuration?"
+msgstr "બૅકઅપ પૉઇન્ટ દૂર કરીએ?"
+
+#: src/editor.rs:171
+msgid "Requires an active snbk timer. It also deletes obsolete backups."
+msgstr "snbk નું સક્રિય ટાઇમર જરૂરી છે. તે જૂના બૅકઅપ પણ કાઢે છે."
+
+#: src/model.rs:115
+msgid "Restore"
+msgstr "પુનઃસ્થાપિત કરો"
+
+#: src/window.rs:638
+msgid "Retry"
+msgstr "ફરીથી પ્રયત્ન કરો"
+
+#: src/editor.rs:153 src/editor.rs:154
+msgid "SSH key path"
+msgstr "SSH કીનો પાથ"
+
+#: src/editor.rs:99
+msgid "Save"
+msgstr "સાચવો"
+
+#: src/model.rs:260
+msgid "See the details for the error message."
+msgstr "ભૂલનો સંદેશ જોવા વિગતો જુઓ."
+
+#: src/window.rs:603
+msgid "Select all"
+msgstr "બધું પસંદ કરો"
+
+#: src/window.rs:528
+msgid "Select {name}"
+msgstr "{name} પસંદ કરો"
+
+#: src/editor.rs:175
+msgid "Send compressed data"
+msgstr "સંકુચિત ડેટા મોકલો"
+
+#: src/window.rs:660
+msgid "Send compressed data when supported by both systems"
+msgstr "બંને સિસ્ટમ મંજૂરી આપે તો સંકુચિત ડેટા મોકલો"
+
+#: src/editor.rs:149
+msgid "Server"
+msgstr "સર્વર"
+
+#: src/panels.rs:143 src/window.rs:209
+msgid "Services"
+msgstr "સેવાઓ"
+
+#: src/client.rs:48 src/client.rs:62
+msgid "Session closed. Unlock again."
+msgstr "સત્ર બંધ થયું. ફરી અનલૉક કરો."
+
+#: src/editor.rs:120
+msgid "Snapper configuration"
+msgstr "Snapper રૂપરેખાંકન"
+
+#: src/window.rs:925
+msgid "Snapshot #{number} failed"
+msgstr "સ્નૅપશૉટ #{number} નિષ્ફળ"
+
+#: src/panels.rs:204
+msgid "Snapshot numbers synchronized"
+msgstr "સ્નૅપશૉટ નંબર સમન્વયિત થયા"
+
+#: src/window.rs:691
+msgid "Snapshots"
+msgstr "સ્નૅપશૉટ"
+
+#: src/editor.rs:110 src/window.rs:552
+msgid "Source"
+msgstr "સ્રોત"
+
+#: src/model.rs:310
+msgid "Source missing"
+msgstr "સ્રોત નથી"
+
+#: src/window.rs:873
+msgid "Stop after this operation"
+msgstr "આ કાર્ય પછી અટકો"
+
+#: src/model.rs:76 src/panels.rs:193
+msgid "Synchronize"
+msgstr "સમન્વયિત કરો"
+
+#: src/panels.rs:16
+msgid "Synchronize numbers at boot"
+msgstr "બૂટ વખતે નંબર સમન્વયિત કરો"
+
+#: src/panels.rs:190
+msgid "Synchronize snapshot numbers?"
+msgstr "સ્નૅપશૉટ નંબર સમન્વયિત કરીએ?"
+
+#: src/window.rs:208
+msgid "Synchronize snapshot numbers…"
+msgstr "સ્નૅપશૉટ નંબર સમન્વયિત કરો…"
+
+#: src/panels.rs:120
+msgid "System journal"
+msgstr "સિસ્ટમ જર્નલ"
+
+#: src/i18n.rs:322
+msgid "System language"
+msgstr "સિસ્ટમની ભાષા"
+
+#: src/editor.rs:140 src/window.rs:552
+msgid "Target"
+msgstr "ગંતવ્ય"
+
+#: src/model.rs:293
+msgid "Target only"
+msgstr "ફક્ત ગંતવ્ય પર"
+
+#: src/window.rs:673
+msgid "Target only: {count}"
+msgstr "ફક્ત ગંતવ્ય પર: {count}"
+
+#: src/model.rs:234
+msgid "That name already exists."
+msgstr "આ નામ પહેલેથી છે."
+
+#: src/model.rs:237
+msgid "The port must be between 1 and 65535."
+msgstr "પોર્ટ 1 અને 65535 વચ્ચે હોવો જોઈએ."
+
+#: src/model.rs:256
+msgid "The server did not respond in time."
+msgstr "સર્વરે સમયસર જવાબ ન આપ્યો."
+
+#: src/model.rs:252
+msgid "The server refused the connection. Check the SSH port."
+msgstr "સર્વરે જોડાણ નકાર્યું. SSH પોર્ટ તપાસો."
+
+#: src/panels.rs:46
+msgid "The system has no retained messages from snbk or its service."
+msgstr "સિસ્ટમમાં snbk કે તેની સેવાના કોઈ સંદેશા સાચવેલા નથી."
+
+#: src/editor.rs:79
+msgid "There are no Snapper configurations on Btrfs."
+msgstr "Btrfs પર Snapper નું કોઈ રૂપરેખાંકન નથી."
+
+#: src/panels.rs:119
+msgid "This session"
+msgstr "આ સત્ર"
+
+#: src/model.rs:114
+msgid "Transfer"
+msgstr "ખસેડો"
+
+#: src/window.rs:397
+msgid "Turn on"
+msgstr "ચાલુ કરો"
+
+#: src/editor.rs:141
+msgid "Type"
+msgstr "પ્રકાર"
+
+#: src/window.rs:247
+msgid "Unlock"
+msgstr "તાળું ખોલો"
+
+#: src/panels.rs:73 src/window.rs:806
+msgid "Update the permissions helper and restart the application."
+msgstr "પરવાનગી સહાયક અપડેટ કરો અને ઍપ્લિકેશન ફરી શરૂ કરો."
+
+#: src/model.rs:233
+msgid "Use letters, numbers, hyphens or dots in the name."
+msgstr "નામમાં અક્ષરો, અંકો, હાઇફન કે ટપકાં વાપરો."
+
+#: src/editor.rs:152
+msgid "User"
+msgstr "વપરાશકર્તા"
+
+#: src/model.rs:299
+msgid "Valid backup"
+msgstr "માન્ય બૅકઅપ"
+
+#: src/panels.rs:181 src/window.rs:166 src/window.rs:269
+msgid "Wait for the current operation to finish."
+msgstr "હાલનું કાર્ય પૂરું થાય ત્યાં સુધી રાહ જુઓ."
+
+#: src/editor.rs:176
+msgid "When supported by both systems"
+msgstr "બંને સિસ્ટમ મંજૂરી આપે તો"
+
+#: src/model.rs:309
+msgid "Writable"
+msgstr "લખી શકાય તેવું"
+
+#: src/window.rs:941
+msgid "You may need to restart snapperd to see the snapshot."
+msgstr "સ્નૅપશૉટ જોવા snapperd ફરી શરૂ કરવો પડી શકે."
+
+#: src/panels.rs:15
+msgid "snapper-backup.timer runs the backups of the configurations marked as automatic."
+msgstr "snapper-backup.timer સ્વચાલિત તરીકે ચિહ્નિત પૉઇન્ટના બૅકઅપ ચલાવે છે."
+
+#: src/panels.rs:191
+msgid "snapper-sync creates in each source an empty folder with the highest number its backups have, so snapper does not reuse numbers already backed up after a restore."
+msgstr "snapper-sync દરેક સ્રોતમાં તેના બૅકઅપના સૌથી મોટા નંબરવાળું ખાલી ફોલ્ડર બનાવે છે, જેથી પુનઃસ્થાપન પછી snapper પહેલેથી બૅકઅપ થયેલા નંબર ફરી ન વાપરે."
+
+#: src/panels.rs:17
+msgid "snapper-sync.service runs snapper-sync at system start, before snapper creates snapshots. Requires snapper 0.13.1 or later."
+msgstr "snapper-sync.service સિસ્ટમ શરૂ થાય ત્યારે, snapper સ્નૅપશૉટ બનાવે તે પહેલાં, snapper-sync ચલાવે છે. snapper 0.13.1 કે નવું જરૂરી છે."
+
+#: src/window.rs:243
+msgid "snbk is missing. Real backups require snapper-backup, available on Fedora 44 and later."
+msgstr "snbk નથી. ખરા બૅકઅપ માટે snapper-backup જરૂરી છે, જે Fedora 44 થી ઉપલબ્ધ છે."
+
+#: src/panels.rs:148
+msgid "systemd units shipped with snapper-backup. They apply to the whole system."
+msgstr "snapper-backup સાથે આવતાં systemd એકમો. તે આખી સિસ્ટમને લાગુ પડે છે."
+
+#: src/model.rs:279
+msgid "{count} backup pending"
+msgid_plural "{count} backups pending"
+msgstr[0] "{count} બૅકઅપ બાકી"
+msgstr[1] "{count} બૅકઅપ બાકી"
+
+#: src/window.rs:600
+msgid "{count} selected"
+msgid_plural "{count} selected"
+msgstr[0] "{count} પસંદ કરેલ"
+msgstr[1] "{count} પસંદ કરેલ"
+
+#: src/window.rs:564
+msgid "{free} free of {total}"
+msgstr "{total} માંથી {free} ખાલી"
+
+#: src/i18n.rs:329
+msgctxt "language autonym"
+msgid "English"
+msgstr "ગુજરાતી"

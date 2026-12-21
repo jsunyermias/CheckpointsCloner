@@ -1,0 +1,613 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: snbk-gtk 0.1.0\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+
+#: src/window.rs:214
+msgid "About Checkpoints Cloner"
+msgstr "Denetim Noktaları Klonlayıcı Hakkında"
+
+#: src/model.rs:258
+msgid "Access denied. Check the permissions."
+msgstr "Erişim reddedildi. İzinleri denetleyin."
+
+#: src/window.rs:773
+msgid "Actions"
+msgstr "Eylemler"
+
+#: src/window.rs:93
+msgid "All"
+msgstr "Tümü"
+
+#: src/window.rs:212
+msgid "Appearance"
+msgstr "Görünüm"
+
+#: src/client.rs:63
+msgid "Authentication cancelled"
+msgstr "Kimlik doğrulama iptal edildi"
+
+#: src/editor.rs:170 src/panels.rs:14 src/window.rs:656
+msgid "Automatic backups"
+msgstr "Otomatik yedekler"
+
+#: src/window.rs:396
+msgid "Automatic backups do not run: the snbk timer is off"
+msgstr "Otomatik yedekler çalışmıyor: snbk zamanlayıcısı kapalı"
+
+#: src/window.rs:429
+msgid "Automatic only"
+msgstr "Yalnızca otomatik"
+
+#: src/model.rs:74
+msgid "Back up now"
+msgstr "Şimdi yedekle"
+
+#: src/window.rs:819
+msgid "Backups marked for deletion no longer exist at the source. Deleting them is permanent."
+msgstr "Silinmek üzere işaretlenen yedekler artık kaynakta yok. Silme kalıcıdır."
+
+#: src/panels.rs:217
+msgid "Backups of Snapper snapshots with snbk"
+msgstr "snbk ile Snapper anlık görüntülerinin yedekleri"
+
+#: src/model.rs:285
+msgid "Backups up to date"
+msgstr "Yedekler güncel"
+
+#: src/editor.rs:27 src/editor.rs:93 src/panels.rs:192 src/window.rs:826 src/window.rs:947
+msgid "Cancel"
+msgstr "Vazgeç"
+
+#: src/window.rs:628
+msgid "Cannot read the destination"
+msgstr "Hedef okunamıyor"
+
+#: src/model.rs:296
+msgid "Cannot transfer"
+msgstr "Aktarılamıyor"
+
+#: src/model.rs:281
+msgid "Check the incomplete backups"
+msgstr "Eksik yedekleri denetleyin"
+
+#: src/main.rs:15
+msgid "Checkpoints Cloner"
+msgstr "Denetim Noktaları Klonlayıcı"
+
+#: src/model.rs:235
+msgid "Choose a destination other than the one already in use."
+msgstr "Zaten kullanılan hedeften farklı bir hedef seçin."
+
+#: src/model.rs:240
+msgid "Choose a destination other than the source and its .snapshots."
+msgstr "Kaynaktan ve onun .snapshots klasöründen farklı bir hedef seçin."
+
+#: src/editor.rs:199
+msgid "Choose a source."
+msgstr "Bir kaynak seçin."
+
+#: src/model.rs:75
+msgid "Clean destination"
+msgstr "Hedefi temizle"
+
+#: src/panels.rs:205 src/panels.rs:27 src/window.rs:307 src/window.rs:926
+msgid "Close"
+msgstr "Kapat"
+
+#: src/panels.rs:95 src/window.rs:679
+msgid "Completed"
+msgstr "Tamamlandı"
+
+#: src/window.rs:851
+msgid "Copy to the destination"
+msgstr "Hedefe kopyala"
+
+#: src/window.rs:903
+msgid "Copying"
+msgstr "Kopyalanıyor"
+
+#: src/client.rs:65
+msgid "Could not authorize the session."
+msgstr "Oturum yetkilendirilemedi."
+
+#: src/panels.rs:78
+msgid "Could not read the journal"
+msgstr "Günlük okunamadı"
+
+#: src/model.rs:254
+msgid "Could not resolve the server name."
+msgstr "Sunucu adı çözümlenemedi."
+
+#: src/appearance.rs:39
+msgid "Could not save appearance"
+msgstr "Görünüm kaydedilemedi"
+
+#: src/i18n.rs:312
+msgid "Could not save language: {error}"
+msgstr "Dil kaydedilemedi: {error}"
+
+#: src/appearance.rs:18
+msgid "Dark"
+msgstr "Koyu"
+
+#: src/model.rs:116
+msgid "Delete backup"
+msgstr "Yedeği sil"
+
+#: src/window.rs:851
+msgid "Delete from the destination"
+msgstr "Hedeften sil"
+
+#: src/window.rs:903
+msgid "Deleting"
+msgstr "Siliniyor"
+
+#: src/window.rs:605
+msgid "Deselect"
+msgstr "Seçimi kaldır"
+
+#: src/window.rs:767
+msgid "Duplicate"
+msgstr "Çoğalt"
+
+#: src/editor.rs:86
+msgid "Duplicate backup configuration"
+msgstr "Yedekleme noktasını çoğalt"
+
+#: src/window.rs:765
+msgid "Edit"
+msgstr "Düzenle"
+
+#: src/editor.rs:85
+msgid "Edit backup configuration"
+msgstr "Yedekleme noktasını düzenle"
+
+#: src/model.rs:239
+msgid "Enter a valid absolute path."
+msgstr "Geçerli bir mutlak yol girin."
+
+#: src/window.rs:636
+msgid "Error details"
+msgstr "Hata ayrıntıları"
+
+#: src/editor.rs:26
+msgid "Existing backups will be kept."
+msgstr "Mevcut yedekler korunacak."
+
+#: src/panels.rs:95 src/window.rs:679
+msgid "Failed"
+msgstr "Başarısız"
+
+#: src/window.rs:881
+msgid "Finishing the current operation…"
+msgstr "Geçerli işlem tamamlanıyor…"
+
+#: src/editor.rs:146 src/editor.rs:147
+msgid "Folder"
+msgstr "Klasör"
+
+#: src/appearance.rs:16
+msgid "Follow system"
+msgstr "Sistemi izle"
+
+#: src/window.rs:567
+msgid "Free space unknown"
+msgstr "Boş alan bilinmiyor"
+
+#: src/window.rs:943
+msgid "If it is not the latest backup, synchronize the snapshot numbers afterwards from the main menu."
+msgstr "En son yedek değilse, ardından ana menüden anlık görüntü numaralarını eşitleyin."
+
+#: src/window.rs:245
+msgid "Install the permissions helper with ./preview.sh --install-permissions."
+msgstr "İzin yardımcısını ./preview.sh --install-permissions ile kurun."
+
+#: src/model.rs:236
+msgid "Invalid SSH server."
+msgstr "Geçersiz SSH sunucusu."
+
+#: src/model.rs:238
+msgid "Invalid SSH user."
+msgstr "Geçersiz SSH kullanıcısı."
+
+#: src/model.rs:300
+msgid "Invalid backup"
+msgstr "Eksik yedek"
+
+#: src/editor.rs:212
+msgid "Invalid port."
+msgstr "Geçersiz bağlantı noktası."
+
+#: src/window.rs:213
+msgid "Language"
+msgstr "Dil"
+
+#: src/i18n.rs:309
+msgid "Language saved. Restart the application to apply it."
+msgstr "Dil kaydedildi. Uygulamak için uygulamayı yeniden başlatın."
+
+#: src/window.rs:681
+msgid "Last backup this session"
+msgstr "Bu oturumdaki son yedek"
+
+#: src/panels.rs:52
+msgid "Latest 200 available messages. Some backups may be missing."
+msgstr "Kullanılabilir son 200 ileti. Bazı yedekler eksik olabilir."
+
+#: src/appearance.rs:17
+msgid "Light"
+msgstr "Açık"
+
+#: src/editor.rs:141 src/window.rs:93
+msgid "Local"
+msgstr "Yerel"
+
+#: src/window.rs:230
+msgid "Main menu"
+msgstr "Ana menü"
+
+#: src/window.rs:251
+msgid "Manage local and remote backups of your Snapper snapshots."
+msgstr "Snapper anlık görüntülerinizin yerel ve uzak yedeklerini yönetin."
+
+#: src/model.rs:301
+msgid "Metadata pending"
+msgstr "Üst veriler beklemede"
+
+#: src/editor.rs:122
+msgid "Mount point"
+msgstr "Bağlama noktası"
+
+#: src/editor.rs:116
+msgid "Name"
+msgstr "Ad"
+
+#: src/editor.rs:87 src/window.rs:380
+msgid "New backup configuration"
+msgstr "Yeni yedekleme noktası"
+
+#: src/window.rs:408
+msgid "No backup configurations"
+msgstr "Yedekleme noktası yok"
+
+#: src/window.rs:508
+msgid "No matches"
+msgstr "Eşleşme yok"
+
+#: src/panels.rs:108
+msgid "No operations this session"
+msgstr "Bu oturumda işlem yok"
+
+#: src/model.rs:250
+msgid "No route to the server. Check the network and the destination address."
+msgstr "Sunucuya yol yok. Ağı ve hedef adresini denetleyin."
+
+#: src/model.rs:277
+msgid "No snapshots"
+msgstr "Anlık görüntü yok"
+
+#: src/model.rs:283
+msgid "No snapshots to back up"
+msgstr "Yedeklenecek anlık görüntü yok"
+
+#: src/panels.rs:45
+msgid "No snbk entries"
+msgstr "snbk kaydı yok"
+
+#: src/client.rs:64
+msgid "Not authorized"
+msgstr "Yetkili değil"
+
+#: src/panels.rs:157
+msgid "Not installed."
+msgstr "Kurulu değil."
+
+#: src/window.rs:813
+msgid "Nothing to do."
+msgstr "Yapılacak bir şey yok."
+
+#: src/window.rs:938
+msgid "Only the backup at the destination will be deleted."
+msgstr "Yalnızca hedefteki yedek silinecek."
+
+#: src/window.rs:966
+msgid "Operation completed"
+msgstr "İşlem tamamlandı"
+
+#: src/window.rs:306
+msgid "Operation failed"
+msgstr "Operation failed"
+
+#: src/panels.rs:88 src/window.rs:207
+msgid "Operation history"
+msgstr "İşlem geçmişi"
+
+#: src/window.rs:897
+msgid "Operations completed: {done} of {total}"
+msgstr "Tamamlanan işlemler: {done}/{total}"
+
+#: src/model.rs:302
+msgid "Pending"
+msgstr "Beklemede"
+
+#: src/editor.rs:150
+msgid "Port"
+msgstr "Bağlantı noktası"
+
+#: src/editor.rs:168
+msgid "Preferences"
+msgstr "Tercihler"
+
+#: src/window.rs:409
+msgid "Press + to create your first backup configuration."
+msgstr "İlk yedekleme noktanızı oluşturmak için + düğmesine basın."
+
+#: src/model.rs:308
+msgid "Read-only"
+msgstr "Salt Okunur"
+
+#: src/window.rs:574
+msgid "Reading snapshots…"
+msgstr "Anlık görüntüler okunuyor…"
+
+#: src/window.rs:382
+msgid "Refresh"
+msgstr "Yenile"
+
+#: src/window.rs:282
+msgid "Refreshing…"
+msgstr "Yenileniyor…"
+
+#: src/editor.rs:148
+msgid "Remote folder"
+msgstr "Uzak klasör"
+
+#: src/editor.rs:28
+msgid "Remove"
+msgstr "Kaldır"
+
+#: src/window.rs:769
+msgid "Remove backup configuration"
+msgstr "Yedekleme noktasını kaldır"
+
+#: src/editor.rs:25
+msgid "Remove the backup configuration?"
+msgstr "Yedekleme noktası kaldırılsın mı?"
+
+#: src/editor.rs:171
+msgid "Requires an active snbk timer. It also deletes obsolete backups."
+msgstr "Etkin bir snbk zamanlayıcısı gerektirir. Eskimiş yedekleri de siler."
+
+#: src/model.rs:115
+msgid "Restore"
+msgstr "Geri yükle"
+
+#: src/window.rs:638
+msgid "Retry"
+msgstr "Yeniden Dene"
+
+#: src/editor.rs:153 src/editor.rs:154
+msgid "SSH key path"
+msgstr "SSH anahtarı yolu"
+
+#: src/editor.rs:99
+msgid "Save"
+msgstr "Kaydet"
+
+#: src/model.rs:260
+msgid "See the details for the error message."
+msgstr "Hata iletisi için ayrıntılara bakın."
+
+#: src/window.rs:603
+msgid "Select all"
+msgstr "Tümünü Seç"
+
+#: src/window.rs:528
+msgid "Select {name}"
+msgstr "{name} ögesini seç"
+
+#: src/editor.rs:175
+msgid "Send compressed data"
+msgstr "Sıkıştırılmış veri gönder"
+
+#: src/window.rs:660
+msgid "Send compressed data when supported by both systems"
+msgstr "İki sistem de destekliyorsa sıkıştırılmış veri gönder"
+
+#: src/editor.rs:149
+msgid "Server"
+msgstr "Sunucu"
+
+#: src/panels.rs:143 src/window.rs:209
+msgid "Services"
+msgstr "Hizmetler"
+
+#: src/client.rs:48 src/client.rs:62
+msgid "Session closed. Unlock again."
+msgstr "Oturum kapandı. Kilidi yeniden açın."
+
+#: src/editor.rs:120
+msgid "Snapper configuration"
+msgstr "Snapper yapılandırması"
+
+#: src/window.rs:925
+msgid "Snapshot #{number} failed"
+msgstr "#{number} anlık görüntüsü başarısız oldu"
+
+#: src/panels.rs:204
+msgid "Snapshot numbers synchronized"
+msgstr "Anlık görüntü numaraları eşitlendi"
+
+#: src/window.rs:691
+msgid "Snapshots"
+msgstr "Anlık görüntüler"
+
+#: src/editor.rs:110 src/window.rs:552
+msgid "Source"
+msgstr "Kaynak"
+
+#: src/model.rs:310
+msgid "Source missing"
+msgstr "Kaynak yok"
+
+#: src/window.rs:873
+msgid "Stop after this operation"
+msgstr "Bu işlemden sonra dur"
+
+#: src/model.rs:76 src/panels.rs:193
+msgid "Synchronize"
+msgstr "Eşitle"
+
+#: src/panels.rs:16
+msgid "Synchronize numbers at boot"
+msgstr "Açılışta numaraları eşitle"
+
+#: src/panels.rs:190
+msgid "Synchronize snapshot numbers?"
+msgstr "Anlık görüntü numaraları eşitlensin mi?"
+
+#: src/window.rs:208
+msgid "Synchronize snapshot numbers…"
+msgstr "Anlık görüntü numaralarını eşitle…"
+
+#: src/panels.rs:120
+msgid "System journal"
+msgstr "Sistem günlüğü"
+
+#: src/i18n.rs:322
+msgid "System language"
+msgstr "Sistem dili"
+
+#: src/editor.rs:140 src/window.rs:552
+msgid "Target"
+msgstr "Hedef"
+
+#: src/model.rs:293
+msgid "Target only"
+msgstr "Yalnızca hedefte"
+
+#: src/window.rs:673
+msgid "Target only: {count}"
+msgstr "Yalnızca hedefte: {count}"
+
+#: src/model.rs:234
+msgid "That name already exists."
+msgstr "Bu ad zaten var."
+
+#: src/model.rs:237
+msgid "The port must be between 1 and 65535."
+msgstr "Bağlantı noktası 1 ile 65535 arasında olmalıdır."
+
+#: src/model.rs:256
+msgid "The server did not respond in time."
+msgstr "Sunucu zamanında yanıt vermedi."
+
+#: src/model.rs:252
+msgid "The server refused the connection. Check the SSH port."
+msgstr "Sunucu bağlantıyı reddetti. SSH bağlantı noktasını denetleyin."
+
+#: src/panels.rs:46
+msgid "The system has no retained messages from snbk or its service."
+msgstr "Sistemde snbk ya da hizmetinden saklanan ileti yok."
+
+#: src/editor.rs:79
+msgid "There are no Snapper configurations on Btrfs."
+msgstr "Btrfs üzerinde Snapper yapılandırması yok."
+
+#: src/panels.rs:119
+msgid "This session"
+msgstr "Bu oturum"
+
+#: src/model.rs:114
+msgid "Transfer"
+msgstr "Aktar"
+
+#: src/window.rs:397
+msgid "Turn on"
+msgstr "Aç"
+
+#: src/editor.rs:141
+msgid "Type"
+msgstr "Tür"
+
+#: src/window.rs:247
+msgid "Unlock"
+msgstr "Kilidi Aç"
+
+#: src/panels.rs:73 src/window.rs:806
+msgid "Update the permissions helper and restart the application."
+msgstr "İzin yardımcısını güncelleyin ve uygulamayı yeniden başlatın."
+
+#: src/model.rs:233
+msgid "Use letters, numbers, hyphens or dots in the name."
+msgstr "Adda harf, rakam, tire ya da nokta kullanın."
+
+#: src/editor.rs:152
+msgid "User"
+msgstr "Kullanıcı"
+
+#: src/model.rs:299
+msgid "Valid backup"
+msgstr "Geçerli yedek"
+
+#: src/panels.rs:181 src/window.rs:166 src/window.rs:269
+msgid "Wait for the current operation to finish."
+msgstr "Geçerli işlemin bitmesini bekleyin."
+
+#: src/editor.rs:176
+msgid "When supported by both systems"
+msgstr "İki sistem de destekliyorsa"
+
+#: src/model.rs:309
+msgid "Writable"
+msgstr "Yazılabilir"
+
+#: src/window.rs:941
+msgid "You may need to restart snapperd to see the snapshot."
+msgstr "Anlık görüntüyü görmek için snapperd'yi yeniden başlatmanız gerekebilir."
+
+#: src/panels.rs:15
+msgid "snapper-backup.timer runs the backups of the configurations marked as automatic."
+msgstr "snapper-backup.timer, otomatik olarak işaretlenen noktaların yedeklerini çalıştırır."
+
+#: src/panels.rs:191
+msgid "snapper-sync creates in each source an empty folder with the highest number its backups have, so snapper does not reuse numbers already backed up after a restore."
+msgstr "snapper-sync, her kaynakta yedeklerinin en büyük numarasını taşıyan boş bir klasör oluşturur; böylece geri yüklemeden sonra snapper zaten yedeklenmiş numaraları yeniden kullanmaz."
+
+#: src/panels.rs:17
+msgid "snapper-sync.service runs snapper-sync at system start, before snapper creates snapshots. Requires snapper 0.13.1 or later."
+msgstr "snapper-sync.service, sistem başlarken, snapper anlık görüntü oluşturmadan önce snapper-sync'i çalıştırır. snapper 0.13.1 veya üstü gerekir."
+
+#: src/window.rs:243
+msgid "snbk is missing. Real backups require snapper-backup, available on Fedora 44 and later."
+msgstr "snbk yok. Gerçek yedekler, Fedora 44 ve sonrasında bulunan snapper-backup'ı gerektirir."
+
+#: src/panels.rs:148
+msgid "systemd units shipped with snapper-backup. They apply to the whole system."
+msgstr "snapper-backup ile gelen systemd birimleri. Tüm sisteme uygulanır."
+
+#: src/model.rs:279
+msgid "{count} backup pending"
+msgid_plural "{count} backups pending"
+msgstr[0] "{count} yedek beklemede"
+msgstr[1] "{count} yedek beklemede"
+
+#: src/window.rs:600
+msgid "{count} selected"
+msgid_plural "{count} selected"
+msgstr[0] "{count} seçili"
+msgstr[1] "{count} seçili"
+
+#: src/window.rs:564
+msgid "{free} free of {total}"
+msgstr "{free} boş / {total}"
+
+#: src/i18n.rs:329
+msgctxt "language autonym"
+msgid "English"
+msgstr "Türkçe"

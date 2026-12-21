@@ -1,0 +1,611 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: snbk-gtk 0.1.0\n"
+"Language: jv\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+#: src/window.rs:214
+msgid "About Checkpoints Cloner"
+msgstr "Babagan Pangklon Titik Pamriksan"
+
+#: src/model.rs:258
+msgid "Access denied. Check the permissions."
+msgstr "Akses ditolak. Priksa idin."
+
+#: src/window.rs:773
+msgid "Actions"
+msgstr "Tumindak"
+
+#: src/window.rs:93
+msgid "All"
+msgstr "Kabeh"
+
+#: src/window.rs:212
+msgid "Appearance"
+msgstr "Tampilan"
+
+#: src/client.rs:63
+msgid "Authentication cancelled"
+msgstr "Autentikasi dibatalake"
+
+#: src/editor.rs:170 src/panels.rs:14 src/window.rs:656
+msgid "Automatic backups"
+msgstr "Serep otomatis"
+
+#: src/window.rs:396
+msgid "Automatic backups do not run: the snbk timer is off"
+msgstr "Serep otomatis ora mlaku: pangatur wektu snbk mati"
+
+#: src/window.rs:429
+msgid "Automatic only"
+msgstr "Mung otomatis"
+
+#: src/model.rs:74
+msgid "Back up now"
+msgstr "Serep saiki"
+
+#: src/window.rs:819
+msgid "Backups marked for deletion no longer exist at the source. Deleting them is permanent."
+msgstr "Serep sing ditandhani kanggo dibusak wis ora ana ing sumber. Mbusak ora bisa dibalekake."
+
+#: src/panels.rs:217
+msgid "Backups of Snapper snapshots with snbk"
+msgstr "Serep Snapshot Snapper nganggo snbk"
+
+#: src/model.rs:285
+msgid "Backups up to date"
+msgstr "Serep wis anyar"
+
+#: src/editor.rs:27 src/editor.rs:93 src/panels.rs:192 src/window.rs:826 src/window.rs:947
+msgid "Cancel"
+msgstr "Batal"
+
+#: src/window.rs:628
+msgid "Cannot read the destination"
+msgstr "Tujuan ora bisa diwaca"
+
+#: src/model.rs:296
+msgid "Cannot transfer"
+msgstr "Ora bisa dipindhah"
+
+#: src/model.rs:281
+msgid "Check the incomplete backups"
+msgstr "Priksa serep sing durung jangkep"
+
+#: src/main.rs:15
+msgid "Checkpoints Cloner"
+msgstr "Pangklon Titik Pamriksan"
+
+#: src/model.rs:235
+msgid "Choose a destination other than the one already in use."
+msgstr "Pilih tujuan liyane saka sing wis dienggo."
+
+#: src/model.rs:240
+msgid "Choose a destination other than the source and its .snapshots."
+msgstr "Pilih tujuan liyane saka sumber lan .snapshots-e."
+
+#: src/editor.rs:199
+msgid "Choose a source."
+msgstr "Pilih sumber."
+
+#: src/model.rs:75
+msgid "Clean destination"
+msgstr "Resiki tujuan"
+
+#: src/panels.rs:205 src/panels.rs:27 src/window.rs:307 src/window.rs:926
+msgid "Close"
+msgstr "Tutup"
+
+#: src/panels.rs:95 src/window.rs:679
+msgid "Completed"
+msgstr "Rampung"
+
+#: src/window.rs:851
+msgid "Copy to the destination"
+msgstr "Salin menyang tujuan"
+
+#: src/window.rs:903
+msgid "Copying"
+msgstr "Nyalin"
+
+#: src/client.rs:65
+msgid "Could not authorize the session."
+msgstr "Sesi ora bisa diidini."
+
+#: src/panels.rs:78
+msgid "Could not read the journal"
+msgstr "Jurnal ora bisa diwaca"
+
+#: src/model.rs:254
+msgid "Could not resolve the server name."
+msgstr "Jeneng server ora bisa ditemokake."
+
+#: src/appearance.rs:39
+msgid "Could not save appearance"
+msgstr "Ora bisa nyimpen tampilan"
+
+#: src/i18n.rs:312
+msgid "Could not save language: {error}"
+msgstr "Ora bisa nyimpen basa: {error}"
+
+#: src/appearance.rs:18
+msgid "Dark"
+msgstr "Peteng"
+
+#: src/model.rs:116
+msgid "Delete backup"
+msgstr "Busak serep"
+
+#: src/window.rs:851
+msgid "Delete from the destination"
+msgstr "Busak saka tujuan"
+
+#: src/window.rs:903
+msgid "Deleting"
+msgstr "Mbusak"
+
+#: src/window.rs:605
+msgid "Deselect"
+msgstr "Batal milih"
+
+#: src/window.rs:767
+msgid "Duplicate"
+msgstr "Rangkep"
+
+#: src/editor.rs:86
+msgid "Duplicate backup configuration"
+msgstr "Rangkep titik serep"
+
+#: src/window.rs:765
+msgid "Edit"
+msgstr "Owahi"
+
+#: src/editor.rs:85
+msgid "Edit backup configuration"
+msgstr "Owahi titik serep"
+
+#: src/model.rs:239
+msgid "Enter a valid absolute path."
+msgstr "Lebokake dalan absolut sing bener."
+
+#: src/window.rs:636
+msgid "Error details"
+msgstr "Rincian kasalahan"
+
+#: src/editor.rs:26
+msgid "Existing backups will be kept."
+msgstr "Serep sing wis ana bakal disimpen."
+
+#: src/panels.rs:95 src/window.rs:679
+msgid "Failed"
+msgstr "Gagal"
+
+#: src/window.rs:881
+msgid "Finishing the current operation…"
+msgstr "Ngrampungake operasi saiki…"
+
+#: src/editor.rs:146 src/editor.rs:147
+msgid "Folder"
+msgstr "Folder"
+
+#: src/appearance.rs:16
+msgid "Follow system"
+msgstr "Tindakake sistem"
+
+#: src/window.rs:567
+msgid "Free space unknown"
+msgstr "Papan kosong ora dingerteni"
+
+#: src/window.rs:943
+msgid "If it is not the latest backup, synchronize the snapshot numbers afterwards from the main menu."
+msgstr "Yen iki dudu serep paling anyar, banjur sinkronake nomer Snapshot saka menu utama."
+
+#: src/window.rs:245
+msgid "Install the permissions helper with ./preview.sh --install-permissions."
+msgstr "Pasang pambiyantu idin nganggo ./preview.sh --install-permissions."
+
+#: src/model.rs:236
+msgid "Invalid SSH server."
+msgstr "Server SSH ora bener."
+
+#: src/model.rs:238
+msgid "Invalid SSH user."
+msgstr "Pangguna SSH ora bener."
+
+#: src/model.rs:300
+msgid "Invalid backup"
+msgstr "Serep durung jangkep"
+
+#: src/editor.rs:212
+msgid "Invalid port."
+msgstr "Port ora bener."
+
+#: src/window.rs:213
+msgid "Language"
+msgstr "Basa"
+
+#: src/i18n.rs:309
+msgid "Language saved. Restart the application to apply it."
+msgstr "Basa wis disimpen. Miwiti ulang aplikasi supaya ditrapake."
+
+#: src/window.rs:681
+msgid "Last backup this session"
+msgstr "Serep pungkasan sesi iki"
+
+#: src/panels.rs:52
+msgid "Latest 200 available messages. Some backups may be missing."
+msgstr "200 pesen pungkasan sing ana. Sawetara serep bisa uga ora katon."
+
+#: src/appearance.rs:17
+msgid "Light"
+msgstr "Padhang"
+
+#: src/editor.rs:141 src/window.rs:93
+msgid "Local"
+msgstr "Lokal"
+
+#: src/window.rs:230
+msgid "Main menu"
+msgstr "Menu utama"
+
+#: src/window.rs:251
+msgid "Manage local and remote backups of your Snapper snapshots."
+msgstr "Atur serep lokal lan adoh saka Snapshot Snapper sampeyan."
+
+#: src/model.rs:301
+msgid "Metadata pending"
+msgstr "Metadata isih ngenteni"
+
+#: src/editor.rs:122
+msgid "Mount point"
+msgstr "Titik pasang"
+
+#: src/editor.rs:116
+msgid "Name"
+msgstr "Jeneng"
+
+#: src/editor.rs:87 src/window.rs:380
+msgid "New backup configuration"
+msgstr "Titik serep anyar"
+
+#: src/window.rs:408
+msgid "No backup configurations"
+msgstr "Ora ana titik serep"
+
+#: src/window.rs:508
+msgid "No matches"
+msgstr "Ora ana sing cocog"
+
+#: src/panels.rs:108
+msgid "No operations this session"
+msgstr "Ora ana operasi ing sesi iki"
+
+#: src/model.rs:250
+msgid "No route to the server. Check the network and the destination address."
+msgstr "Ora ana dalan menyang server. Priksa jaringan lan alamat tujuan."
+
+#: src/model.rs:277
+msgid "No snapshots"
+msgstr "Ora ana snapshot"
+
+#: src/model.rs:283
+msgid "No snapshots to back up"
+msgstr "Ora ana Snapshot kanggo diserep"
+
+#: src/panels.rs:45
+msgid "No snbk entries"
+msgstr "Ora ana cathetan snbk"
+
+#: src/client.rs:64
+msgid "Not authorized"
+msgstr "Ora diidinake"
+
+#: src/panels.rs:157
+msgid "Not installed."
+msgstr "Ora dipasang."
+
+#: src/window.rs:813
+msgid "Nothing to do."
+msgstr "Ora ana sing kudu ditindakake."
+
+#: src/window.rs:938
+msgid "Only the backup at the destination will be deleted."
+msgstr "Mung serep ing tujuan sing bakal dibusak."
+
+#: src/window.rs:966
+msgid "Operation completed"
+msgstr "Operasi rampung"
+
+#: src/window.rs:306
+msgid "Operation failed"
+msgstr "Operation failed"
+
+#: src/panels.rs:88 src/window.rs:207
+msgid "Operation history"
+msgstr "Riwayat operasi"
+
+#: src/window.rs:897
+msgid "Operations completed: {done} of {total}"
+msgstr "Operasi rampung: {done} saka {total}"
+
+#: src/model.rs:302
+msgid "Pending"
+msgstr "Ngenteni"
+
+#: src/editor.rs:150
+msgid "Port"
+msgstr "Port"
+
+#: src/editor.rs:168
+msgid "Preferences"
+msgstr "Pilihan"
+
+#: src/window.rs:409
+msgid "Press + to create your first backup configuration."
+msgstr "Pencet + kanggo nggawe titik serep sepisanan."
+
+#: src/model.rs:308
+msgid "Read-only"
+msgstr "Mung bisa diwaca"
+
+#: src/window.rs:574
+msgid "Reading snapshots…"
+msgstr "Maca Snapshot…"
+
+#: src/window.rs:382
+msgid "Refresh"
+msgstr "Anyari"
+
+#: src/window.rs:282
+msgid "Refreshing…"
+msgstr "Nyegerake…"
+
+#: src/editor.rs:148
+msgid "Remote folder"
+msgstr "Folder adoh"
+
+#: src/editor.rs:28
+msgid "Remove"
+msgstr "Copot"
+
+#: src/window.rs:769
+msgid "Remove backup configuration"
+msgstr "Copot titik serep"
+
+#: src/editor.rs:25
+msgid "Remove the backup configuration?"
+msgstr "Copot titik serep?"
+
+#: src/editor.rs:171
+msgid "Requires an active snbk timer. It also deletes obsolete backups."
+msgstr "Mbutuhake pangatur wektu snbk sing urip. Uga mbusak serep lawas."
+
+#: src/model.rs:115
+msgid "Restore"
+msgstr "Balekake"
+
+#: src/window.rs:638
+msgid "Retry"
+msgstr "Coba maneh"
+
+#: src/editor.rs:153 src/editor.rs:154
+msgid "SSH key path"
+msgstr "Dalan kunci SSH"
+
+#: src/editor.rs:99
+msgid "Save"
+msgstr "Simpen"
+
+#: src/model.rs:260
+msgid "See the details for the error message."
+msgstr "Delengen rincian kanggo pesen kasalahan."
+
+#: src/window.rs:603
+msgid "Select all"
+msgstr "Pilih kabeh"
+
+#: src/window.rs:528
+msgid "Select {name}"
+msgstr "Pilih {name}"
+
+#: src/editor.rs:175
+msgid "Send compressed data"
+msgstr "Kirim data sing dipadhetake"
+
+#: src/window.rs:660
+msgid "Send compressed data when supported by both systems"
+msgstr "Kirim data sing dipadhetake yen sistem loro-lorone ndhukung"
+
+#: src/editor.rs:149
+msgid "Server"
+msgstr "Server"
+
+#: src/panels.rs:143 src/window.rs:209
+msgid "Services"
+msgstr "Layanan"
+
+#: src/client.rs:48 src/client.rs:62
+msgid "Session closed. Unlock again."
+msgstr "Sesi ditutup. Bukak kunci maneh."
+
+#: src/editor.rs:120
+msgid "Snapper configuration"
+msgstr "Konfigurasi Snapper"
+
+#: src/window.rs:925
+msgid "Snapshot #{number} failed"
+msgstr "Snapshot #{number} gagal"
+
+#: src/panels.rs:204
+msgid "Snapshot numbers synchronized"
+msgstr "Nomer Snapshot wis disinkronake"
+
+#: src/window.rs:691
+msgid "Snapshots"
+msgstr "Snapshot"
+
+#: src/editor.rs:110 src/window.rs:552
+msgid "Source"
+msgstr "Sumber"
+
+#: src/model.rs:310
+msgid "Source missing"
+msgstr "Sumber ora ana"
+
+#: src/window.rs:873
+msgid "Stop after this operation"
+msgstr "Mandheg sawise operasi iki"
+
+#: src/model.rs:76 src/panels.rs:193
+msgid "Synchronize"
+msgstr "Sinkronake"
+
+#: src/panels.rs:16
+msgid "Synchronize numbers at boot"
+msgstr "Sinkronake nomer nalika boot"
+
+#: src/panels.rs:190
+msgid "Synchronize snapshot numbers?"
+msgstr "Sinkronake nomer Snapshot?"
+
+#: src/window.rs:208
+msgid "Synchronize snapshot numbers…"
+msgstr "Sinkronake nomer Snapshot…"
+
+#: src/panels.rs:120
+msgid "System journal"
+msgstr "Jurnal sistem"
+
+#: src/i18n.rs:322
+msgid "System language"
+msgstr "Basa sistem"
+
+#: src/editor.rs:140 src/window.rs:552
+msgid "Target"
+msgstr "Tujuan"
+
+#: src/model.rs:293
+msgid "Target only"
+msgstr "Mung ing tujuan"
+
+#: src/window.rs:673
+msgid "Target only: {count}"
+msgstr "Mung ing tujuan: {count}"
+
+#: src/model.rs:234
+msgid "That name already exists."
+msgstr "Jeneng kuwi wis ana."
+
+#: src/model.rs:237
+msgid "The port must be between 1 and 65535."
+msgstr "Port kudu ana ing antarane 1 lan 65535."
+
+#: src/model.rs:256
+msgid "The server did not respond in time."
+msgstr "Server ora mangsuli ing wektune."
+
+#: src/model.rs:252
+msgid "The server refused the connection. Check the SSH port."
+msgstr "Server nolak sambungan. Priksa port SSH."
+
+#: src/panels.rs:46
+msgid "The system has no retained messages from snbk or its service."
+msgstr "Sistem ora nyimpen pesen saka snbk utawa layanane."
+
+#: src/editor.rs:79
+msgid "There are no Snapper configurations on Btrfs."
+msgstr "Ora ana konfigurasi Snapper ing Btrfs."
+
+#: src/panels.rs:119
+msgid "This session"
+msgstr "Sesi iki"
+
+#: src/model.rs:114
+msgid "Transfer"
+msgstr "Pindhah"
+
+#: src/window.rs:397
+msgid "Turn on"
+msgstr "Urupake"
+
+#: src/editor.rs:141
+msgid "Type"
+msgstr "Jinis"
+
+#: src/window.rs:247
+msgid "Unlock"
+msgstr "Bukak kunci"
+
+#: src/panels.rs:73 src/window.rs:806
+msgid "Update the permissions helper and restart the application."
+msgstr "Anyari pambiyantu idin lan wiwiti maneh aplikasi."
+
+#: src/model.rs:233
+msgid "Use letters, numbers, hyphens or dots in the name."
+msgstr "Gunakake aksara, angka, tandha pisah utawa titik ing jeneng."
+
+#: src/editor.rs:152
+msgid "User"
+msgstr "Panganggo"
+
+#: src/model.rs:299
+msgid "Valid backup"
+msgstr "Serep bener"
+
+#: src/panels.rs:181 src/window.rs:166 src/window.rs:269
+msgid "Wait for the current operation to finish."
+msgstr "Enteni nganti operasi saiki rampung."
+
+#: src/editor.rs:176
+msgid "When supported by both systems"
+msgstr "Yen sistem loro-lorone ndhukung"
+
+#: src/model.rs:309
+msgid "Writable"
+msgstr "Bisa ditulis"
+
+#: src/window.rs:941
+msgid "You may need to restart snapperd to see the snapshot."
+msgstr "Sampeyan bisa uga kudu miwiti maneh snapperd kanggo ndeleng Snapshot."
+
+#: src/panels.rs:15
+msgid "snapper-backup.timer runs the backups of the configurations marked as automatic."
+msgstr "snapper-backup.timer nglakokake serep titik sing ditandhani otomatis."
+
+#: src/panels.rs:191
+msgid "snapper-sync creates in each source an empty folder with the highest number its backups have, so snapper does not reuse numbers already backed up after a restore."
+msgstr "snapper-sync nggawe ing saben sumber folder kosong kanthi nomer paling gedhe saka serep-e, supaya sawise mbalekake snapper ora nganggo maneh nomer sing wis diserep."
+
+#: src/panels.rs:17
+msgid "snapper-sync.service runs snapper-sync at system start, before snapper creates snapshots. Requires snapper 0.13.1 or later."
+msgstr "snapper-sync.service nglakokake snapper-sync nalika sistem diwiwiti, sadurunge snapper nggawe Snapshot. Mbutuhake snapper 0.13.1 utawa luwih anyar."
+
+#: src/window.rs:243
+msgid "snbk is missing. Real backups require snapper-backup, available on Fedora 44 and later."
+msgstr "snbk ora ana. Serep temenan mbutuhake snapper-backup, sing ana wiwit Fedora 44."
+
+#: src/panels.rs:148
+msgid "systemd units shipped with snapper-backup. They apply to the whole system."
+msgstr "Unit systemd sing teka bareng snapper-backup. Ditrapake kanggo sakabehe sistem."
+
+#: src/model.rs:279
+msgid "{count} backup pending"
+msgid_plural "{count} backups pending"
+msgstr[0] "{count} serep ngenteni"
+
+#: src/window.rs:600
+msgid "{count} selected"
+msgid_plural "{count} selected"
+msgstr[0] "{count} dipilih"
+
+#: src/window.rs:564
+msgid "{free} free of {total}"
+msgstr "{free} kosong saka {total}"
+
+#: src/i18n.rs:329
+msgctxt "language autonym"
+msgid "English"
+msgstr "Basa Jawa"

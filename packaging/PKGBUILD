@@ -1,0 +1,30 @@
+# Arch Linux package of Checkpoints Cloner. Builds from the release archive of the tag;
+# the release workflow puts it next to this file before running makepkg.
+pkgname=checkpoints-cloner
+pkgver=0.1.0
+pkgrel=1
+pkgdesc='Manage Snapper snapshot backups made with snbk'
+arch=('x86_64' 'aarch64')
+url='https://github.com/jsunyermias/CheckpointsCloner'
+license=('GPL-3.0-or-later')
+depends=('gtk4' 'libadwaita' 'snapper>=0.13' 'python' 'polkit')
+makedepends=('cargo' 'gettext' 'python')
+source=("CheckpointsCloner-$pkgver.tar.gz::$url/archive/v$pkgver.tar.gz")
+sha256sums=('SKIP')
+options=('!debug')
+
+build() {
+  cd "CheckpointsCloner-$pkgver"
+  make PREFIX=/usr LIBEXECDIR=/usr/lib/checkpoints-cloner LOCALEDIR=/usr/share/locale
+}
+
+check() {
+  cd "CheckpointsCloner-$pkgver"
+  make check PREFIX=/usr LIBEXECDIR=/usr/lib/checkpoints-cloner LOCALEDIR=/usr/share/locale
+}
+
+package() {
+  cd "CheckpointsCloner-$pkgver"
+  make install PREFIX=/usr LIBEXECDIR=/usr/lib/checkpoints-cloner LOCALEDIR=/usr/share/locale DESTDIR="$pkgdir"
+  install -Dm644 LICENSE "$pkgdir/usr/share/licenses/$pkgname/LICENSE"
+}

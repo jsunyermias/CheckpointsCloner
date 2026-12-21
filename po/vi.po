@@ -1,0 +1,611 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: snbk-gtk 0.1.0\n"
+"Language: vi\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+#: src/window.rs:214
+msgid "About Checkpoints Cloner"
+msgstr "Giới thiệu Trình nhân bản Điểm kiểm tra"
+
+#: src/model.rs:258
+msgid "Access denied. Check the permissions."
+msgstr "Truy cập bị từ chối. Hãy kiểm tra quyền."
+
+#: src/window.rs:773
+msgid "Actions"
+msgstr "Thao tác"
+
+#: src/window.rs:93
+msgid "All"
+msgstr "Tất cả"
+
+#: src/window.rs:212
+msgid "Appearance"
+msgstr "Giao diện"
+
+#: src/client.rs:63
+msgid "Authentication cancelled"
+msgstr "Đã hủy xác thực"
+
+#: src/editor.rs:170 src/panels.rs:14 src/window.rs:656
+msgid "Automatic backups"
+msgstr "Sao lưu tự động"
+
+#: src/window.rs:396
+msgid "Automatic backups do not run: the snbk timer is off"
+msgstr "Sao lưu tự động không chạy: bộ hẹn giờ của snbk đang tắt"
+
+#: src/window.rs:429
+msgid "Automatic only"
+msgstr "Chỉ tự động"
+
+#: src/model.rs:74
+msgid "Back up now"
+msgstr "Sao lưu ngay"
+
+#: src/window.rs:819
+msgid "Backups marked for deletion no longer exist at the source. Deleting them is permanent."
+msgstr "Các bản sao lưu được đánh dấu để xóa không còn ở nguồn. Việc xóa là vĩnh viễn."
+
+#: src/panels.rs:217
+msgid "Backups of Snapper snapshots with snbk"
+msgstr "Sao lưu bản chụp nhanh Snapper bằng snbk"
+
+#: src/model.rs:285
+msgid "Backups up to date"
+msgstr "Bản sao lưu đã cập nhật"
+
+#: src/editor.rs:27 src/editor.rs:93 src/panels.rs:192 src/window.rs:826 src/window.rs:947
+msgid "Cancel"
+msgstr "Hủy"
+
+#: src/window.rs:628
+msgid "Cannot read the destination"
+msgstr "Không đọc được đích"
+
+#: src/model.rs:296
+msgid "Cannot transfer"
+msgstr "Không thể chuyển"
+
+#: src/model.rs:281
+msgid "Check the incomplete backups"
+msgstr "Hãy kiểm tra các bản sao lưu chưa đầy đủ"
+
+#: src/main.rs:15
+msgid "Checkpoints Cloner"
+msgstr "Trình nhân bản Điểm kiểm tra"
+
+#: src/model.rs:235
+msgid "Choose a destination other than the one already in use."
+msgstr "Hãy chọn đích khác với đích đang được dùng."
+
+#: src/model.rs:240
+msgid "Choose a destination other than the source and its .snapshots."
+msgstr "Hãy chọn đích khác với nguồn và .snapshots của nó."
+
+#: src/editor.rs:199
+msgid "Choose a source."
+msgstr "Hãy chọn nguồn."
+
+#: src/model.rs:75
+msgid "Clean destination"
+msgstr "Dọn đích"
+
+#: src/panels.rs:205 src/panels.rs:27 src/window.rs:307 src/window.rs:926
+msgid "Close"
+msgstr "Đóng"
+
+#: src/panels.rs:95 src/window.rs:679
+msgid "Completed"
+msgstr "Đã hoàn tất"
+
+#: src/window.rs:851
+msgid "Copy to the destination"
+msgstr "Sao chép tới đích"
+
+#: src/window.rs:903
+msgid "Copying"
+msgstr "Đang sao chép"
+
+#: src/client.rs:65
+msgid "Could not authorize the session."
+msgstr "Không thể cấp quyền cho phiên."
+
+#: src/panels.rs:78
+msgid "Could not read the journal"
+msgstr "Không đọc được nhật ký"
+
+#: src/model.rs:254
+msgid "Could not resolve the server name."
+msgstr "Không phân giải được tên máy chủ."
+
+#: src/appearance.rs:39
+msgid "Could not save appearance"
+msgstr "Không thể lưu giao diện"
+
+#: src/i18n.rs:312
+msgid "Could not save language: {error}"
+msgstr "Không thể lưu ngôn ngữ: {error}"
+
+#: src/appearance.rs:18
+msgid "Dark"
+msgstr "Tối"
+
+#: src/model.rs:116
+msgid "Delete backup"
+msgstr "Xóa bản sao lưu"
+
+#: src/window.rs:851
+msgid "Delete from the destination"
+msgstr "Xóa khỏi đích"
+
+#: src/window.rs:903
+msgid "Deleting"
+msgstr "Đang xóa"
+
+#: src/window.rs:605
+msgid "Deselect"
+msgstr "Bỏ chọn"
+
+#: src/window.rs:767
+msgid "Duplicate"
+msgstr "Nhân đôi"
+
+#: src/editor.rs:86
+msgid "Duplicate backup configuration"
+msgstr "Nhân đôi điểm sao lưu"
+
+#: src/window.rs:765
+msgid "Edit"
+msgstr "Sửa"
+
+#: src/editor.rs:85
+msgid "Edit backup configuration"
+msgstr "Sửa điểm sao lưu"
+
+#: src/model.rs:239
+msgid "Enter a valid absolute path."
+msgstr "Hãy nhập một đường dẫn tuyệt đối hợp lệ."
+
+#: src/window.rs:636
+msgid "Error details"
+msgstr "Chi tiết lỗi"
+
+#: src/editor.rs:26
+msgid "Existing backups will be kept."
+msgstr "Các bản sao lưu hiện có sẽ được giữ."
+
+#: src/panels.rs:95 src/window.rs:679
+msgid "Failed"
+msgstr "Thất bại"
+
+#: src/window.rs:881
+msgid "Finishing the current operation…"
+msgstr "Đang hoàn tất thao tác hiện tại…"
+
+#: src/editor.rs:146 src/editor.rs:147
+msgid "Folder"
+msgstr "Thư mục"
+
+#: src/appearance.rs:16
+msgid "Follow system"
+msgstr "Theo hệ thống"
+
+#: src/window.rs:567
+msgid "Free space unknown"
+msgstr "Không rõ dung lượng trống"
+
+#: src/window.rs:943
+msgid "If it is not the latest backup, synchronize the snapshot numbers afterwards from the main menu."
+msgstr "Nếu đây không phải bản sao lưu mới nhất, sau đó hãy đồng bộ số bản chụp nhanh từ trình đơn chính."
+
+#: src/window.rs:245
+msgid "Install the permissions helper with ./preview.sh --install-permissions."
+msgstr "Cài trình trợ giúp quyền bằng ./preview.sh --install-permissions."
+
+#: src/model.rs:236
+msgid "Invalid SSH server."
+msgstr "Máy chủ SSH không hợp lệ."
+
+#: src/model.rs:238
+msgid "Invalid SSH user."
+msgstr "Người dùng SSH không hợp lệ."
+
+#: src/model.rs:300
+msgid "Invalid backup"
+msgstr "Bản sao lưu chưa đầy đủ"
+
+#: src/editor.rs:212
+msgid "Invalid port."
+msgstr "Cổng không hợp lệ."
+
+#: src/window.rs:213
+msgid "Language"
+msgstr "Ngôn ngữ"
+
+#: src/i18n.rs:309
+msgid "Language saved. Restart the application to apply it."
+msgstr "Đã lưu ngôn ngữ. Khởi động lại ứng dụng để áp dụng."
+
+#: src/window.rs:681
+msgid "Last backup this session"
+msgstr "Bản sao lưu cuối của phiên này"
+
+#: src/panels.rs:52
+msgid "Latest 200 available messages. Some backups may be missing."
+msgstr "200 thông báo gần nhất hiện có. Có thể thiếu một số bản sao lưu."
+
+#: src/appearance.rs:17
+msgid "Light"
+msgstr "Sáng"
+
+#: src/editor.rs:141 src/window.rs:93
+msgid "Local"
+msgstr "Cục bộ"
+
+#: src/window.rs:230
+msgid "Main menu"
+msgstr "Trình đơn chính"
+
+#: src/window.rs:251
+msgid "Manage local and remote backups of your Snapper snapshots."
+msgstr "Quản lý bản sao lưu cục bộ và từ xa của các bản chụp nhanh Snapper."
+
+#: src/model.rs:301
+msgid "Metadata pending"
+msgstr "Siêu dữ liệu đang chờ"
+
+#: src/editor.rs:122
+msgid "Mount point"
+msgstr "Điểm gắn kết"
+
+#: src/editor.rs:116
+msgid "Name"
+msgstr "Tên"
+
+#: src/editor.rs:87 src/window.rs:380
+msgid "New backup configuration"
+msgstr "Điểm sao lưu mới"
+
+#: src/window.rs:408
+msgid "No backup configurations"
+msgstr "Không có điểm sao lưu"
+
+#: src/window.rs:508
+msgid "No matches"
+msgstr "Không có kết quả khớp"
+
+#: src/panels.rs:108
+msgid "No operations this session"
+msgstr "Không có thao tác trong phiên này"
+
+#: src/model.rs:250
+msgid "No route to the server. Check the network and the destination address."
+msgstr "Không có đường tới máy chủ. Hãy kiểm tra mạng và địa chỉ đích."
+
+#: src/model.rs:277
+msgid "No snapshots"
+msgstr "Không có bản chụp nhanh"
+
+#: src/model.rs:283
+msgid "No snapshots to back up"
+msgstr "Không có bản chụp nhanh nào để sao lưu"
+
+#: src/panels.rs:45
+msgid "No snbk entries"
+msgstr "Không có mục nào của snbk"
+
+#: src/client.rs:64
+msgid "Not authorized"
+msgstr "Không được phép"
+
+#: src/panels.rs:157
+msgid "Not installed."
+msgstr "Chưa được cài đặt."
+
+#: src/window.rs:813
+msgid "Nothing to do."
+msgstr "Không có gì để làm."
+
+#: src/window.rs:938
+msgid "Only the backup at the destination will be deleted."
+msgstr "Chỉ bản sao lưu ở đích sẽ bị xóa."
+
+#: src/window.rs:966
+msgid "Operation completed"
+msgstr "Thao tác đã hoàn tất"
+
+#: src/window.rs:306
+msgid "Operation failed"
+msgstr "Operation failed"
+
+#: src/panels.rs:88 src/window.rs:207
+msgid "Operation history"
+msgstr "Lịch sử thao tác"
+
+#: src/window.rs:897
+msgid "Operations completed: {done} of {total}"
+msgstr "Thao tác đã hoàn tất: {done}/{total}"
+
+#: src/model.rs:302
+msgid "Pending"
+msgstr "Đang chờ"
+
+#: src/editor.rs:150
+msgid "Port"
+msgstr "Cổng"
+
+#: src/editor.rs:168
+msgid "Preferences"
+msgstr "Tùy chỉnh"
+
+#: src/window.rs:409
+msgid "Press + to create your first backup configuration."
+msgstr "Nhấn + để tạo điểm sao lưu đầu tiên."
+
+#: src/model.rs:308
+msgid "Read-only"
+msgstr "Chỉ đọc"
+
+#: src/window.rs:574
+msgid "Reading snapshots…"
+msgstr "Đang đọc bản chụp nhanh…"
+
+#: src/window.rs:382
+msgid "Refresh"
+msgstr "Làm mới"
+
+#: src/window.rs:282
+msgid "Refreshing…"
+msgstr "Đang làm mới…"
+
+#: src/editor.rs:148
+msgid "Remote folder"
+msgstr "Thư mục từ xa"
+
+#: src/editor.rs:28
+msgid "Remove"
+msgstr "Gỡ bỏ"
+
+#: src/window.rs:769
+msgid "Remove backup configuration"
+msgstr "Gỡ bỏ điểm sao lưu"
+
+#: src/editor.rs:25
+msgid "Remove the backup configuration?"
+msgstr "Gỡ bỏ điểm sao lưu?"
+
+#: src/editor.rs:171
+msgid "Requires an active snbk timer. It also deletes obsolete backups."
+msgstr "Cần bật bộ hẹn giờ của snbk. Nó cũng xóa các bản sao lưu lỗi thời."
+
+#: src/model.rs:115
+msgid "Restore"
+msgstr "Khôi phục"
+
+#: src/window.rs:638
+msgid "Retry"
+msgstr "Thử lại"
+
+#: src/editor.rs:153 src/editor.rs:154
+msgid "SSH key path"
+msgstr "Đường dẫn khóa SSH"
+
+#: src/editor.rs:99
+msgid "Save"
+msgstr "Lưu"
+
+#: src/model.rs:260
+msgid "See the details for the error message."
+msgstr "Xem chi tiết để đọc thông báo lỗi."
+
+#: src/window.rs:603
+msgid "Select all"
+msgstr "Chọn tất cả"
+
+#: src/window.rs:528
+msgid "Select {name}"
+msgstr "Chọn {name}"
+
+#: src/editor.rs:175
+msgid "Send compressed data"
+msgstr "Gửi dữ liệu nén"
+
+#: src/window.rs:660
+msgid "Send compressed data when supported by both systems"
+msgstr "Gửi dữ liệu nén khi cả hai hệ thống hỗ trợ"
+
+#: src/editor.rs:149
+msgid "Server"
+msgstr "Máy chủ"
+
+#: src/panels.rs:143 src/window.rs:209
+msgid "Services"
+msgstr "Dịch vụ"
+
+#: src/client.rs:48 src/client.rs:62
+msgid "Session closed. Unlock again."
+msgstr "Phiên đã đóng. Hãy mở khóa lại."
+
+#: src/editor.rs:120
+msgid "Snapper configuration"
+msgstr "Cấu hình Snapper"
+
+#: src/window.rs:925
+msgid "Snapshot #{number} failed"
+msgstr "Bản chụp nhanh #{number} thất bại"
+
+#: src/panels.rs:204
+msgid "Snapshot numbers synchronized"
+msgstr "Đã đồng bộ số bản chụp nhanh"
+
+#: src/window.rs:691
+msgid "Snapshots"
+msgstr "Bản chụp nhanh"
+
+#: src/editor.rs:110 src/window.rs:552
+msgid "Source"
+msgstr "Nguồn"
+
+#: src/model.rs:310
+msgid "Source missing"
+msgstr "Thiếu nguồn"
+
+#: src/window.rs:873
+msgid "Stop after this operation"
+msgstr "Dừng sau thao tác này"
+
+#: src/model.rs:76 src/panels.rs:193
+msgid "Synchronize"
+msgstr "Đồng bộ"
+
+#: src/panels.rs:16
+msgid "Synchronize numbers at boot"
+msgstr "Đồng bộ số khi khởi động"
+
+#: src/panels.rs:190
+msgid "Synchronize snapshot numbers?"
+msgstr "Đồng bộ số bản chụp nhanh?"
+
+#: src/window.rs:208
+msgid "Synchronize snapshot numbers…"
+msgstr "Đồng bộ số bản chụp nhanh…"
+
+#: src/panels.rs:120
+msgid "System journal"
+msgstr "Nhật ký hệ thống"
+
+#: src/i18n.rs:322
+msgid "System language"
+msgstr "Ngôn ngữ hệ thống"
+
+#: src/editor.rs:140 src/window.rs:552
+msgid "Target"
+msgstr "Đích"
+
+#: src/model.rs:293
+msgid "Target only"
+msgstr "Chỉ ở đích"
+
+#: src/window.rs:673
+msgid "Target only: {count}"
+msgstr "Chỉ ở đích: {count}"
+
+#: src/model.rs:234
+msgid "That name already exists."
+msgstr "Tên này đã tồn tại."
+
+#: src/model.rs:237
+msgid "The port must be between 1 and 65535."
+msgstr "Cổng phải nằm trong khoảng 1 đến 65535."
+
+#: src/model.rs:256
+msgid "The server did not respond in time."
+msgstr "Máy chủ không phản hồi kịp."
+
+#: src/model.rs:252
+msgid "The server refused the connection. Check the SSH port."
+msgstr "Máy chủ đã từ chối kết nối. Hãy kiểm tra cổng SSH."
+
+#: src/panels.rs:46
+msgid "The system has no retained messages from snbk or its service."
+msgstr "Hệ thống không lưu thông báo nào của snbk hay dịch vụ của nó."
+
+#: src/editor.rs:79
+msgid "There are no Snapper configurations on Btrfs."
+msgstr "Không có cấu hình Snapper nào trên Btrfs."
+
+#: src/panels.rs:119
+msgid "This session"
+msgstr "Phiên này"
+
+#: src/model.rs:114
+msgid "Transfer"
+msgstr "Chuyển"
+
+#: src/window.rs:397
+msgid "Turn on"
+msgstr "Bật"
+
+#: src/editor.rs:141
+msgid "Type"
+msgstr "Loại"
+
+#: src/window.rs:247
+msgid "Unlock"
+msgstr "Mở khóa"
+
+#: src/panels.rs:73 src/window.rs:806
+msgid "Update the permissions helper and restart the application."
+msgstr "Hãy cập nhật trình trợ giúp quyền và khởi động lại ứng dụng."
+
+#: src/model.rs:233
+msgid "Use letters, numbers, hyphens or dots in the name."
+msgstr "Hãy dùng chữ cái, chữ số, dấu gạch nối hoặc dấu chấm trong tên."
+
+#: src/editor.rs:152
+msgid "User"
+msgstr "Người dùng"
+
+#: src/model.rs:299
+msgid "Valid backup"
+msgstr "Bản sao lưu hợp lệ"
+
+#: src/panels.rs:181 src/window.rs:166 src/window.rs:269
+msgid "Wait for the current operation to finish."
+msgstr "Hãy chờ thao tác hiện tại hoàn tất."
+
+#: src/editor.rs:176
+msgid "When supported by both systems"
+msgstr "Khi cả hai hệ thống hỗ trợ"
+
+#: src/model.rs:309
+msgid "Writable"
+msgstr "Có thể ghi"
+
+#: src/window.rs:941
+msgid "You may need to restart snapperd to see the snapshot."
+msgstr "Có thể cần khởi động lại snapperd để thấy bản chụp nhanh."
+
+#: src/panels.rs:15
+msgid "snapper-backup.timer runs the backups of the configurations marked as automatic."
+msgstr "snapper-backup.timer chạy việc sao lưu của các điểm được đánh dấu là tự động."
+
+#: src/panels.rs:191
+msgid "snapper-sync creates in each source an empty folder with the highest number its backups have, so snapper does not reuse numbers already backed up after a restore."
+msgstr "snapper-sync tạo trong mỗi nguồn một thư mục trống mang số lớn nhất của các bản sao lưu, để sau khi khôi phục snapper không dùng lại những số đã sao lưu."
+
+#: src/panels.rs:17
+msgid "snapper-sync.service runs snapper-sync at system start, before snapper creates snapshots. Requires snapper 0.13.1 or later."
+msgstr "snapper-sync.service chạy snapper-sync khi hệ thống khởi động, trước khi snapper tạo bản chụp nhanh. Cần snapper 0.13.1 trở lên."
+
+#: src/window.rs:243
+msgid "snbk is missing. Real backups require snapper-backup, available on Fedora 44 and later."
+msgstr "Thiếu snbk. Sao lưu thật cần snapper-backup, có từ Fedora 44 trở đi."
+
+#: src/panels.rs:148
+msgid "systemd units shipped with snapper-backup. They apply to the whole system."
+msgstr "Các đơn vị systemd đi kèm snapper-backup. Chúng áp dụng cho toàn hệ thống."
+
+#: src/model.rs:279
+msgid "{count} backup pending"
+msgid_plural "{count} backups pending"
+msgstr[0] "{count} bản sao lưu đang chờ"
+
+#: src/window.rs:600
+msgid "{count} selected"
+msgid_plural "{count} selected"
+msgstr[0] "Đã chọn {count}"
+
+#: src/window.rs:564
+msgid "{free} free of {total}"
+msgstr "Trống {free} trên {total}"
+
+#: src/i18n.rs:329
+msgctxt "language autonym"
+msgid "English"
+msgstr "Tiếng Việt"
