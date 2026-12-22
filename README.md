@@ -5,6 +5,10 @@ in Rust with GTK 4 and libadwaita. It exposes what snbk and snapper-backup
 already provide. It does not install its own timers or change the Snapper
 source configurations.
 
+[![Checkpoints Cloner — Local and SSH backup points](docs/overview.png)](docs/SCREENSHOTS.md)
+
+[Browse all 36 screenshots by task](docs/SCREENSHOTS.md)
+
 ## Backup view
 
 Each card shows the source, the destination and the state of one backup
