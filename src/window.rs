@@ -231,7 +231,14 @@ impl Win {
 
     fn header(&self) -> adw::HeaderBar {
         let h = adw::HeaderBar::new();
-        h.pack_end(&gtk::MenuButton::builder().icon_name("open-menu-symbolic").menu_model(&self.menu).tooltip_text(tr("Main menu")).build());
+        let menu = gtk::PopoverMenu::from_model(Some(&self.menu));
+        crate::i18n::limit_submenu(&menu, tr("Language"), 13);
+        h.pack_end(&gtk::MenuButton::builder()
+            .icon_name("open-menu-symbolic")
+            .tooltip_text(tr("Main menu"))
+            .popover(&menu)
+            .primary(true)
+            .build());
         h
     }
 

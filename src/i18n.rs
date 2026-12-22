@@ -303,6 +303,65 @@ pub fn language_menu() -> gtk::gio::Menu {
     menu
 }
 
+/// Calls `f` for `widget` and every widget inside it.
+fn walk(widget: &gtk::Widget, f: &mut dyn FnMut(&gtk::Widget)) {
+    use gtk::prelude::*;
+    f(widget);
+    let mut child = widget.first_child();
+    while let Some(c) = child {
+        walk(&c, f);
+        child = c.next_sibling();
+    }
+}
+
+/// Limits a submenu to `rows` visible items: they scroll below its title row,
+/// which stays in place. Does nothing if the submenu is shorter.
+pub fn limit_submenu(menu: &gtk::PopoverMenu, label: &str, rows: i32) {
+    use gtk::prelude::*;
+    // The submenu's title row (with the back arrow) carries its label
+    let mut title = None;
+    walk(menu.upcast_ref(), &mut |w| {
+        if title.is_none() && w.css_name() == "modelbutton" && w.has_css_class("title") {
+            let mut matches = false;
+            walk(w, &mut |l| {
+                matches |= l.downcast_ref::<gtk::Label>().is_some_and(|l| l.label() == label);
+            });
+            if matches {
+                title = Some(w.clone());
+            }
+        }
+    });
+    let Some(title) = title else { return };
+    // The items are in a box right after the title, inside the submenu's page
+    let Some(page) = title.parent().and_then(|p| p.downcast::<gtk::Box>().ok()) else { return };
+    let Some(list) = title.next_sibling().and_then(|w| w.downcast::<gtk::Box>().ok()) else { return };
+    let mut count = 0;
+    let mut next = list.first_child();
+    while let Some(w) = next {
+        count += 1;
+        next = w.next_sibling();
+    }
+    if count <= rows {
+        return;
+    }
+    page.remove(&list);
+    let scroller = gtk::ScrolledWindow::builder()
+        .hscrollbar_policy(gtk::PolicyType::Never)
+        .propagate_natural_height(true)
+        .child(&list)
+        .build();
+    page.append(&scroller);
+    // Row height is only known once styled: measure it when shown
+    scroller.connect_map(move |s| {
+        if let Some(row) = list.first_child() {
+            let height = row.measure(gtk::Orientation::Vertical, -1).1;
+            if height > 0 {
+                s.set_max_content_height(height * rows);
+            }
+        }
+    });
+}
+
 /// Install a stateful selection action. Applying on next launch avoids
 /// destroying an open window or interrupting filesystem jobs.
 pub fn install_action(window: &adw::ApplicationWindow, toasts: &adw::ToastOverlay) {
