@@ -193,7 +193,9 @@ impl Win {
                 w.expanded.borrow_mut().remove(&k);
             }
         });
-        group.set_expanded(self.expanded.borrow().contains(key));
+        // Release the borrow before GTK synchronously emits notify::expanded.
+        let expanded = self.expanded.borrow().contains(key);
+        group.set_expanded(expanded);
     }
 
     pub(super) fn populate(self: &Rc<Self>, key: &str, group: &adw::ExpanderRow, rows: &[Row]) {
@@ -227,5 +229,37 @@ impl Win {
     pub fn record(&self, key: &str, op: &'static str, number: i64, success: bool) {
         let stamp = glib::DateTime::now_local().unwrap_or_else(|_| glib::DateTime::now_utc().unwrap());
         self.events.borrow_mut().insert(0, Event { stamp, key: key.into(), op, number, success });
+    }
+}
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+
+    #[test]
+    #[ignore = "requires a GTK display"]
+    fn refresh_preserves_expanded_snapshots() {
+        adw::init().unwrap();
+        let app = adw::Application::builder().flags(gio::ApplicationFlags::NON_UNIQUE).build();
+        app.register(None::<&gio::Cancellable>).unwrap();
+        let win = Win::new(&app);
+        let card = adw::Bin::new();
+        win.cards.borrow_mut().insert("home".into(), card.clone());
+        win.configs.borrow_mut().insert("home".into(), Value::Object(Default::default()));
+        let refresh = || {
+            win.show_rows("home", &[Row {
+                number: 1, date: String::new(), source: "read-only".into(), target: String::new(),
+            }]);
+            let list = card.child().unwrap().last_child().unwrap();
+            list.first_child().unwrap().downcast::<adw::ExpanderRow>().unwrap()
+        };
+        let group = refresh();
+        assert!(!group.is_expanded());
+        group.set_expanded(true);
+        let refreshed = refresh();
+        assert!(refreshed.is_expanded());
+        refreshed.set_expanded(false);
+        assert!(!refresh().is_expanded());
+        win.window.close();
     }
 }
